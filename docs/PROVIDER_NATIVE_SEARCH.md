@@ -26,6 +26,7 @@ User selects Provider, model, and web search setting
 | Perplexity | Sonar web-grounded answers | Recorded as Provider web-grounded by design |
 | DeepSeek | Responses-compatible `/responses` + `web_search` | Sends `tools: [{ type: "web_search" }]` when enabled |
 | OpenAI-compatible | Custom Base URL + Responses-compatible `/responses` | Requires `OPENAI_COMPATIBLE_BASE_URL` and `OPENAI_COMPATIBLE_API_KEY` |
+| MaxAEO (consumer UI) | MaxAEO Developer API task, answered in the platform's consumer web or app UI | No search option is sent; the platform decides. Captured search queries and sources are recorded as `provider_always_on` when present |
 
 ## Rules
 
@@ -34,6 +35,7 @@ User selects Provider, model, and web search setting
 - Ordinary web search results must not be counted as Provider citations.
 - OpenRouter-routed models remain labeled as `Source: OpenRouter API`.
 - Perplexity Sonar is marked as `provider_always_on`, because the Provider API is web-grounded by design.
+- MaxAEO results use `sourceType: "browser"` and `Source: MaxAEO consumer UI`. They are not API results. `MAXAEO_API_KEY` is sent only to MaxAEO; MaxAEO cannot run analysis, so analysis uses another selected API provider with its own key.
 - Custom OpenAI-compatible endpoints must fail clearly if their `/responses` endpoint does not support `web_search`; NiubiGEO must not silently fake the result.
 
 ## Stored Metadata

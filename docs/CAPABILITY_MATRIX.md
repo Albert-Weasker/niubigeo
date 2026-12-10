@@ -15,7 +15,7 @@ A capability counts as complete only when real-provider code exists, self-checks
 | Aperture | BYOK provider setup | Load provider-specific keys from environment; missing keys block real audits | `src/config/env.ts` |
 | Aperture | Provider catalog as source of truth | One catalog drives UI, CLI, and API validation | `src/providers/catalog.ts` |
 | Aperture | Audit lifecycle | Every run records completed or failed state, provider, model, answer text, citations, and error if any | `src/runner/audit-runner.ts` |
-| OneGlanse | Source transparency | Every result labels API source clearly and never implies browser UI or human-verified output | `src/providers/*`, `src/report/*` |
+| OneGlanse | Source transparency | Every result labels its source clearly: API results as API, MaxAEO-collected consumer UI answers as consumer UI; never implies human-verified output | `src/providers/*`, `src/report/*` |
 | OneGlanse | User-facing answer evidence | Reports link conclusions to actual AI answers without exposing internal IDs in the main copy | `src/report/report-builder.ts`, `src/report/report-html.ts` |
 | AiCMO | Generated monitoring prompts | Generate brand awareness, natural discovery, comparison, alternative, and scenario prompts; generated prompts must be confirmed and run against real providers | `src/prompts/*` |
 | AiCMO | Marketer-readable reporting | Convert metrics into concise answers to founder questions instead of showing technical scorecards | `src/report/human-report.ts` |

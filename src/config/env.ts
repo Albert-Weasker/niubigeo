@@ -11,6 +11,7 @@ const PROVIDER_ENV_KEYS: Record<string, string[]> = {
   perplexity: ["PERPLEXITY_API_KEY"],
   deepseek: ["DEEPSEEK_API_KEY"],
   "openai-compatible": ["OPENAI_COMPATIBLE_API_KEY"],
+  maxaeo: ["MAXAEO_API_KEY"],
 };
 
 const SECRET_FIELD_NAMES = new Set([

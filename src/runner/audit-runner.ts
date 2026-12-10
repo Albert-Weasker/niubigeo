@@ -25,7 +25,7 @@ import { validateReport } from "../report/report-quality.js";
 import { entityFromInput, normalizeDomain, slugify } from "../utils/domain.js";
 import { ANALYSIS_RULES_VERSION, PROMPT_SET_VERSION } from "../core/version.js";
 import { IntentResultPipeline } from "../intent/intent-result-pipeline.js";
-import { analysisModelFor } from "../providers/provider-role.js";
+import { analysisModelFor, canAnalyze, providerSourceLabel } from "../providers/provider-role.js";
 import type { AuditModelProgress, AuditProgressListener, AuditProgressSnapshot } from "./audit-progress.js";
 import { ProviderCallLedger } from "../telemetry/provider-call-ledger.js";
 
@@ -210,7 +210,9 @@ export class AuditRunner {
 
     const availableTargets = providerTargets.filter(target => hasProviderKey(target.providerId));
     if (!availableTargets.length) throw new Error("No selected provider has an API key configured.");
-    const profileTarget = selectProfileTarget(availableTargets);
+    const analysisTargets = availableTargets.filter(target => canAnalyze(this.catalog.get(target.providerId)));
+    if (!analysisTargets.length) throw new Error("The selected providers only return collected answers. Add an API provider target with a configured key for analysis.");
+    const profileTarget = selectProfileTarget(analysisTargets);
     const profileProvider = this.catalog.get(profileTarget.providerId);
     const profileApiKey = resolveProviderKey(profileTarget.providerId);
     const profileAnalysisModel = analysisModelFor(profileProvider, profileTarget.model);
@@ -294,6 +296,7 @@ export class AuditRunner {
         auditId,
         projectId,
         callLedger,
+        fallbackAnalysis: { provider: profileProvider, model: profileAnalysisModel, apiKey: profileApiKey },
         onProviderAnswer: persistCheckpoint,
       });
       await persistCheckpoint(run);
@@ -371,14 +374,21 @@ export class AuditRunner {
     auditId: string;
     projectId: string;
     callLedger: ProviderCallLedger;
+    /** Analyzes answers from answer-only providers with the audit's analysis provider and its own key. */
+    fallbackAnalysis: { provider: ReturnType<ProviderCatalog["get"]>; model: string; apiKey: string };
     onProviderAnswer: (run: PromptRun) => Promise<void>;
   }): Promise<PromptRun> {
     const { prompt, providerTarget } = input.task;
     const provider = this.catalog.get(providerTarget.providerId);
-    const analysisModel = analysisModelFor(provider, providerTarget.model);
+    const ownAnalysis = canAnalyze(provider);
+    const analysisProvider = ownAnalysis ? provider : input.fallbackAnalysis.provider;
+    const analysisModel = ownAnalysis ? analysisModelFor(provider, providerTarget.model) : input.fallbackAnalysis.model;
     const id = runId(prompt, providerTarget, input.task.sampleIndex, input.task.sampleCount);
     const runStartedAt = new Date().toISOString();
-    const executionPrompt = buildExecutionPrompt(prompt, providerTarget.webSearchEnabled ?? false);
+    // Consumer UIs receive the question as a user would type it.
+    const executionPrompt = provider.definition.sourceType === "browser"
+      ? prompt.text.trim()
+      : buildExecutionPrompt(prompt, providerTarget.webSearchEnabled ?? false);
     let run: PromptRun = {
       id,
       sampleIndex: input.task.sampleIndex,
@@ -392,7 +402,7 @@ export class AuditRunner {
       webSearchEnabled: providerTarget.webSearchEnabled ?? false,
       search: undefined,
       sourceType: provider.definition.sourceType,
-      sourceLabel: `Source: ${provider.definition.label} API`,
+      sourceLabel: providerSourceLabel(provider.definition),
       status: "failed",
       startedAt: runStartedAt,
       finishedAt: runStartedAt,
@@ -441,9 +451,9 @@ export class AuditRunner {
           target: input.target,
           answerText: result.text,
           citations: analysis.citations,
-          provider,
+          provider: analysisProvider,
           model: analysisModel,
-          apiKey,
+          apiKey: ownAnalysis ? apiKey : input.fallbackAnalysis.apiKey,
           language: prompt.language,
           questionClassification: prompt.brandQuestion,
           questionIntent: prompt.intentProfile,

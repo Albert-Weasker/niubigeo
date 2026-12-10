@@ -26,6 +26,7 @@ NiubiGEO 把联网能力放在 Provider 执行层，而不是报告展示层。
 | Perplexity | Sonar 天然联网回答 | 按 Provider 天然联网记录 |
 | DeepSeek | Responses 兼容 `/responses` + `web_search` | 开启联网时发送 `tools: [{ type: "web_search" }]` |
 | OpenAI-compatible | 自定义 Base URL + Responses 兼容 `/responses` | 需要 `OPENAI_COMPATIBLE_BASE_URL` 和 `OPENAI_COMPATIBLE_API_KEY` |
+| MaxAEO（消费端页面） | MaxAEO Developer API 任务，在平台网页或 App 中提问 | 不发送联网参数，由平台自己决定是否搜索；有搜索词或来源时按 `provider_always_on` 记录 |
 
 ## 规则
 
@@ -34,6 +35,7 @@ NiubiGEO 把联网能力放在 Provider 执行层，而不是报告展示层。
 - 普通网页搜索结果不能被当作 Provider citation。
 - 通过 OpenRouter 路由的模型，来源仍然标记为 `Source: OpenRouter API`。
 - Perplexity Sonar 标记为 `provider_always_on`，因为它的 API 设计就是联网回答。
+- MaxAEO 结果标记为 `sourceType: "browser"` 和 `Source: MaxAEO consumer UI`，不属于 API 结果。`MAXAEO_API_KEY` 只发给 MaxAEO；MaxAEO 不能做分析，分析由另一个已选择的 API Provider 用它自己的 Key 完成。
 - 自定义 OpenAI-compatible 端点如果不支持 `/responses` 或 `web_search`，必须清晰失败，不能伪造结果。
 
 ## 保存字段

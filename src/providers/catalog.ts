@@ -2,6 +2,7 @@ import type { AnswerProvider, ProviderDefinition } from "../core/types.js";
 import { openAICompatibleBaseUrl } from "../config/env.js";
 import { AnthropicProvider } from "./anthropic.js";
 import { GeminiProvider } from "./gemini.js";
+import { MaxaeoProvider, maxaeoModelCapabilities } from "./maxaeo.js";
 import { dedupeCitations, extractAnnotationCitations, extractPerplexityCitations } from "./citation-extractors.js";
 import { OpenAICompatibleGatewayProvider } from "./openai-compatible-gateway.js";
 import { OpenAICompatibleProvider, perplexityCitationExtractor } from "./openai-compatible.js";
@@ -11,6 +12,7 @@ import { ProviderModelCapabilityCatalog } from "./model-capability-catalog.js";
 import { ResponsesCompatibleProvider } from "./responses-compatible.js";
 
 const API_CAVEAT = "API results are provider API results. They are not claimed to match browser UI or human verified regional results.";
+const MAXAEO_CAVEAT = "Answers collected by MaxAEO from the selected AI platform's consumer web or app UI, not the vendor API. The platform decides whether to search; results can vary by region, account, login state and platform experiments, and are not human verified.";
 
 export const PROVIDER_DEFINITIONS: ProviderDefinition[] = [
   {
@@ -135,9 +137,24 @@ export const PROVIDER_DEFINITIONS: ProviderDefinition[] = [
     },
     resultCaveat: API_CAVEAT,
   },
+  {
+    id: "maxaeo",
+    label: "MaxAEO",
+    sourceType: "browser",
+    envKeys: ["MAXAEO_API_KEY"],
+    // Model ids are MaxAEO platform ids; the live list comes from /platforms/get when a key is configured.
+    defaultModels: ["doubao", "deepseek", "yuanbao", "qianwen", "kimi", "chatgpt", "perplexity"],
+    supportsAnyModel: true,
+    answerOnly: true,
+    supportsNativeCitations: true,
+    supportsWebSearch: false,
+    resultCaveat: MAXAEO_CAVEAT,
+  },
 ];
 
 const openRouterModels = new OpenRouterModelCatalog();
+
+const maxaeoProvider = new MaxaeoProvider(definition("maxaeo"));
 
 export const PROVIDER_MODEL_CAPABILITIES = new ProviderModelCapabilityCatalog(PROVIDER_DEFINITIONS, [
   {
@@ -152,6 +169,7 @@ export const PROVIDER_MODEL_CAPABILITIES = new ProviderModelCapabilityCatalog(PR
       source: "provider_catalog",
     })),
   },
+  maxaeoModelCapabilities(maxaeoProvider),
 ]);
 
 function definition(id: string): ProviderDefinition {
@@ -214,6 +232,8 @@ export class ProviderCatalog {
         endpoint: "https://api.deepseek.com/chat/completions",
       }),
     );
+
+    this.providers.set("maxaeo", maxaeoProvider);
 
     const compatibleBaseUrl = openAICompatibleBaseUrl();
     this.providers.set(

@@ -12,12 +12,15 @@ export type ProviderFailureCode =
 export class ProviderRequestError extends Error {
   readonly code: ProviderFailureCode;
   readonly status: number | null;
+  /** False when repeating the call could duplicate a billed provider task. */
+  readonly retryable: boolean | undefined;
 
-  constructor(input: { code: ProviderFailureCode; message: string; status?: number | null | undefined; cause?: unknown }) {
+  constructor(input: { code: ProviderFailureCode; message: string; status?: number | null | undefined; retryable?: boolean | undefined; cause?: unknown }) {
     super(input.message, input.cause === undefined ? undefined : { cause: input.cause });
     this.name = "ProviderRequestError";
     this.code = input.code;
     this.status = input.status ?? null;
+    this.retryable = input.retryable;
   }
 }
 

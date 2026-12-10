@@ -21,7 +21,7 @@ import { KeywordAnalyzer } from "../keywords/keyword-analyzer.js";
 import { withAuditCategory } from "../prompts/audit-category.js";
 import { compactWhitespace } from "../utils/text.js";
 import { assertQuestionsContainTargetIdentity } from "../prompts/brand-question.js";
-import { analysisModelFor } from "../providers/provider-role.js";
+import { analysisModelFor, canAnalyze } from "../providers/provider-role.js";
 
 export interface AuditPlannerInput {
   target: Entity;
@@ -150,12 +150,14 @@ export class AuditPlanner {
     const planId = timestampId("plan", input.target);
     const store = new FileStore(input.runsRoot || runsDir());
     const availableTargets = input.providerTargets.filter(target => hasProviderKey(target.providerId));
-    const firstTarget = availableTargets[0];
-    if (!firstTarget) throw new Error("No selected provider has an API key configured.");
+    if (!availableTargets.length) throw new Error("No selected provider has an API key configured.");
+    const analysisTargets = availableTargets.filter(target => canAnalyze(this.catalog.get(target.providerId)));
+    const firstTarget = analysisTargets[0];
+    if (!firstTarget) throw new Error("The selected providers only return collected answers. Add an API provider target with a configured key for analysis.");
     const firstProvider = this.catalog.get(firstTarget.providerId);
     const firstApiKey = resolveProviderKey(firstTarget.providerId);
     const firstAnalysisModel = analysisModelFor(firstProvider, firstTarget.model);
-    const profileTarget = selectProfileTarget(availableTargets);
+    const profileTarget = selectProfileTarget(analysisTargets);
     const profileProvider = this.catalog.get(profileTarget.providerId);
     const profileApiKey = resolveProviderKey(profileTarget.providerId);
     const profileAnalysisModel = analysisModelFor(profileProvider, profileTarget.model);

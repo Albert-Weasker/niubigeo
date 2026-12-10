@@ -1,6 +1,6 @@
 import { resolveProviderKey } from "../config/env.js";
 import { ProviderCatalog } from "../providers/catalog.js";
-import { analysisModelFor } from "../providers/provider-role.js";
+import { analysisModelFor, canAnalyze } from "../providers/provider-role.js";
 import { MonitoringPromptIntentClassifier } from "../prompts/monitoring-prompt-intent-classifier.js";
 import type { ProjectMonitoringStore } from "../projects/project-store.js";
 import { BaselineBuilder } from "./baseline-builder.js";
@@ -19,7 +19,7 @@ export class BaselineIntentService {
     const source = await this.store.readBaseline(projectId, baselineId);
     if (!source) throw new Error(`Baseline not found: ${baselineId}`);
     if (source.prompts.every((prompt) => !prompt.enabled || prompt.intentProfile?.status === "completed")) return source;
-    const providerTarget = source.providerTargets[0];
+    const providerTarget = source.providerTargets.find((target) => canAnalyze(this.catalog.get(target.providerId)));
     if (!providerTarget) throw new Error("A baseline needs at least one provider model to classify its questions.");
     const provider = this.catalog.get(providerTarget.providerId);
     const apiKey = resolveProviderKey(providerTarget.providerId);

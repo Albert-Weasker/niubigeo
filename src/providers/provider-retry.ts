@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import type { AnswerProvider, AnswerResult, ProviderRunInput } from "../core/types.js";
-import { providerFailureCode, type ProviderFailureCode } from "./provider-error.js";
+import { providerFailureCode, ProviderRequestError, type ProviderFailureCode } from "./provider-error.js";
 import type { ProviderAttemptEvent, ProviderCallContext } from "../telemetry/provider-call-ledger.js";
 
 function sleep(ms: number): Promise<void> {
@@ -26,6 +26,7 @@ function emptyAnswerMaxTokens(): number {
 }
 
 export function isRetryableProviderError(error: unknown): boolean {
+  if (error instanceof ProviderRequestError && error.retryable === false) return false;
   const code = providerFailureCode(error);
   return code === "empty_answer" || code === "rate_limited" || code === "timeout" || code === "upstream_unavailable";
 }

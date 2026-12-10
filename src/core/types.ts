@@ -108,7 +108,8 @@ export type ProviderEndpointProtocol =
   | "responses"
   | "messages"
   | "gemini_generate_content"
-  | "perplexity_sonar";
+  | "perplexity_sonar"
+  | "maxaeo_task";
 
 export interface NativeWebSearchCapability {
   endpointProtocol: ProviderEndpointProtocol;
@@ -193,6 +194,8 @@ export interface ProviderDefinition {
   analysisModel?: string | undefined;
   supportsAnyModel?: boolean | undefined;
   supportsJsonSchema?: boolean | undefined;
+  /** Returns collected answers only; it cannot run analysis prompts or structured output. */
+  answerOnly?: boolean | undefined;
   supportsNativeCitations: boolean;
   supportsWebSearch: boolean;
   nativeWebSearch?: NativeWebSearchCapability | undefined;

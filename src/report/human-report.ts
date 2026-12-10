@@ -375,7 +375,10 @@ export function buildHumanReport(audit: AuditRun): HumanReport {
     locale,
     title: tr(locale, `${audit.target.name} 的 AI 可见度报告`, `${audit.target.name} AI Visibility Report`, `Relatório de visibilidade em IA de ${audit.target.name}`),
     subtitle: tr(locale, "这份报告只展示本次 AI 回答中有证据支持的结论。", "This report includes only conclusions supported by this run's AI answers.", "Este relatório inclui somente conclusões sustentadas pelas respostas de IA desta execução."),
-    caveat: tr(locale, "数据来源：你选择的 AI Provider API。", "Data source: the AI provider APIs selected for this run.", "Fonte dos dados: APIs dos provedores de IA selecionados nesta execução."),
+    caveat: tr(locale, "数据来源：你选择的 AI Provider API。", "Data source: the AI provider APIs selected for this run.", "Fonte dos dados: APIs dos provedores de IA selecionados nesta execução.")
+      + (runs.some((item) => item.run.sourceType === "browser")
+        ? tr(locale, "标注为消费端页面的回答采集自 AI 平台的网页或 App，不是 API 结果。", " Answers labeled consumer UI were collected from the AI platform's web or app UI, not its API.", " Respostas marcadas como interface do consumidor foram coletadas da interface web ou do app da plataforma de IA, não da API.")
+        : ""),
     sections: {
       headline: headline(audit, runs, competitors, locale),
       modelComparisons: modelComparisons(audit, indexed(audit), locale),
