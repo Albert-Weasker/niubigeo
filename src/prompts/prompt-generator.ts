@@ -44,6 +44,18 @@ const PROMPT_TYPES: PromptType[] = [
 const KEYWORD_INTENTS: KeywordIntent[] = ["category", "recommendation", "comparison", "alternative", "scenario", "source"];
 const AUDIT_CATEGORIES: PromptAuditCategory[] = ["brand_awareness", "organic_discovery", "comparison", "other"];
 
+// A generated row (type, topic, prompt, category, keyword fields) is about 80-100 output tokens
+// when pretty-printed; reasoning models also spend part of the budget on thinking. A flat budget
+// cuts the JSON array off once the count grows (keyword plans ask for keywords x promptsPerKeyword
+// rows), and the cut array fails to parse. Scale with the count, capped below common output limits.
+const GENERATION_MIN_MAX_TOKENS = 1200;
+const GENERATION_TOKENS_PER_PROMPT = 240;
+const GENERATION_MAX_MAX_TOKENS = 8000;
+
+function generationMaxTokens(count: number): number {
+  return Math.min(Math.max(GENERATION_MIN_MAX_TOKENS, count * GENERATION_TOKENS_PER_PROMPT), GENERATION_MAX_MAX_TOKENS);
+}
+
 function extractJsonArray(text: string): unknown {
   return JSON.parse(jsonContainer(text, "[", "]"));
 }
@@ -168,7 +180,7 @@ export class PromptGenerator {
       prompt,
       model: input.model,
       apiKey: input.apiKey,
-      maxTokens: 1200,
+      maxTokens: generationMaxTokens(input.count),
       temperature: 0.1,
       webSearchEnabled: false,
     });
