@@ -197,6 +197,9 @@ export class ProviderCatalog {
         definition: definition("perplexity"),
         endpoint: "https://api.perplexity.ai/chat/completions",
         endpointProtocol: "perplexity_sonar",
+        extraHeaders: {
+          "X-Pplx-Integration": "niubigeo",
+        },
         extraBody: { return_citations: true },
         citationExtractor: perplexityCitationExtractor,
         nativeWebSearch: {
