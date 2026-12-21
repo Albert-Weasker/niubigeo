@@ -1,0 +1,68 @@
+name: Build & Publish Standalone Binaries
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to build & attach binaries to (e.g. v1.0.0)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-binaries:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Install dependencies & verify
+        run: |
+          npm ci
+          npm run typecheck
+          npm test
+          npm run build
+
+      - name: Cross-compile standalone binaries (5 platforms + SHA256SUMS)
+        run: npm run build:binaries
+
+      - name: Smoke test linux-x64 standalone binary in empty directory
+        run: |
+          TMP_TEST="$(mktemp -d)"
+          cp dist/bin/niubigeo-linux-x64 "$TMP_TEST/niubigeo"
+          chmod +x "$TMP_TEST/niubigeo"
+          (cd "$TMP_TEST" && ./niubigeo --version && ./niubigeo --help >/dev/null)
+          rm -rf "$TMP_TEST"
+
+      - name: Upload binaries to GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="${{ inputs.tag || github.ref_name }}"
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" --title "NiubiGEO $TAG" --generate-notes
+          fi
+          gh release upload "$TAG" \
+            dist/bin/niubigeo-darwin-arm64 \
+            dist/bin/niubigeo-darwin-x64 \
+            dist/bin/niubigeo-linux-x64 \
+            dist/bin/niubigeo-linux-arm64 \
+            dist/bin/niubigeo-windows-x64.exe \
+            dist/bin/SHA256SUMS \
+            --clobber

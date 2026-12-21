@@ -1,0 +1,210 @@
+{
+  "id": "R20",
+  "domain": "plausible.io",
+  "brandName": "Plausible Analytics",
+  "category": {
+    "en": "Website analytics",
+    "zh-CN": "网站分析",
+    "pt-BR": "Análise de sites"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:14:46.544Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 4,
+    "thirdPartyCitations": 3
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Plausible",
+      "businessSummary": "Analytics software for websites",
+      "productCategory": "Web Analytics",
+      "competitors": [
+        {
+          "name": "Google Analytics",
+          "domain": "analytics.google.com"
+        },
+        {
+          "name": "Matomo",
+          "domain": "matomo.org"
+        },
+        {
+          "name": "Mixpanel",
+          "domain": "mixpanel.com"
+        }
+      ],
+      "keywords": [
+        "privacy-friendly",
+        "simple analytics",
+        "website performance"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Plausible\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Analytics software for websites\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Web Analytics\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Google Analytics\",\"domain\":\"analytics.google.com\",\"businessDescription\":\"Web analytics service offered by Google\",\"productCategory\":\"Web Analytics\",\"keywords\":[{\"keyword\":\"analytics\",\"citationUrls\":[]},{\"keyword\":\"website tracking\",\"citationUrls\":[]},{\"keyword\":\"data analysis\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Matomo\",\"domain\":\"matomo.org\",\"businessDescription\":\"Open-source web analytics platform\",\"productCategory\":\"Web Analytics\",\"keywords\":[{\"keyword\":\"open-source analytics\",\"citationUrls\":[]},{\"keyword\":\"website analytics\",\"citationUrls\":[]},{\"keyword\":\"data privacy\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Mixpanel\",\"domain\":\"mixpanel.com\",\"businessDescription\":\"Product analytics platform\",\"productCategory\":\"Web Analytics\",\"keywords\":[{\"keyword\":\"product analytics\",\"citationUrls\":[]},{\"keyword\":\"user behavior\",\"citationUrls\":[]},{\"keyword\":\"data tracking\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"privacy-friendly\",\"citationUrls\":[]},{\"keyword\":\"simple analytics\",\"citationUrls\":[]},{\"keyword\":\"website performance\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Plausible",
+      "businessSummary": "Plausible is a website analytics platform that is focused on privacy. It provides website owners with insights into their website traffic without collecting personal data. The platform offers features such as visitor tracking, referral sources, bounce rates, and more, all while adhering to privacy regulations like GDPR and CCPA.",
+      "productCategory": "Website Analytics",
+      "competitors": [
+        {
+          "name": "Google Analytics",
+          "domain": "analytics.google.com"
+        },
+        {
+          "name": "Matomo",
+          "domain": "matomo.org"
+        },
+        {
+          "name": "Fathom Analytics",
+          "domain": "usefathom.com"
+        }
+      ],
+      "keywords": [
+        "privacy-focused analytics",
+        "website analytics",
+        "GDPR compliant",
+        "CCPA compliant",
+        "anonymous analytics"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Plausible\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Plausible is a website analytics platform that is focused on privacy. It provides website owners with insights into their website traffic without collecting personal data. The platform offers features such as visitor tracking, referral sources, bounce rates, and more, all while adhering to privacy regulations like GDPR and CCPA.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Website Analytics\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Google Analytics\",\n      \"domain\": \"analytics.google.com\",\n      \"businessDescription\": \"Google Analytics is a web analytics service offered by Google that tracks and reports website traffic. It is widely used by businesses to understand user behavior on their websites.\",\n      \"productCategory\": \"Website Analytics\",\n      \"keywords\": [\n        {\n          \"keyword\": \"web analytics\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"traffic analysis\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"user behavior\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Matomo\",\n      \"domain\": \"matomo.org\",\n      \"businessDescription\": \"Matomo (formerly Piwik) is an open-source web analytics platform that gives users full ownership of their data. It offers features similar to Google Analytics but with a strong emphasis on privacy and data control.\",\n      \"productCategory\": \"Website Analytics\",\n      \"keywords\": [\n        {\n          \"keyword\": \"open-source analytics\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"privacy-focused analytics\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"data ownership\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Fathom Analytics\",\n      \"domain\": \"usefathom.com\",\n      \"businessDescription\": \"Fathom Analytics is a simple, privacy-first website analytics tool. It focus…"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Plausible Analytics",
+      "businessSummary": "Plausible Analytics is a lightweight, open-source, privacy-friendly web analytics platform designed as an alternative to Google Analytics. It emphasizes user data ownership and ensures that visitors' privacy is respected, making it an appealing choice for website owners concerned about data privacy. The platform provides essential analytics features without the complexity often associated with traditional analytics tools, allowing users to easily track website performance and visitor behavior.",
+      "productCategory": "Web Analytics",
+      "competitors": [
+        {
+          "name": "Google Analytics",
+          "domain": "analytics.google.com"
+        },
+        {
+          "name": "Matomo",
+          "domain": "matomo.org"
+        }
+      ],
+      "keywords": [
+        "privacy-friendly analytics",
+        "open-source analytics"
+      ],
+      "citations": [
+        {
+          "url": "https://plausible.io/",
+          "domain": "plausible.io",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://www.google.com/analytics%22]%7D,%7B%22keyword%22:%22website",
+          "domain": "google.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://www.google.com/analytics%22]%7D],%22citationUrls%22:[%22https://www.google.com/analytics%22]%7D,%7B%22name%22:%22Matomo%22,%22domain%22:%22matomo.org%22,%22businessDescription%22:%22Matomo",
+          "domain": "google.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://matomo.org/",
+          "domain": "matomo.org",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Plausible Analytics\",\"citationUrls\":[\"https://plausible.io\"]},\"businessDescription\":{\"value\":\"Plausible Analytics is a lightweight, open-source, privacy-friendly web analytics platform designed as an alternative to Google Analytics. It emphasizes user data ownership and ensures that visitors' privacy is respected, making it an appealing choice for website owners concerned about data privacy. The platform provides essential analytics features without the complexity often associated with traditional analytics tools, allowing users to easily track website performance and visitor behavior.\",\"citationUrls\":[\"https://plausible.io\"]},\"productCategory\":{\"value\":\"Web Analytics\",\"citationUrls\":[\"https://plausible.io\"]},\"competitors\":[{\"name\":\"Google Analytics\",\"domain\":\"analytics.google.com\",\"businessDescription\":\"Google Analytics is a web analytics service offered by Google that tracks and reports website traffic, providing detailed insights into user behavior and website performance.\",\"productCategory\":\"Web Analytics\",\"keywords\":[{\"keyword\":\"web analytics\",\"citationUrls\":[\"https://www.google.com/analytics\"]},{\"keyword\":\"website traffic\",\"citationUrls\":[\"https://www.google.com/analytics\"]}],\"citationUrls\":[\"https://www.google.com/analytics\"]},{\"name\":\"Matomo\",\"domain\":\"matomo.org\",\"businessDescription\":\"Matomo is an open-source web analytics platform that offers detailed reports on website visitors, search engines, keywords, and more, with a focus on data privacy and user control.\",\"productCategory\":\"Web Analytics\",\"keywords\":[{\"keyword\":\"open-source analytics\",\"citationUrls\":[\"https://matomo.org\"]},{\"keyword\":\"data privacy\",\"citationUrls\":[\"https://matomo.org\"]}],\"citationUrls\":[\"https://matomo.org\"]}],\"brandKeywords\":[{\"keyword\":\"privacy-friendly analytics\",\"citationUrls\":[\"https://plausible.io\"]},{\"keyword\":\"open-source analytics\",\"citationUrls\":[\"https://plausible.io\"]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Google Analytics",
+      "domain": "analytics.google.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Matomo",
+      "domain": "matomo.org",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Fathom Analytics",
+      "domain": "usefathom.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Mixpanel",
+      "domain": "mixpanel.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://www.google.com/analytics%22]%7D,%7B%22keyword%22:%22website",
+      "domain": "google.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://www.google.com/analytics%22]%7D],%22citationUrls%22:[%22https://www.google.com/analytics%22]%7D,%7B%22name%22:%22Matomo%22,%22domain%22:%22matomo.org%22,%22businessDescription%22:%22Matomo",
+      "domain": "google.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://matomo.org/",
+      "domain": "matomo.org",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": []
+}

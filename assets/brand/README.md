@@ -1,21 +1,11 @@
-# niubigeo Brand Assets
+# NiubiGEO Brand Assets
 
-These logo files are for the open-source AI visibility monitor now named `niubigeo`.
+Vector brand assets for the NiubiGEO open-source CLI, TypeScript SDK, and static AI visibility workbench (`niubigeo.ai`).
 
 ## Files
 
-- `niubigeo-mark.svg`: square app icon and favicon-style mark.
-- `niubigeo-readme-hero.svg`: wide README hero using the niubigeo mark and product positioning.
-- `niubigeo-logo.svg`: compact lockup for narrow spaces.
-- `niubigeo-logo-horizontal.svg`: horizontal lockup for reports, docs, and wider headers.
-- `niubigeo-logo-on-dark.svg`: horizontal lockup for dark backgrounds.
-
-## Design Notes
-
-The mark is inspired by NiubiStar's recognizable brand signals: black primary shape, warm highlight color, yellow star, and developer-growth energy.
-
-It is not a copy of the NiubiStar mascot. `niubigeo` uses an independent geo-pin, signal-ring, and star composition to fit the open-source AI visibility audit product.
-
-## Usage
-
-Use `niubigeo` in lowercase for the product name. Keep result-source labels separate from the brand name, for example `Source: OpenRouter API`.
+- `niubigeo-mark.svg`: Square app icon and favicon mark.
+- `niubigeo-emblem.svg` / `niubigeo-emblem-light.svg`: Dark and light emblem marks.
+- `niubigeo-lockup.svg` / `niubigeo-lockup-light.svg`: Primary horizontal lockups used in dark/light README headers.
+- `niubigeo-logo.svg` / `niubigeo-logo-horizontal.svg` / `niubigeo-logo-on-dark.svg`: Compact and horizontal logo variants.
+- `niubigeo-readme-hero.svg`: Wide banner variant.

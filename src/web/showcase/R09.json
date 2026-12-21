@@ -1,0 +1,233 @@
+{
+  "id": "R09",
+  "domain": "cloudflare.com",
+  "brandName": "Cloudflare",
+  "category": {
+    "en": "Network infrastructure",
+    "zh-CN": "网络基础设施",
+    "pt-BR": "Infraestrutura de rede"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:09:15.770Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 6,
+    "thirdPartyCitations": 3
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Cloudflare",
+      "businessSummary": "Cloudflare是一家互联网基础设施和网络安全公司，提供内容分发、DNS、DDoS防护、Web性能和网络安全服务，服务对象包括企业、开发者和网站运营商。",
+      "productCategory": "互联网基础设施和网络安全服务",
+      "competitors": [
+        {
+          "name": "Akamai Technologies",
+          "domain": "akamai.com"
+        },
+        {
+          "name": "Amazon Web Services (AWS)",
+          "domain": "aws.amazon.com"
+        },
+        {
+          "name": "Fastly",
+          "domain": "fastly.com"
+        }
+      ],
+      "keywords": [
+        "Cloudflare"
+      ],
+      "citations": [
+        {
+          "url": "https://www.cloudflare.com/about/%22]%7D,%22businessDescription%22:%7B%22value%22:%22Cloudflare%E6%98%AF%E4%B8%80%E5%AE%B6%E4%BA%92%E8%81%94%E7%BD%91%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%92%8C%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E5%85%AC%E5%8F%B8",
+          "domain": "cloudflare.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://www.cloudflare.com/about/%22]%7D,%22productCategory%22:%7B%22value%22:%22%E4%BA%92%E8%81%94%E7%BD%91%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E5%92%8C%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E6%9C%8D%E5%8A%A1%22,%22citationUrls%22:[%22https://www.cloudflare.com/about/%22]%7D,%22competitors%22:[%7B%22name%22:%22Akamai",
+          "domain": "cloudflare.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://www.akamai.com/our-edge%22]%7D,%7B%22keyword%22:%22%E4%BA%91%E6%9C%8D%E5%8A%A1%22,%22citationUrls%22:[%22https://www.akamai.com/our-edge%22]%7D],%22citationUrls%22:[%22https://www.akamai.com/%22]%7D,%7B%22name%22:%22Amazon",
+          "domain": "akamai.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://aws.amazon.com/%22]%7D,%7B%22keyword%22:%22%E4%BA%91%E6%9C%8D%E5%8A%A1%22,%22citationUrls%22:[%22https://aws.amazon.com/%22]%7D],%22citationUrls%22:[%22https://aws.amazon.com/%22]%7D,%7B%22name%22:%22Fastly%22,%22domain%22:%22fastly.com%22,%22businessDescription%22:%22Fastly%E6%98%AF%E4%B8%80%E5%AE%B6%E6%8F%90%E4%BE%9B%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97%E5%92%8C%E5%86%85%E5%AE%B9%E5%88%86%E5%8F%91%E7%BD%91%E7%BB%9C%E6%9C%8D%E5%8A%A1%E7%9A%84%E5%85%AC%E5%8F%B8",
+          "domain": "aws.amazon.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://www.fastly.com/%22]%7D,%7B%22keyword%22:%22CDN%22,%22citationUrls%22:[%22https://www.fastly.com/%22]%7D],%22citationUrls%22:[%22https://www.fastly.com/%22]%7D],%22brandKeywords%22:[%7B%22keyword%22:%22Cloudflare%22,%22citationUrls%22:[%22https://www.cloudflare.com/%22]%7D],%22unknowns",
+          "domain": "fastly.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Cloudflare\",\"citationUrls\":[\"https://www.cloudflare.com/about/\"]},\"businessDescription\":{\"value\":\"Cloudflare是一家互联网基础设施和网络安全公司，提供内容分发、DNS、DDoS防护、Web性能和网络安全服务，服务对象包括企业、开发者和网站运营商。\",\"citationUrls\":[\"https://www.cloudflare.com/about/\"]},\"productCategory\":{\"value\":\"互联网基础设施和网络安全服务\",\"citationUrls\":[\"https://www.cloudflare.com/about/\"]},\"competitors\":[{\"name\":\"Akamai Technologies\",\"domain\":\"akamai.com\",\"businessDescription\":\"Akamai Technologies是一家提供内容分发网络（CDN）和云服务的公司，旨在加速和保护互联网应用程序。\",\"productCategory\":\"内容分发网络和云服务\",\"keywords\":[{\"keyword\":\"CDN\",\"citationUrls\":[\"https://www.akamai.com/our-edge\"]},{\"keyword\":\"云服务\",\"citationUrls\":[\"https://www.akamai.com/our-edge\"]}],\"citationUrls\":[\"https://www.akamai.com/\"]},{\"name\":\"Amazon Web Services (AWS)\",\"domain\":\"aws.amazon.com\",\"businessDescription\":\"Amazon Web Services（AWS）是亚马逊公司提供的云计算服务平台，提供广泛的云服务，包括计算、存储、数据库、分析、人工智能等。\",\"productCategory\":\"云计算服务\",\"keywords\":[{\"keyword\":\"云计算\",\"citationUrls\":[\"https://aws.amazon.com/\"]},{\"keyword\":\"云服务\",\"citationUrls\":[\"https://aws.amazon.com/\"]}],\"citationUrls\":[\"https://aws.amazon.com/\"]},{\"name\":\"Fastly\",\"domain\":\"fastly.com\",\"businessDescription\":\"Fastly是一家提供边缘计算和内容分发网络服务的公司，旨在加速和保护互联网应用程序。\",\"productCategory\":\"边缘计算和内容分发网络服务\",\"keywords\":[{\"keyword\":\"边缘计算\",\"citationUrls\":[\"https://www.fastly.com/\"]},{\"keyword\":\"CDN\",\"citationUrls\":[\"https://www.fastly.com/\"]}],\"citationUrls\":[\"https://www.fastly.com/\"]}],\"brandKeywords\":[{\"keyword\":\"Cloudflare\",\"citationUrls\":[\"https://www.cloudflare.com/\"]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Cloudflare",
+      "businessSummary": "网络安全和内容分发网络服务提供商",
+      "productCategory": "网络安全和内容分发网络",
+      "competitors": [
+        {
+          "name": "Akamai",
+          "domain": "akamai.com"
+        },
+        {
+          "name": "Amazon CloudFront",
+          "domain": "aws.amazon.com/cloudfront"
+        },
+        {
+          "name": "Fastly",
+          "domain": "fastly.com"
+        }
+      ],
+      "keywords": [
+        "云安全",
+        "内容分发网络"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Cloudflare\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"网络安全和内容分发网络服务提供商\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"网络安全和内容分发网络\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Akamai\",\"domain\":\"akamai.com\",\"businessDescription\":\"内容分发网络和云服务提供商\",\"productCategory\":\"内容分发网络和云服务\",\"keywords\":[{\"keyword\":\"CDN\",\"citationUrls\":[]},{\"keyword\":\"网络安全\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Amazon CloudFront\",\"domain\":\"aws.amazon.com/cloudfront\",\"businessDescription\":\"亚马逊的内容分发网络服务\",\"productCategory\":\"内容分发网络\",\"keywords\":[{\"keyword\":\"CDN\",\"citationUrls\":[]},{\"keyword\":\"云服务\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Fastly\",\"domain\":\"fastly.com\",\"businessDescription\":\"边缘云平台\",\"productCategory\":\"内容分发网络\",\"keywords\":[{\"keyword\":\"边缘计算\",\"citationUrls\":[]},{\"keyword\":\"CDN\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"云安全\",\"citationUrls\":[]},{\"keyword\":\"内容分发网络\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Cloudflare",
+      "businessSummary": "一家美国公司，提供内容交付网络、互联网安全服务和分布式域名系统服务。",
+      "productCategory": "网络安全",
+      "competitors": [
+        {
+          "name": "Akamai",
+          "domain": "akamai.com"
+        },
+        {
+          "name": "Fastly",
+          "domain": "fastly.com"
+        },
+        {
+          "name": "Amazon Web Services",
+          "domain": "aws.amazon.com"
+        }
+      ],
+      "keywords": [
+        "CDN",
+        "网络安全",
+        "DNS",
+        "DDoS防护"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Cloudflare\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"一家美国公司，提供内容交付网络、互联网安全服务和分布式域名系统服务。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"网络安全\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Akamai\",\n      \"domain\": \"akamai.com\",\n      \"businessDescription\": \"一家美国公司，提供内容交付网络和云计算服务。\",\n      \"productCategory\": \"内容交付网络\",\n      \"keywords\": [\n        {\n          \"keyword\": \"CDN\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"云计算\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Fastly\",\n      \"domain\": \"fastly.com\",\n      \"businessDescription\": \"一家美国公司，提供内容交付网络和边缘计算服务。\",\n      \"productCategory\": \"内容交付网络\",\n      \"keywords\": [\n        {\n          \"keyword\": \"CDN\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"边缘计算\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Amazon Web Services\",\n      \"domain\": \"aws.amazon.com\",\n      \"businessDescription\": \"亚马逊提供的云计算平台。\",\n      \"productCategory\": \"云计算\",\n      \"keywords\": [\n        {\n          \"keyword\": \"云计算\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"CDN\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"CDN\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"网络安全\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"DNS\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"DDoS防护\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Fastly",
+      "domain": "fastly.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Akamai",
+      "domain": "akamai.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Akamai Technologies",
+      "domain": "akamai.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Amazon CloudFront",
+      "domain": "aws.amazon.com/cloudfront",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Amazon Web Services",
+      "domain": "aws.amazon.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Amazon Web Services (AWS)",
+      "domain": "aws.amazon.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://www.akamai.com/our-edge%22]%7D,%7B%22keyword%22:%22%E4%BA%91%E6%9C%8D%E5%8A%A1%22,%22citationUrls%22:[%22https://www.akamai.com/our-edge%22]%7D],%22citationUrls%22:[%22https://www.akamai.com/%22]%7D,%7B%22name%22:%22Amazon",
+      "domain": "akamai.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://aws.amazon.com/%22]%7D,%7B%22keyword%22:%22%E4%BA%91%E6%9C%8D%E5%8A%A1%22,%22citationUrls%22:[%22https://aws.amazon.com/%22]%7D],%22citationUrls%22:[%22https://aws.amazon.com/%22]%7D,%7B%22name%22:%22Fastly%22,%22domain%22:%22fastly.com%22,%22businessDescription%22:%22Fastly%E6%98%AF%E4%B8%80%E5%AE%B6%E6%8F%90%E4%BE%9B%E8%BE%B9%E7%BC%98%E8%AE%A1%E7%AE%97%E5%92%8C%E5%86%85%E5%AE%B9%E5%88%86%E5%8F%91%E7%BD%91%E7%BB%9C%E6%9C%8D%E5%8A%A1%E7%9A%84%E5%85%AC%E5%8F%B8",
+      "domain": "aws.amazon.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://www.fastly.com/%22]%7D,%7B%22keyword%22:%22CDN%22,%22citationUrls%22:[%22https://www.fastly.com/%22]%7D],%22citationUrls%22:[%22https://www.fastly.com/%22]%7D],%22brandKeywords%22:[%7B%22keyword%22:%22Cloudflare%22,%22citationUrls%22:[%22https://www.cloudflare.com/%22]%7D],%22unknowns",
+      "domain": "fastly.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": []
+}

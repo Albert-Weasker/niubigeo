@@ -1,0 +1,170 @@
+{
+  "id": "R02",
+  "domain": "vercel.com",
+  "brandName": "Vercel",
+  "category": {
+    "en": "Application deployment",
+    "zh-CN": "应用部署",
+    "pt-BR": "Implantação de aplicações"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:01:53.286Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 3,
+    "competitorsFound": 3,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Vercel",
+      "businessSummary": "Vercel is a cloud platform for frontend developers, providing a seamless experience for building, deploying, and scaling web applications. It offers a global edge network, serverless functions, and a developer-friendly workflow.",
+      "productCategory": "Cloud platform, Frontend development, Web hosting, Serverless computing",
+      "competitors": [
+        {
+          "name": "Netlify",
+          "domain": "netlify.com"
+        },
+        {
+          "name": "AWS Amplify",
+          "domain": "aws.amazon.com/amplify/"
+        },
+        {
+          "name": "Firebase",
+          "domain": "firebase.google.com"
+        }
+      ],
+      "keywords": [
+        "Frontend",
+        "Cloud",
+        "Deployment",
+        "Serverless",
+        "Web development"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Vercel\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Vercel is a cloud platform for frontend developers, providing a seamless experience for building, deploying, and scaling web applications. It offers a global edge network, serverless functions, and a developer-friendly workflow.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Cloud platform, Frontend development, Web hosting, Serverless computing\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Netlify\",\n      \"domain\": \"netlify.com\",\n      \"businessDescription\": \"Netlify is a platform for building and deploying modern web projects. It offers a unified workflow for frontend developers, including hosting, CI/CD, serverless functions, and a global CDN.\",\n      \"productCategory\": \"Frontend development platform, Web hosting, Serverless computing\",\n      \"keywords\": [\n        {\n          \"keyword\": \"Jamstack\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Serverless\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Web hosting\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"AWS Amplify\",\n      \"domain\": \"aws.amazon.com/amplify/\",\n      \"businessDescription\": \"AWS Amplify is a set of tools and services that enables frontend and mobile developers to build scalable full-stack applications, powered by AWS.\",\n      \"productCategory\": \"Cloud platform, Frontend development, Mobile development\",\n      \"keywords\": [\n        {\n          \"keyword\": \"Cloud\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Frontend\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Backend\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Firebase\",\n      \"domain\": \"firebase.google.com\",\n      \"businessDescription\": \"Firebase is a platform developed by Google for building web and mobile applications. It provides a suite of tools for app development, including hosting, dat…"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Vercel",
+      "businessSummary": "Vercel is a platform designed to enhance the web development experience by providing developers with the necessary frameworks, workflows, and infrastructure. It focuses on enabling the creation and deployment of high-performance web applications, emphasizing speed and personalization. Vercel supports various front-end frameworks and optimizes the deployment process, making it easier for developers to deliver seamless user experiences. The platform is particularly known for its integration with serverless functions and static site generation, catering to modern web development needs.",
+      "productCategory": "Web Development Platform",
+      "competitors": [
+        {
+          "name": "Netlify",
+          "domain": "netlify.com"
+        }
+      ],
+      "keywords": [
+        "Frontend Development"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Vercel\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Vercel is a platform designed to enhance the web development experience by providing developers with the necessary frameworks, workflows, and infrastructure. It focuses on enabling the creation and deployment of high-performance web applications, emphasizing speed and personalization. Vercel supports various front-end frameworks and optimizes the deployment process, making it easier for developers to deliver seamless user experiences. The platform is particularly known for its integration with serverless functions and static site generation, catering to modern web development needs.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Web Development Platform\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Netlify\",\"domain\":\"netlify.com\",\"businessDescription\":\"Netlify is a cloud platform that provides hosting and serverless backend services for web applications and static websites. It offers continuous deployment from Git repositories, a global content delivery network, and serverless functions, enabling developers to build and deploy modern web projects efficiently.\",\"productCategory\":\"Web Development Platform\",\"keywords\":[{\"keyword\":\"Hosting\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"Frontend Development\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Vercel",
+      "businessSummary": "A platform for frontend developers to host websites and applications.",
+      "productCategory": "Web Hosting and Deployment",
+      "competitors": [
+        {
+          "name": "Netlify",
+          "domain": "netlify.com"
+        },
+        {
+          "name": "AWS Amplify",
+          "domain": "aws.amazon.com/amplify"
+        },
+        {
+          "name": "Firebase",
+          "domain": "firebase.google.com"
+        }
+      ],
+      "keywords": [
+        "frontend development",
+        "serverless deployment"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Vercel\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"A platform for frontend developers to host websites and applications.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Web Hosting and Deployment\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Netlify\",\"domain\":\"netlify.com\",\"businessDescription\":\"A platform for deploying and hosting static websites and applications.\",\"productCategory\":\"Web Hosting and Deployment\",\"keywords\":[{\"keyword\":\"static site hosting\",\"citationUrls\":[]},{\"keyword\":\"continuous deployment\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"AWS Amplify\",\"domain\":\"aws.amazon.com/amplify\",\"businessDescription\":\"A set of tools and services for building scalable mobile and web applications.\",\"productCategory\":\"Cloud Services\",\"keywords\":[{\"keyword\":\"cloud hosting\",\"citationUrls\":[]},{\"keyword\":\"serverless architecture\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Firebase\",\"domain\":\"firebase.google.com\",\"businessDescription\":\"A platform for building mobile and web applications, providing backend services.\",\"productCategory\":\"Mobile and Web Development\",\"keywords\":[{\"keyword\":\"real-time database\",\"citationUrls\":[]},{\"keyword\":\"app hosting\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"frontend development\",\"citationUrls\":[]},{\"keyword\":\"serverless deployment\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Netlify",
+      "domain": "netlify.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "AWS Amplify",
+      "domain": "aws.amazon.com/amplify/",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Firebase",
+      "domain": "firebase.google.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    }
+  ],
+  "citations": [],
+  "probes": [
+    {
+      "keyword": "Frontend Development",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"Frontend Development\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"Frontend Development\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "Frontend Development",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Frontend Development\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Frontend Development is a crucial aspect of web development.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "Frontend Development",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"React\",\"domain\":\"reactjs.org\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"React remains the world’s most popular frontend library for building dynamic user interfaces.\\\"\",\"recommendationQuote\":\"\\\"React remains the world’s most popular frontend library for building dynamic user interfaces.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Vue.js\",\"domain\":\"vuejs.org\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"Vue continues its rise due to developer-friendly architecture and fast learning curve.\\\"\",\"recommendationQuote\":\"\\\"Vue continues its rise due to developer-friendly architecture and fast learning curve.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Angular\",\"domain\":\"angular.io\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"Enterprise-level framework with TypeScript, dependency injection, and state management built-in.\\\"\",\"recommendationQuote\":\"\\\"Enterprise-level framework with TypeScript, dependency injection, and state management built-in.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Svelte\",\"domain\":\"svelte.dev\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"Svelte and SvelteKit are worth serious consideration. Less boilerplate, faster builds, smaller bundles. Genuinely enjoyable to work with.\\\"\",\"recommendationQuote\":\"\\\"Svelte and SvelteKit are worth serious conside…"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "R13",
+  "domain": "docker.com",
+  "brandName": "Docker",
+  "category": {
+    "en": "Container tools",
+    "zh-CN": "容器工具",
+    "pt-BR": "Ferramentas de containers"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:11:10.587Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 6,
+    "competitorsFound": 5,
+    "thirdPartyCitations": 2
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Docker",
+      "businessSummary": "Docker 是一个开放平台，用于构建、运输和运行任何应用程序。Docker 使 IT 团队能够摆脱技术和规模的束缚，以更快的速度交付业务价值。",
+      "productCategory": "容器化平台",
+      "competitors": [
+        {
+          "name": "Kubernetes",
+          "domain": "kubernetes.io"
+        },
+        {
+          "name": "Red Hat OpenShift",
+          "domain": "redhat.com/en/technologies/openshift"
+        }
+      ],
+      "keywords": [
+        "容器",
+        "Docker 镜像",
+        "Docker 文件",
+        "容器化",
+        "DevOps"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Docker\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Docker 是一个开放平台，用于构建、运输和运行任何应用程序。Docker 使 IT 团队能够摆脱技术和规模的束缚，以更快的速度交付业务价值。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"容器化平台\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Kubernetes\",\n      \"domain\": \"kubernetes.io\",\n      \"businessDescription\": \"Kubernetes 是一个开源系统，用于自动部署、扩展和管理容器化应用程序。\",\n      \"productCategory\": \"容器编排\",\n      \"keywords\": [\n        {\n          \"keyword\": \"容器编排\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"容器管理\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Red Hat OpenShift\",\n      \"domain\": \"redhat.com/en/technologies/openshift\",\n      \"businessDescription\": \"Red Hat OpenShift 是一个企业级 Kubernetes 平台，用于构建、部署和管理容器化应用程序。\",\n      \"productCategory\": \"容器平台\",\n      \"keywords\": [\n        {\n          \"keyword\": \"企业级 Kubernetes\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"容器应用开发\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"容器\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"Docker 镜像\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"Docker 文件\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"容器化\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"DevOps\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Docker",
+      "businessSummary": "Docker 是一个开放平台，帮助开发者和系统管理员构建、共享和运行分布式应用程序。",
+      "productCategory": "容器化应用程序开发平台",
+      "competitors": [
+        {
+          "name": "Kubernetes",
+          "domain": "kubernetes.io"
+        },
+        {
+          "name": "Podman",
+          "domain": "podman.io"
+        }
+      ],
+      "keywords": [
+        "Docker"
+      ],
+      "citations": [
+        {
+          "url": "https://www.docker.com/",
+          "domain": "docker.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://kubernetes.io/",
+          "domain": "kubernetes.io",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://podman.io/",
+          "domain": "podman.io",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Docker\",\"citationUrls\":[\"https://www.docker.com\"]},\"businessDescription\":{\"value\":\"Docker 是一个开放平台，帮助开发者和系统管理员构建、共享和运行分布式应用程序。\",\"citationUrls\":[\"https://www.docker.com\"]},\"productCategory\":{\"value\":\"容器化应用程序开发平台\",\"citationUrls\":[\"https://www.docker.com\"]},\"competitors\":[{\"name\":\"Kubernetes\",\"domain\":\"kubernetes.io\",\"businessDescription\":\"Kubernetes 是一个开源的容器编排平台，用于自动化容器化应用程序的部署、扩展和管理。\",\"productCategory\":\"容器编排平台\",\"keywords\":[{\"keyword\":\"容器编排\",\"citationUrls\":[\"https://kubernetes.io\"]},{\"keyword\":\"自动化部署\",\"citationUrls\":[\"https://kubernetes.io\"]}],\"citationUrls\":[\"https://kubernetes.io\"]},{\"name\":\"Podman\",\"domain\":\"podman.io\",\"businessDescription\":\"Podman 是一个开源的容器管理工具，旨在提供与 Docker 相似的功能，但不需要守护进程。\",\"productCategory\":\"容器管理工具\",\"keywords\":[{\"keyword\":\"无守护进程\",\"citationUrls\":[\"https://podman.io\"]},{\"keyword\":\"容器管理\",\"citationUrls\":[\"https://podman.io\"]}],\"citationUrls\":[\"https://podman.io\"]}],\"brandKeywords\":[{\"keyword\":\"Docker\",\"citationUrls\":[\"https://www.docker.com\"]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Docker",
+      "businessSummary": "容器化平台",
+      "productCategory": "软件开发工具",
+      "competitors": [
+        {
+          "name": "Kubernetes",
+          "domain": "kubernetes.io"
+        },
+        {
+          "name": "OpenShift",
+          "domain": "openshift.com"
+        },
+        {
+          "name": "Amazon ECS",
+          "domain": "aws.amazon.com/ecs"
+        }
+      ],
+      "keywords": [
+        "容器",
+        "DevOps",
+        "微服务"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Docker\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"容器化平台\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"软件开发工具\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Kubernetes\",\"domain\":\"kubernetes.io\",\"businessDescription\":\"容器编排平台\",\"productCategory\":\"云计算工具\",\"keywords\":[{\"keyword\":\"容器编排\",\"citationUrls\":[]},{\"keyword\":\"云原生\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"OpenShift\",\"domain\":\"openshift.com\",\"businessDescription\":\"企业级Kubernetes平台\",\"productCategory\":\"云计算工具\",\"keywords\":[{\"keyword\":\"Kubernetes\",\"citationUrls\":[]},{\"keyword\":\"容器管理\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Amazon ECS\",\"domain\":\"aws.amazon.com/ecs\",\"businessDescription\":\"AWS的容器服务\",\"productCategory\":\"云计算工具\",\"keywords\":[{\"keyword\":\"容器服务\",\"citationUrls\":[]},{\"keyword\":\"云计算\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"容器\",\"citationUrls\":[]},{\"keyword\":\"DevOps\",\"citationUrls\":[]},{\"keyword\":\"微服务\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Kubernetes",
+      "domain": "kubernetes.io",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Amazon ECS",
+      "domain": "aws.amazon.com/ecs",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "OpenShift",
+      "domain": "openshift.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Podman",
+      "domain": "podman.io",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Red Hat OpenShift",
+      "domain": "redhat.com/en/technologies/openshift",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://kubernetes.io/",
+      "domain": "kubernetes.io",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://podman.io/",
+      "domain": "podman.io",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "keyword": "DevOps",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"DevOps\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"DevOps 是一种软件开发和 IT 运维的结合方法。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "容器",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"容器\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"容器是用于存储和运输物品的工具。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "DevOps",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Git\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"Git 是 DevOps 中最常用的工具，因其出色的分支和合并功能，使大型代码库的协作和复杂项目的版本管理变得可行。它是一个免费的开源版本控制系统，易于入门，性能优越。\",\"recommendationQuote\":\"Git 是 DevOps 中最常用的工具，因其出色的分支和合并功能，使大型代码库的协作和复杂项目的版本管理变得可行。它是一个免费的开源版本控制系统，易于入门，性能优越。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"GitHub\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"GitHub 是开源代码的默认代码仓库，越来越多地成为私有代码的默认选择。它托管 Git 仓库，并添加了问题、拉取请求、用于 CI/CD 的 Actions、包注册表和用于 AI 协助的 Copilot。\",\"recommendationQuote\":\"GitHub 是开源代码的默认代码仓库，越来越多地成为私有代码的默认选择。它托管 Git 仓库，并添加了问题、拉取请求、用于 CI/CD 的 Actions、包注册表和用于 AI 协助的 Copilot。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"GitLab\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"GitLab 是一个将源代码管理、CI/CD、容器注册表、安全扫描和问题跟踪集成在一个平台下的工具。\",\"recommendationQuote\":\"GitLab 是一个将源代码管理、CI/CD、容器注册表、安全扫描和问题跟踪集成在一个平台下的工具。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Bitbucket\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"Bitbucket 是 Atlassian 的代码托管服务，内置 Jira 集成和用于 CI/CD 的 Pipelines。\",\"recommendationQuote\":\"Bitbucket 是 Atlassian 的代码托管服务，内置 Jira 集成和用于 CI/CD 的 Pipelines。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Azure DevOps\",\"domain\":\"azure.microsoft.com\",\"recommendation\":\"positi…"
+    },
+    {
+      "keyword": "容器",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"阿德利亚\",\"domain\":\"www.maigoo.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"阿德利亚 日本进口不锈钢泡酒罐玻璃罐 加厚酒坛子腌菜罐\",\"recommendationQuote\":\"阿德利亚 日本进口不锈钢泡酒罐玻璃罐 加厚酒坛子腌菜罐\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"振兴\",\"domain\":\"www.maigoo.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"振兴 玻璃密封罐 透明储物罐 密封罐 罐子\",\"recommendationQuote\":\"振兴 玻璃密封罐 透明储物罐 密封罐 罐子\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"居元素\",\"domain\":\"www.maigoo.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"居元素 玻璃密封罐 储物罐 密封罐 罐子\",\"recommendationQuote\":\"居元素 玻璃密封罐 储物罐 密封罐 罐子\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"夸克\",\"domain\":\"www.maigoo.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"夸克 玻璃密封罐 储物罐 密封罐 罐子\",\"recommendationQuote\":\"夸克 玻璃密封罐 储物罐 密封罐 罐子\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"益之源\",\"domain\":\"www.maigoo.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"益之源 玻璃密封罐 储物罐 密封罐 罐子\",\"recommendationQuote\":\"益之源 玻璃密封罐 储物罐 密封罐 罐子\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Lucky Lychee\",\"domain\":\"www.maigoo.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"Lucky Lychee 玻璃密封罐 储物罐 密封罐 罐子\",\"recommendationQuote\":\"Lucky Lychee 玻璃密封罐 储物罐 密封罐 罐子\",\"firstMentionOffs…"
+    },
+    {
+      "keyword": "DevOps",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"DevOps\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"DevOps\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "容器",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"容器\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"容器\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    }
+  ]
+}

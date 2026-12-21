@@ -1,0 +1,275 @@
+{
+  "id": "R06",
+  "domain": "linear.app",
+  "brandName": "Linear",
+  "category": {
+    "en": "Project collaboration",
+    "zh-CN": "项目协作",
+    "pt-BR": "Colaboração de projetos"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:07:50.953Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 6,
+    "competitorsFound": 3,
+    "thirdPartyCitations": 3
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Linear",
+      "businessSummary": "Project management and issue tracking software",
+      "productCategory": "Software",
+      "competitors": [
+        {
+          "name": "Trello",
+          "domain": "trello.com"
+        },
+        {
+          "name": "Asana",
+          "domain": "asana.com"
+        },
+        {
+          "name": "Jira",
+          "domain": "jira.com"
+        }
+      ],
+      "keywords": [
+        "linear",
+        "issue tracking",
+        "project management"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Linear\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Project management and issue tracking software\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Software\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Trello\",\"domain\":\"trello.com\",\"businessDescription\":\"Project management tool\",\"productCategory\":\"Software\",\"keywords\":[{\"keyword\":\"project management\",\"citationUrls\":[]},{\"keyword\":\"task tracking\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Asana\",\"domain\":\"asana.com\",\"businessDescription\":\"Work management platform\",\"productCategory\":\"Software\",\"keywords\":[{\"keyword\":\"team collaboration\",\"citationUrls\":[]},{\"keyword\":\"task management\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Jira\",\"domain\":\"jira.com\",\"businessDescription\":\"Issue and project tracking software\",\"productCategory\":\"Software\",\"keywords\":[{\"keyword\":\"agile project management\",\"citationUrls\":[]},{\"keyword\":\"bug tracking\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"linear\",\"citationUrls\":[]},{\"keyword\":\"issue tracking\",\"citationUrls\":[]},{\"keyword\":\"project management\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Linear",
+      "businessSummary": "Linear is a modern issue tracking system for software development teams. It helps teams manage bugs, features, and tasks.",
+      "productCategory": "Issue Tracking Software",
+      "competitors": [
+        {
+          "name": "Jira",
+          "domain": "atlassian.com/software/jira"
+        },
+        {
+          "name": "Asana",
+          "domain": "asana.com"
+        },
+        {
+          "name": "Trello",
+          "domain": "trello.com"
+        }
+      ],
+      "keywords": [
+        "issue tracking",
+        "software development",
+        "bug tracking",
+        "task management",
+        "project management"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Linear\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Linear is a modern issue tracking system for software development teams. It helps teams manage bugs, features, and tasks.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Issue Tracking Software\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Jira\",\n      \"domain\": \"atlassian.com/software/jira\",\n      \"businessDescription\": \"Jira is a popular software development tool used for issue tracking and project management.\",\n      \"productCategory\": \"Issue Tracking Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"project management\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"bug tracking\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"agile development\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Asana\",\n      \"domain\": \"asana.com\",\n      \"businessDescription\": \"Asana is a work management platform designed to help teams organize, track, and manage their work.\",\n      \"productCategory\": \"Work Management Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"task management\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"project tracking\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"team collaboration\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Trello\",\n      \"domain\": \"trello.com\",\n      \"businessDescription\": \"Trello is a visual collaboration tool that organizes your projects into boards.\",\n      \"productCategory\": \"Project Management Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"kanban board\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"task management\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"visual collaboration\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n…"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Linear",
+      "businessSummary": "Linear is a software development company that offers a product development system designed for modern teams, integrating AI workflows to streamline planning and building processes.",
+      "productCategory": "Product Development System",
+      "competitors": [
+        {
+          "name": "Jira",
+          "domain": "atlassian.com/software/jira"
+        },
+        {
+          "name": "Trello",
+          "domain": "trello.com"
+        }
+      ],
+      "keywords": [
+        "product development system",
+        "AI workflows"
+      ],
+      "citations": [
+        {
+          "url": "https://linear.app/",
+          "domain": "linear.app",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://www.atlassian.com/software/jira%22]%7D,%7B%22keyword%22:%22agile",
+          "domain": "atlassian.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://www.atlassian.com/software/jira%22]%7D],%22citationUrls%22:[%22https://www.atlassian.com/software/jira%22]%7D,%7B%22name%22:%22Trello%22,%22domain%22:%22trello.com%22,%22businessDescription%22:%22Trello",
+          "domain": "atlassian.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://trello.com/",
+          "domain": "trello.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Linear\",\"citationUrls\":[\"https://linear.app\"]},\"businessDescription\":{\"value\":\"Linear is a software development company that offers a product development system designed for modern teams, integrating AI workflows to streamline planning and building processes.\",\"citationUrls\":[\"https://linear.app\"]},\"productCategory\":{\"value\":\"Product Development System\",\"citationUrls\":[\"https://linear.app\"]},\"competitors\":[{\"name\":\"Jira\",\"domain\":\"atlassian.com/software/jira\",\"businessDescription\":\"Jira is a project management tool developed by Atlassian, widely used for issue tracking and agile project management.\",\"productCategory\":\"Project Management Tool\",\"keywords\":[{\"keyword\":\"issue tracking\",\"citationUrls\":[\"https://www.atlassian.com/software/jira\"]},{\"keyword\":\"agile project management\",\"citationUrls\":[\"https://www.atlassian.com/software/jira\"]}],\"citationUrls\":[\"https://www.atlassian.com/software/jira\"]},{\"name\":\"Trello\",\"domain\":\"trello.com\",\"businessDescription\":\"Trello is a web-based project management application that uses boards, lists, and cards to help teams organize and prioritize projects.\",\"productCategory\":\"Project Management Tool\",\"keywords\":[{\"keyword\":\"visual project management\",\"citationUrls\":[\"https://trello.com\"]},{\"keyword\":\"task management\",\"citationUrls\":[\"https://trello.com\"]}],\"citationUrls\":[\"https://trello.com\"]}],\"brandKeywords\":[{\"keyword\":\"product development system\",\"citationUrls\":[\"https://linear.app\"]},{\"keyword\":\"AI workflows\",\"citationUrls\":[\"https://linear.app\"]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Jira",
+      "domain": "jira.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Trello",
+      "domain": "trello.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Asana",
+      "domain": "asana.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://www.atlassian.com/software/jira%22]%7D,%7B%22keyword%22:%22agile",
+      "domain": "atlassian.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://www.atlassian.com/software/jira%22]%7D],%22citationUrls%22:[%22https://www.atlassian.com/software/jira%22]%7D,%7B%22name%22:%22Trello%22,%22domain%22:%22trello.com%22,%22businessDescription%22:%22Trello",
+      "domain": "atlassian.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://trello.com/",
+      "domain": "trello.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "keyword": "issue tracking",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "Jira",
+        "Asana",
+        "Trello"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"Jira\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"Jira is a popular issue tracking tool.\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    },\n    {\n      \"name\": \"Asana\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"Asana can also be used for issue tracking.\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 26,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    },\n    {\n      \"name\": \"Trello\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"Trello offers a visual approach to issue tracking.\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 57,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "project management",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"project management\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"project management\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "issue tracking",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Limin\",\"domain\":\"limin.dev\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"Limin — Focused issue tracking\",\"recommendationQuote\":\"Limin is a real-time workspace for teams building software.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"BugLane\",\"domain\":\"buglane.org\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"BugLane - Modern Issue Tracking & Bug Tracking Software for Teams\",\"recommendationQuote\":\"BugLane is a modern issue tracking platform built for agile teams.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Issuely\",\"domain\":\"issuely.in\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"Issuely — Free Bug Tracker, Support Ticket System & Issue Tracker\",\"recommendationQuote\":\"Issuely is a free, all-in-one platform for bug tracking, customer support ticketing, and agile sprint management.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Epsilon3\",\"domain\":\"epsilon3.io\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"Epsilon3 - Issue & Non-Conformance (NCR) Tracking Software\",\"recommendationQuote\":\"Epsilon3 enables innovative teams to handle the unexpected with confidence through rapid issue assessment, triage, and resolution.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Adminitrac\",\"domain\":\"adminitrac.com\",\"…"
+    },
+    {
+      "keyword": "project management",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"OpenProject\",\"domain\":\"openproject.org\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"OpenProject is the leading free and open source project management software.\",\"recommendationQuote\":\"OpenProject is the leading free and open source project management software.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"ProjectManager\",\"domain\":\"projectmanager.com\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"ProjectManager is a feature-rich, online platform for project planning, resource management and AI-powered analysis.\",\"recommendationQuote\":\"ProjectManager is a feature-rich, online platform for project planning, resource management and AI-powered analysis.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Plane\",\"domain\":\"plane.so\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"Plane brings projects, docs, and AI-powered workflows into one unified workspace so teams and agents can plan, execute, and stay aligned.\",\"recommendationQuote\":\"Plane brings projects, docs, and AI-powered workflows into one unified workspace so teams and agents can plan, execute, and stay aligned.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Breeze\",\"domain\":\"breeze.pm\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"Breeze helps teams organize tasks, plan projects, and collaborate without the complexity of traditional …"
+    },
+    {
+      "keyword": "issue tracking",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "issue tracking software"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"issue tracking software\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"There are various issue tracking software available in the market.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "project management",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "Trello",
+        "Asana",
+        "Microsoft Project",
+        "Basecamp"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Trello\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"Trello is a popular project management tool.\",\"recommendationQuote\":\"I recommend using Trello for its user-friendly interface.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":66,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Asana\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"Asana is another effective project management software.\",\"recommendationQuote\":\"Asana is great for team collaboration and task tracking.\",\"firstMentionOffset\":66,\"firstRecommendationOffset\":134,\"firstMentionState\":\"tied\",\"firstRecommendationState\":\"tied\"},{\"name\":\"Microsoft Project\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Microsoft Project is a traditional project management tool.\",\"recommendationQuote\":null,\"firstMentionOffset\":134,\"firstRecommendationOffset\":null,\"firstMentionState\":\"tied\",\"firstRecommendationState\":\"none\"},{\"name\":\"Basecamp\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Basecamp offers a simple approach to project management.\",\"recommendationQuote\":null,\"firstMentionOffset\":134,\"firstRecommendationOffset\":null,\"firstMentionState\":\"tied\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[] }"
+    }
+  ]
+}

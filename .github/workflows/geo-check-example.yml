@@ -1,0 +1,30 @@
+name: AI Visibility Regression Check
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+jobs:
+  geo-visibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check AI visibility with NiubiGEO
+        uses: Albert-Weasker/niubigeo@v1
+        with:
+          api-key: ${{ secrets.NIUBIGEO_API_KEY }}
+          target: example.com
+          run-fresh: "true"
+          metric: recommendation
+          fail-under: "35"
+          report-path: geo-report.md
+
+      - name: Upload sanitized visibility report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: niubigeo-report
+          path: geo-report.md
+          if-no-files-found: ignore

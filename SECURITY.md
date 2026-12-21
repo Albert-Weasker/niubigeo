@@ -1,51 +1,16 @@
 # Security Policy
 
-NiubiGEO Community Edition is a self-hosted tool that uses user-provided AI provider keys.
+## Architecture & Credential Handling (`v1.0.0`)
 
-## Supported Versions
+NiubiGEO `v1.0.0` is a zero-backend static web client and local CLI:
 
-The current public target is:
+- **Web Workbench**: Runs entirely in your browser and sends requests directly to `https://api.niubigeo.ai/v1` (or your configured custom base URL). Your `ngk_live_...` key is stored only in browser `localStorage` or optional session-only memory and is never sent to any third-party proxy.
+- **CLI**: Saves credentials to `~/.config/niubigeo/config.json` with mode `0600` (owner read/write only) or reads `NIUBIGEO_API_KEY` from the environment.
+- **Exports**: Offline `.html`, `.md`, `.csv`, and `.json` exports run through a strict allowlist sanitizer that strips internal cost fields, prompts, and redacts any `ngk_live_...` / `Bearer` tokens.
 
-```text
-v0.1.0-alpha
-```
+## Reporting a Vulnerability
 
-Alpha versions are not considered stable for production environments.
+Please report security issues privately via GitHub Security Advisories at:
+https://github.com/Albert-Weasker/niubigeo/security/advisories/new
 
-## Secrets
-
-Never commit:
-
-- `.env`
-- Provider API keys
-- Customer domains or private prompts
-- Generated reports containing sensitive data
-- Local run directories with private evidence
-
-Use `.env.example` for documentation only.
-
-## Provider Key Handling
-
-Provider keys must remain provider-specific:
-
-- `OPENROUTER_API_KEY` calls OpenRouter only.
-- `OPENAI_API_KEY` calls OpenAI only.
-- `ANTHROPIC_API_KEY` calls Anthropic only.
-- `GEMINI_API_KEY` calls Google Gemini only.
-- `PERPLEXITY_API_KEY` calls Perplexity only.
-- `DEEPSEEK_API_KEY` calls DeepSeek only.
-
-OpenRouter-routed results must still be labeled as OpenRouter API results.
-
-## Reporting A Vulnerability
-
-For now, report vulnerabilities privately to the repository maintainers.
-
-Please include:
-
-- A short description.
-- Affected version or commit.
-- Steps to reproduce.
-- Whether secrets, provider keys, or generated reports can be exposed.
-
-Do not open a public issue for active key leakage or customer-data exposure.
+Do not open public issues containing live API keys or exploitable details.

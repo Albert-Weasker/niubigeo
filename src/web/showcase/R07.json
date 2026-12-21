@@ -1,0 +1,195 @@
+{
+  "id": "R07",
+  "domain": "canva.com",
+  "brandName": "Canva",
+  "category": {
+    "en": "Visual design",
+    "zh-CN": "视觉设计",
+    "pt-BR": "Design visual"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:08:28.472Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 3,
+    "competitorsFound": 6,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Canva",
+      "businessSummary": "在线图形设计平台",
+      "productCategory": "设计软件",
+      "competitors": [
+        {
+          "name": "Adobe",
+          "domain": "adobe.com"
+        },
+        {
+          "name": "Visme",
+          "domain": "visme.co"
+        },
+        {
+          "name": "Piktochart",
+          "domain": "piktochart.com"
+        }
+      ],
+      "keywords": [
+        "在线设计",
+        "图形设计工具"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Canva\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"在线图形设计平台\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"设计软件\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Adobe\",\"domain\":\"adobe.com\",\"businessDescription\":\"创意软件和服务提供商\",\"productCategory\":\"设计软件\",\"keywords\":[{\"keyword\":\"创意设计\",\"citationUrls\":[]},{\"keyword\":\"图形设计\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Visme\",\"domain\":\"visme.co\",\"businessDescription\":\"在线演示和图形设计工具\",\"productCategory\":\"设计软件\",\"keywords\":[{\"keyword\":\"演示工具\",\"citationUrls\":[]},{\"keyword\":\"图形设计\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Piktochart\",\"domain\":\"piktochart.com\",\"businessDescription\":\"信息图和演示设计工具\",\"productCategory\":\"设计软件\",\"keywords\":[{\"keyword\":\"信息图\",\"citationUrls\":[]},{\"keyword\":\"演示设计\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"在线设计\",\"citationUrls\":[]},{\"keyword\":\"图形设计工具\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Canva",
+      "businessSummary": "一个在线图形设计平台，允许用户创建社交媒体图形、演示文稿、海报、文档和其他视觉内容。",
+      "productCategory": "图形设计软件",
+      "competitors": [
+        {
+          "name": "Adobe",
+          "domain": "adobe.com"
+        },
+        {
+          "name": "Figma",
+          "domain": "figma.com"
+        },
+        {
+          "name": "VistaCreate",
+          "domain": "vistacreate.com"
+        }
+      ],
+      "keywords": [
+        "在线设计",
+        "图形编辑器",
+        "模板",
+        "视觉内容"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Canva\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"一个在线图形设计平台，允许用户创建社交媒体图形、演示文稿、海报、文档和其他视觉内容。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"图形设计软件\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Adobe\",\n      \"domain\": \"adobe.com\",\n      \"businessDescription\": \"一家提供创意和媒体解决方案的软件公司。\",\n      \"productCategory\": \"图形设计软件\",\n      \"keywords\": [\n        {\n          \"keyword\": \"Photoshop\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Illustrator\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"创意软件\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Figma\",\n      \"domain\": \"figma.com\",\n      \"businessDescription\": \"一个基于云的界面设计工具，用于协作。\",\n      \"productCategory\": \"用户界面设计工具\",\n      \"keywords\": [\n        {\n          \"keyword\": \"UI设计\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"协作设计\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"VistaCreate\",\n      \"domain\": \"vistacreate.com\",\n      \"businessDescription\": \"一个在线设计工具，用于创建社交媒体图形、演示文稿和营销材料。\",\n      \"productCategory\": \"图形设计工具\",\n      \"keywords\": [\n        {\n          \"keyword\": \"社交媒体图形\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"营销材料\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"在线设计\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"图形编辑器\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"模板\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"视觉内容\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Canva",
+      "businessSummary": "Canva是一款在线图形设计平台，提供用户友好的界面，创建各种视觉内容，包括演示文稿、社交媒体图形、海报等。",
+      "productCategory": "在线图形设计工具",
+      "competitors": [
+        {
+          "name": "Adobe Spark",
+          "domain": "spark.adobe.com"
+        }
+      ],
+      "keywords": [
+        "在线图形设计"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Canva\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Canva是一款在线图形设计平台，提供用户友好的界面，创建各种视觉内容，包括演示文稿、社交媒体图形、海报等。\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"在线图形设计工具\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Adobe Spark\",\"domain\":\"spark.adobe.com\",\"businessDescription\":\"Adobe Spark是一款由Adobe公司提供的在线设计工具，允许用户创建图形、网页和视频故事。\",\"productCategory\":\"在线设计工具\",\"keywords\":[{\"keyword\":\"在线设计工具\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"在线图形设计\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Adobe",
+      "domain": "adobe.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Adobe Spark",
+      "domain": "spark.adobe.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Figma",
+      "domain": "figma.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Piktochart",
+      "domain": "piktochart.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Visme",
+      "domain": "visme.co",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "VistaCreate",
+      "domain": "vistacreate.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": [
+    {
+      "keyword": "在线设计",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": true,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "Figma",
+        "Adobe Express"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"Canva\",\n      \"domain\": null,\n      \"recommendation\": \"positive\",\n      \"mentionQuote\": \"Canva 是一个流行的在线设计工具\",\n      \"recommendationQuote\": \"Canva 是一个流行的在线设计工具\",\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": 0,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"unique\"\n    },\n    {\n      \"name\": \"Figma\",\n      \"domain\": null,\n      \"recommendation\": \"positive\",\n      \"mentionQuote\": \"Figma 提供了强大的协作功能\",\n      \"recommendationQuote\": \"Figma 提供了强大的协作功能\",\n      \"firstMentionOffset\": 15,\n      \"firstRecommendationOffset\": 15,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"unique\"\n    },\n    {\n      \"name\": \"Adobe Express\",\n      \"domain\": null,\n      \"recommendation\": \"positive\",\n      \"mentionQuote\": \"Adobe Express 适合快速创建社交媒体内容\",\n      \"recommendationQuote\": \"Adobe Express 适合快速创建社交媒体内容\",\n      \"firstMentionOffset\": 31,\n      \"firstRecommendationOffset\": 31,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"unique\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "在线设计",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Mew.Design\",\"domain\":\"mew.design\",\"recommendation\":\"positive\",\"mentionQuote\":\"Mew.Design - 你的专属AI设计师\",\"recommendationQuote\":\"Mew.Design将你的创意,一键变成精美、可控编辑的设计作品。输入文字,收获美学与效率。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"妙图设计\",\"domain\":\"magiqsight.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"妙图设计 · 2026全站免费\",\"recommendationQuote\":\"妙图设计是一款免费的在线 AI 图像与设计工具箱，提供智能抠图、高清放大、AI 绘画、图片转 SVG、去水印、视频生成等 20+ 功能，浏览器打开即可使用。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"ProDesigner\",\"domain\":\"prodesigner.app\",\"recommendation\":\"positive\",\"mentionQuote\":\"专业设计工具:免费、私密,就在您的浏览器中。\",\"recommendationQuote\":\"ProDesigner 是一套为真实工作打造的免费在线平面设计工具：矢量化图像、压缩 GIF、制作抖动和半调效果、缩减 SVG 颜色、生成格纹图案等。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Fotor\",\"domain\":\"fotor.com.cn\",\"recommendation\":\"positive\",\"mentionQuote\":\"Fotor懒设计是最受欢迎的免费在线平面设计网站\",\"recommendationQuote\":\"Fotor是一款简单好用的照片美化应用，专注于提升图片品质，降低照片处理难度，几次点击就为照片换新装，滤镜效果出色，增强功能也值得一用。\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"青艺设计\",\"domain\":\"designtool.site\",\"recommendation\":\"positive\",\"mentionQuote\":\"青艺设计 • 专业设计师推荐的在线设计平台。从灵感到作品，只需一次点击！\",\"recommendationQuote\":\"免费的在线设计工具集合，包含AI生成、一键抠图、UI设计、图片压缩、格式转换、3D工具、一键PBR贴图生成等功能，无需下载即用即走！\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstM…"
+    },
+    {
+      "keyword": "在线设计",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "在线设计工具"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"在线设计工具\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"在线设计工具可以帮助用户轻松创建各种设计。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    }
+  ]
+}

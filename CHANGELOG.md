@@ -1,5 +1,13 @@
 # Changelog
 
+## NiubiGEO v1.0.0 - 2026-12-21
+
+- Rebuilt NiubiGEO as a standalone single-file native CLI (`darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `windows-x64.exe` with `SHA256SUMS` verification and zero Node.js runtime dependency), zero-backend static web workbench embedded directly inside the binary (`niubigeo ui`) and deployed via GitHub Pages, and zero-dependency isomorphic TypeScript SDK (`src/sdk`) talking directly to `https://api.niubigeo.ai/v1` via Bearer authentication.
+- Added one-line native installers (`install.sh` for macOS/Linux, `install.ps1` for Windows) and `niubigeo upgrade` self-update with SHA256 verification.
+- Removed the legacy Node.js local server, local database/file persistence, OpenRouter/Ollama BYOK backend, and 10 legacy Playwright configs. The `v0.3.3` self-hosted codebase is archived on the `legacy/v0.3-selfhosted` branch.
+- Added 5 workbench views (Diagnose, Competitors & Gaps, Monitoring, GEO Agent SSE, Exports & Usage + Webhooks), Light/Dark/System themes, trilingual `en` / `zh-CN` / `pt-BR` locales, 19 zero-key archived real showcase cases, IndexedDB local report caching, and strictly sanitized offline `.html` / `.md` / `.csv` / `.json` exports.
+- Added `action.yml` for zero-Node GitHub Actions CI visibility gates (`niubigeo ci check` downloading the standalone Linux binary directly from GitHub Releases), `SKILL.md` for AI coding assistants, and a minimal Alpine Nginx `Dockerfile`.
+
 ## NiubiGEO v0.3.3 - 2026-11-03
 
 - Add UTC date/model filters, per-observation keyword charts and CSV/JSON evidence exports.
@@ -8,7 +16,7 @@
 - Correct configured alias boundaries/Unicode matching and structured recommendation objects; preserve old history with a new matching protocol.
 - Include worker heartbeat/status, comparable Diff warnings, failed-model retry, tags and sampling controls from PR #248, and fixes from PR #247.
 - Clarify bilingual setup, result interpretation, local Ollama access and version documentation.
-- See [release and upgrade notes](docs/releases/v0.3.3.md) and the [73-issue triage ledger](docs/issue-triage-v0.3.3.md). Earlier releases: [v0.3.2](docs/releases/v0.3.2.md), [v0.3.1](docs/releases/v0.3.1.md), [v0.3.0](docs/releases/v0.3.0.md).
+- See [release and upgrade notes](https://github.com/Albert-Weasker/niubigeo/blob/legacy/v0.3-selfhosted/docs/releases/v0.3.3.md) and the [73-issue triage ledger](https://github.com/Albert-Weasker/niubigeo/blob/legacy/v0.3-selfhosted/docs/issue-triage-v0.3.3.md). Earlier releases: [v0.3.2](https://github.com/Albert-Weasker/niubigeo/blob/legacy/v0.3-selfhosted/docs/releases/v0.3.2.md), [v0.3.1](https://github.com/Albert-Weasker/niubigeo/blob/legacy/v0.3-selfhosted/docs/releases/v0.3.1.md), [v0.3.0](https://github.com/Albert-Weasker/niubigeo/blob/legacy/v0.3-selfhosted/docs/releases/v0.3.0.md).
 
 ## NiubiGEO v0.2.1 - 2026-09-28
 
@@ -23,7 +31,7 @@
 - Published the current project-based workbench: independent projects, model selection, monitoring configuration, domain recognition, cross-model evidence, keyword measurements and the scheduling worker.
 - Added synchronized English/Chinese READMEs, updated vector logos and 20 real-domain Markdown cases with original answers and screenshots. Ten cases are partial; failures remain visible.
 - The Docker image builds from the release tag's commit for Linux amd64 and arm64. Version, source labels, assets, project creation and persistence are checked before version tags and `latest` are written. Prereleases never update `latest`.
-- Published directly by maintainer authorization with the [known issues and acceptance gaps](docs/releases/v0.2.0.md) disclosed. Earlier blocked candidate records remain unchanged.
+- Published directly by maintainer authorization with the [known issues and acceptance gaps](https://github.com/Albert-Weasker/niubigeo/blob/legacy/v0.3-selfhosted/docs/releases/v0.2.0.md) disclosed. Earlier blocked candidate records remain unchanged.
 
 ## v0.2.0-rc.1 candidate - Unpublished
 

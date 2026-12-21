@@ -1,0 +1,287 @@
+{
+  "id": "R10",
+  "domain": "replit.com",
+  "brandName": "Replit",
+  "category": {
+    "en": "Online development",
+    "zh-CN": "在线开发",
+    "pt-BR": "Desenvolvimento online"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:09:40.386Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 3,
+    "competitorsFound": 7,
+    "thirdPartyCitations": 4
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Replit",
+      "businessSummary": "Replit is an online integrated development environment (IDE) that allows users to write, run, and share code in various programming languages directly from their web browser. It provides a collaborative coding environment, hosting capabilities, and tools for building and deploying applications.",
+      "productCategory": "Online IDE, Cloud Development Platform, Collaborative Coding",
+      "competitors": [
+        {
+          "name": "GitHub Codespaces",
+          "domain": "github.com"
+        },
+        {
+          "name": "Gitpod",
+          "domain": "gitpod.io"
+        },
+        {
+          "name": "AWS Cloud9",
+          "domain": "aws.amazon.com/cloud9/"
+        }
+      ],
+      "keywords": [
+        "online IDE",
+        "collaborative coding",
+        "run code online",
+        "coding platform",
+        "web development"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Replit\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Replit is an online integrated development environment (IDE) that allows users to write, run, and share code in various programming languages directly from their web browser. It provides a collaborative coding environment, hosting capabilities, and tools for building and deploying applications.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Online IDE, Cloud Development Platform, Collaborative Coding\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"GitHub Codespaces\",\n      \"domain\": \"github.com\",\n      \"businessDescription\": \"GitHub Codespaces is a cloud-based development environment that provides a full IDE experience directly in the browser or on a local machine. It integrates with GitHub repositories and offers pre-configured development environments.\",\n      \"productCategory\": \"Cloud IDE, Development Environment\",\n      \"keywords\": [\n        {\n          \"keyword\": \"cloud development\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"online IDE\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"coding environment\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Gitpod\",\n      \"domain\": \"gitpod.io\",\n      \"businessDescription\": \"Gitpod is an open-source online IDE that automates the provisioning of ready-to-code development environments. It integrates with Git repositories and allows developers to start coding in seconds.\",\n      \"productCategory\": \"Cloud IDE, Automated Development Environment\",\n      \"keywords\": [\n        {\n          \"keyword\": \"automated development\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"online IDE\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"cloud development\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"AWS Cloud9\",\n      \"domain\": \"aws.amazon.com/cloud9/\",\n      \"businessDescription\": \"AWS Cloud9…"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Replit",
+      "businessSummary": "An online platform that allows users to write, run, and share code in various programming languages.",
+      "productCategory": "Coding platform",
+      "competitors": [
+        {
+          "name": "GitHub",
+          "domain": "github.com"
+        },
+        {
+          "name": "Glitch",
+          "domain": "glitch.com"
+        },
+        {
+          "name": "CodePen",
+          "domain": "codepen.io"
+        }
+      ],
+      "keywords": [
+        "coding",
+        "programming",
+        "collaboration"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Replit\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"An online platform that allows users to write, run, and share code in various programming languages.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Coding platform\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"GitHub\",\"domain\":\"github.com\",\"businessDescription\":\"A platform for version control and collaboration, allowing developers to work together on projects.\",\"productCategory\":\"Code hosting and collaboration\",\"keywords\":[{\"keyword\":\"version control\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]},{\"keyword\":\"open source\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Glitch\",\"domain\":\"glitch.com\",\"businessDescription\":\"A platform for creating and sharing web applications and projects.\",\"productCategory\":\"Web development platform\",\"keywords\":[{\"keyword\":\"web applications\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]},{\"keyword\":\"coding\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"CodePen\",\"domain\":\"codepen.io\",\"businessDescription\":\"An online community for testing and showcasing user-created HTML, CSS, and JavaScript code snippets.\",\"productCategory\":\"Front-end development\",\"keywords\":[{\"keyword\":\"HTML\",\"citationUrls\":[]},{\"keyword\":\"CSS\",\"citationUrls\":[]},{\"keyword\":\"JavaScript\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"coding\",\"citationUrls\":[]},{\"keyword\":\"programming\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Replit",
+      "businessSummary": "Replit is an American technology company that developed an online integrated development environment (IDE) supporting various programming languages.",
+      "productCategory": "Online Integrated Development Environment (IDE)",
+      "competitors": [
+        {
+          "name": "GitHub Codespaces",
+          "domain": "github.com/codespaces"
+        },
+        {
+          "name": "Glitch",
+          "domain": "glitch.com"
+        },
+        {
+          "name": "CodeSandbox",
+          "domain": "codesandbox.io"
+        }
+      ],
+      "keywords": [
+        "Replit",
+        "Online IDE"
+      ],
+      "citations": [
+        {
+          "url": "https://replit.com/",
+          "domain": "replit.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://github.com/codespaces%22]%7D,%7B%22keyword%22:%22Cloud-based",
+          "domain": "github.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://github.com/codespaces%22]%7D],%22citationUrls%22:[%22https://github.com/codespaces%22]%7D,%7B%22name%22:%22Glitch%22,%22domain%22:%22glitch.com%22,%22businessDescription%22:%22Glitch",
+          "domain": "github.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://glitch.com/",
+          "domain": "glitch.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://codesandbox.io/",
+          "domain": "codesandbox.io",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Replit\",\"citationUrls\":[\"https://replit.com\"]},\"businessDescription\":{\"value\":\"Replit is an American technology company that developed an online integrated development environment (IDE) supporting various programming languages.\",\"citationUrls\":[\"https://replit.com\"]},\"productCategory\":{\"value\":\"Online Integrated Development Environment (IDE)\",\"citationUrls\":[\"https://replit.com\"]},\"competitors\":[{\"name\":\"GitHub Codespaces\",\"domain\":\"github.com/codespaces\",\"businessDescription\":\"GitHub Codespaces is a cloud-based development environment provided by GitHub, offering instant development environments for coding projects.\",\"productCategory\":\"Cloud-based Development Environment\",\"keywords\":[{\"keyword\":\"GitHub Codespaces\",\"citationUrls\":[\"https://github.com/codespaces\"]},{\"keyword\":\"Cloud-based Development Environment\",\"citationUrls\":[\"https://github.com/codespaces\"]}],\"citationUrls\":[\"https://github.com/codespaces\"]},{\"name\":\"Glitch\",\"domain\":\"glitch.com\",\"businessDescription\":\"Glitch is a collaborative platform for building and sharing web apps, providing an in-browser code editor and instant deployment.\",\"productCategory\":\"Collaborative Web App Platform\",\"keywords\":[{\"keyword\":\"Glitch\",\"citationUrls\":[\"https://glitch.com\"]},{\"keyword\":\"Collaborative Web App Platform\",\"citationUrls\":[\"https://glitch.com\"]}],\"citationUrls\":[\"https://glitch.com\"]},{\"name\":\"CodeSandbox\",\"domain\":\"codesandbox.io\",\"businessDescription\":\"CodeSandbox is an online code editor and prototyping tool that enables developers to create web applications quickly.\",\"productCategory\":\"Online Code Editor\",\"keywords\":[{\"keyword\":\"CodeSandbox\",\"citationUrls\":[\"https://codesandbox.io\"]},{\"keyword\":\"Online Code Editor\",\"citationUrls\":[\"https://codesandbox.io\"]}],\"citationUrls\":[\"https://codesandbox.io\"]}],\"brandKeywords\":[{\"keyword\":\"Replit\",\"citationUrls\":[\"https://replit.com\"]},{\"keyword\":\"Online IDE\",\"citationUrls\":[\"https://replit.com\"]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "GitHub Codespaces",
+      "domain": "github.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Glitch",
+      "domain": "glitch.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "AWS Cloud9",
+      "domain": "aws.amazon.com/cloud9/",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "CodePen",
+      "domain": "codepen.io",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "CodeSandbox",
+      "domain": "codesandbox.io",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "GitHub",
+      "domain": "github.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Gitpod",
+      "domain": "gitpod.io",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://codesandbox.io/",
+      "domain": "codesandbox.io",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://github.com/codespaces%22]%7D,%7B%22keyword%22:%22Cloud-based",
+      "domain": "github.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://github.com/codespaces%22]%7D],%22citationUrls%22:[%22https://github.com/codespaces%22]%7D,%7B%22name%22:%22Glitch%22,%22domain%22:%22glitch.com%22,%22businessDescription%22:%22Glitch",
+      "domain": "github.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://glitch.com/",
+      "domain": "glitch.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "keyword": "online IDE",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": true,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "CodeSandbox",
+        "Glitch",
+        "Gitpod"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Replit\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"Replit is a popular online IDE that supports multiple programming languages.\",\"recommendationQuote\":\"I recommend Replit for its user-friendly interface and collaborative features.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"CodeSandbox\",\"domain\":null,\"recommendation\":\"positive\",\"mentionQuote\":\"CodeSandbox is another excellent online IDE for web development.\",\"recommendationQuote\":\"CodeSandbox is highly recommended for its integration with GitHub and easy deployment.\",\"firstMentionOffset\":66,\"firstRecommendationOffset\":66,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Glitch\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Glitch allows you to create and share web applications easily.\",\"recommendationQuote\":null,\"firstMentionOffset\":134,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Gitpod\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Gitpod provides a cloud-based development environment.\",\"recommendationQuote\":null,\"firstMentionOffset\":174,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "online IDE",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Online IDE\",\"domain\":\"online-ide.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"Online IDE is a web-based tool powered by ACE code editor.\\\"\",\"recommendationQuote\":\"\\\"This tool can be used to learn, build, run, test your program.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Total.codes\",\"domain\":\"total.codes\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"A fast online IDE for popular languages with built-in AI help, instant launch, and zero friction.\\\"\",\"recommendationQuote\":\"\\\"Start coding without registration fees, hidden charges, or forced verification friction.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"OAHelper\",\"domain\":\"oahelper.in\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"OAHelper Online IDE is a free, browser-based code editor and compiler.\\\"\",\"recommendationQuote\":\"\\\"Write and execute C++, Python, Java, JavaScript, SQL, PostgreSQL and Bash without installing anything.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Codeground AI\",\"domain\":\"codeground.ai\",\"recommendation\":\"positive\",\"mentionQuote\":\"\\\"Codeground AI is the all-in-one developer platform.\\\"\",\"recommendationQuote\":\"\\\"Spin up cloud workspaces, run code in 15+ languages, conduct secure technical interviews and use a complete developer toolbox — all from a single browser tab.\\\"\",\"firstMentionOff…"
+    },
+    {
+      "keyword": "online IDE",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"online IDE\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"online IDE\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    }
+  ]
+}

@@ -2,360 +2,241 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/brand/niubigeo-lockup.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/brand/niubigeo-lockup-light.svg">
-    <img src="assets/brand/niubigeo-lockup-light.svg" width="336" alt="NiubiGEO">
+    <img src="assets/brand/niubigeo-lockup-light.svg" width="300" alt="NiubiGEO">
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Albert-Weasker/niubigeo/releases/tag/v0.3.3"><img src="assets/readme/version.svg" alt="NiubiGEO v0.3.3" width="172" height="28"></a>
-  <a href="LICENSE"><img src="assets/readme/license.svg" alt="Apache-2.0" width="172" height="28"></a>
-  <a href="docs/deployment/docker.en.md"><img src="assets/readme/self-hosted.svg" alt="Self-hosted" width="132" height="28"></a>
+  <strong>Open-source standalone CLI, TypeScript SDK, and zero-backend workbench for auditing brand visibility, competitor rankings, and citation gaps across AI search engines — powered by the NiubiGEO Platform API and Cloud.</strong>
 </p>
 
 <p align="center">
-  <a href="https://trendshift.io/repositories/212064?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-212064" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/212064" alt="Albert-Weasker%2Fniubigeo | Trendshift" width="250" height="55"/></a>
-  <a href="https://trendshift.io/repositories/212064?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-212064" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/212064/daily?language=TypeScript" alt="Albert-Weasker/niubigeo | Trendshift" width="250" height="55"></a>
-  <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-niubigeo" target="_blank" rel="noopener noreferrer"><img alt="NiubiGEO - Open-source AI visibility. Human-powered growth. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1256676&amp;theme=light&amp;t=1789989066112"></a>
+  <strong>Supported AI Engines:</strong>
+  ChatGPT · Perplexity · Claude · Gemini · DeepSeek · Doubao (豆包) · Kimi · Qwen (通义千问) · Tencent Yuanbao (腾讯元宝)
 </p>
-
-# Refuse black-box GEO scores. Put the evidence back in your hands.
-
-**An open-source GEO research tool for AI visibility, reproducible testing, competitors and evidence.**
-
-Enter a domain, compare model answers, inspect citations and repeat the same research later.
-
-> **Why pay $5,000+/year for a GEO SaaS dashboard?**
->
-> NiubiGEO is open source and self-hosted. Run it with your own model API keys, keep your research data in your environment and inspect the answer behind every observation.
-
-**Model API, hosting and infrastructure costs are separate.**
-
-**[Self-host](#quick-start) · [Official promotion platform](https://niubigeo.ai/) · [AI advisor](https://video.niubistar.com/niubigeo)**
 
 <p align="center">
-  <strong><a href="https://niubigeo.ai/">Website</a> · <a href="https://github.com/Albert-Weasker/niubigeo">GitHub</a> · <a href="README.zh-CN.md">简体中文</a> · UI: English, 简体中文, Português (Brasil) · <a href="#quick-start">Quick start</a> · <a href="#cases">20 real cases</a> · <a href="https://github.com/Albert-Weasker/niubigeo/releases">Releases</a> · <a href="https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo">Packages</a> · <a href="#docs">Docs</a></strong>
-  <br>
-  <a href="#features">Features</a> · <a href="#how-to">How to use it</a> · <a href="#monitoring">Monitoring</a> · <a href="#niubigeo-vs-commercial-ai-visibility-tools">Compare tools</a> · <a href="#why">Why NiubiGEO</a> · <a href="#sponsors">Sponsors</a> · <a href="#official-services">Official services</a> · <a href="docs/PRODUCT-GUIDE.md#faq">FAQ</a>
+  <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud</a> ·
+  <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API Docs</a> ·
+  <a href="https://albert-weasker.github.io/niubigeo/">Static Workbench Demo</a> ·
+  <a href="CHANGELOG.md#niubigeo-v100---2026-12-21">What's New in v1.0</a> ·
+  <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">Compare Tools</a> ·
+  <a href="https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_nav">GEO Principles</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
 </p>
-
-You have built a product, written the docs and worked to get the word out. When people ask AI for tools, does your product make it into the answer?
-
-**NiubiGEO is an open-source tool for tracking brand visibility and competitors in AI answers.** Start with a domain to see how different models describe your product and which competitors they name. Then test keywords to find out who appears in the answers. Open any result to inspect the original response and returned sources.
-
-<table>
-  <tr>
-    <td align="center" valign="middle">
-      <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=embed&amp;utm_medium=post_embed" target="_blank" rel="noopener noreferrer"><img alt="NiubiGEO" src="https://ph-files.imgix.net/288908d5-d98b-4bd1-bc0d-aabeaed87fe2.png?auto=compress,format&amp;codec=mozjpeg&amp;cs=strip&amp;fit=crop&amp;h=80&amp;w=80" width="64" height="64"></a>
-    </td>
-    <td valign="middle">
-      <strong>NiubiGEO</strong><br>
-      Open-source AI visibility. Human-powered growth.<br><br>
-      <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=embed&amp;utm_medium=post_embed" target="_blank" rel="noopener noreferrer">Check it out on Product Hunt →</a>
-    </td>
-  </tr>
-</table>
 
 ---
 
-## Why NiubiGEO exists
+## Live Demos: Developer CLI & Full Cloud Platform
 
-GEO tools can turn a complicated question into one unexplained number. NiubiGEO starts with the evidence instead:
+### 1. Standalone CLI Diagnostics & Streaming GEO Agent
+
+Run live domain or GitHub repository (`owner/repo`) audits, inspect third-party citation gaps against competitors, and stream multi-step Hosted GEO Agent runs via SSE straight from any terminal or CI — no Node.js runtime required:
+
+<p align="center">
+  <img src="./docs/assets/niubigeo-cli-demo.gif" alt="NiubiGEO v1.0 CLI Live Diagnosis on posthog.com and SSE Agent Stream" width="100%" />
+</p>
+
+### 2. NiubiGEO Cloud — Full Diagnosis, 190+ Citations & Global Execution
+
+Recorded live on [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_cloud_demo): multi-model brand audit for `posthog.com` (`Amplitude 8/30` vs `PostHog 7/30`), 190 third-party source citations linked to raw ChatGPT/AI answer evidence, and optional **Global Real-Device AI Testing & Off-Page Citation Execution** directly inside the Cloud workspace:
+
+<p align="center">
+  <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_cloud_demo">
+    <img src="./docs/assets/niubigeo-cloud-demo.gif" alt="NiubiGEO Cloud — Multi-Model Diagnosis, Competitor Leaderboard, 190 Citations, Raw Evidence, and Global Real-Device AI Testing" width="100%" />
+  </a>
+</p>
+
+---
+
+## NiubiGEO `v1.0` Architecture & Edition Matrix
 
 ```text
-Question → AI model → Original answer → Mentions → Competitors → Citations → Historical run
+Standalone Native Binary (niubigeo) / Zero-Backend Static SPA / GitHub Action / Coding Agent
+                    │
+                    │  Authorization: Bearer ngk_live_...
+                    ▼
+         https://api.niubigeo.ai/v1   (Stateless REST + SSE)
 ```
 
-You can inspect the answer, the conditions, the sources and the next run. A visibility result without its underlying answer is difficult to investigate.
+| Edition | What It Is | Deployment & Keys | Pricing / License |
+| :--- | :--- | :--- | :--- |
+| **Open-Source CLI, SDK & Workbench (`v1.0`)** | Single-file native `niubigeo` binary (macOS / Linux / Windows) with embedded static workbench (19 zero-key real showcase cases), zero-dependency TypeScript SDK, GitHub Action (`action.yml`), and coding-agent `SKILL.md` | **Zero Node.js, zero backend, zero database.** Browse archived showcase cases with no key; pass `ngk_live_...` for live runs (**no OpenRouter / OpenAI / Ollama BYOK required**) | `Apache-2.0` (open-source client is free; live API calls bill by credits) |
+| **NiubiGEO Platform API (`api.niubigeo.ai/v1`)** | Stateless REST endpoints (context, prompts, multi-AI probes, citation cleaning, analysis, competitor attribution, monitoring, webhooks) & SSE Hosted GEO Agent | Standard `Authorization: Bearer ngk_live_...` to live multi-AI web-search gateway | Pay-as-you-go credits at [niubigeo.ai/platform](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) (no mandatory monthly commitment) |
+| **NiubiGEO Cloud (`niubigeo.ai`)** | Fully managed multi-brand collaboration workspace, automated baseline monitoring, and full citation evidence canvas | Ready in browser; **no third-party model BYOK** | `Free` starter · transparent `Plus` / `Pro` plans · `Enterprise` |
+| **Global Human Execution & Real-Device Testing** | Multi-region real-device AI calibration, buyer outreach, and third-party community & authority-media citation placement | Triggered and verified directly from citation gaps inside [niubigeo.ai](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_matrix) | Pay-per-service with credits or custom `Enterprise` delivery |
 
-## Self-hosted research and data ownership
+> **`v0.3` → `v1.0` Architecture Note:** Starting with `v1.0.0`, NiubiGEO removes the legacy local Node/Docker database server and multi-provider OpenRouter/Ollama BYOK setup in favor of a single-file native binary + embedded static workbench + credit-based Platform API (`api.niubigeo.ai/v1`). See [CHANGELOG.md](CHANGELOG.md#niubigeo-v100---2026-12-21) for full changes, or browse the archived self-hosted codebase on [`legacy/v0.3-selfhosted`](https://github.com/Albert-Weasker/niubigeo/tree/legacy/v0.3-selfhosted).
 
-Your keywords, competitor lists, positioning questions and research history may be commercially sensitive. Self-hosting lets you choose where the data is stored, who can access it and which model providers receive queries. It does not imply zero data exposure: external model APIs may receive the prompts you send to them.
+---
 
-## A project that keeps moving
+## Quick Start
 
-NiubiGEO began with one question: **what does AI actually say about a product?** The project now connects multi-model testing, natural discovery, source evidence, repeatable runs and keyword monitoring. The next step is to make changes between runs easier to see.
+### Install Standalone Binary (Zero Node.js Dependency)
 
-## Project status
-
-| Stage | Focus | Status |
-| :--- | :--- | :--- |
-| v0.1 | AI visibility testing | Shipped |
-| v0.2 | Evidence and reproducibility | Shipped |
-| v0.2.1 | Multi-provider model connections | Shipped |
-| v0.3 | Keyword monitoring and structured research | Released |
-
-See the [monitoring section](#monitoring) and [release history](https://github.com/Albert-Weasker/niubigeo/releases) for verifiable updates.
-
-## Current release · v0.3.3
-
-Keyword history now supports UTC date/model filters, per-observation mention charts and CSV/JSON exports. Reports and measurement charts export their selected evidence. Repeated sampling also has a CLI with a request-count dry run. This release includes worker status, comparable Diff warnings, failed-model retries, tags and configured-alias fixes.
-
-[Release notes](docs/releases/v0.3.3.md) · [Read monitoring results](docs/monitoring-guide.md) · [Ollama setup](docs/ollama.md)
-
-## Previously shipped · v0.2.1
-
-- **Connect through platform logos**: 16 platform shortcuts open an API key form with the applicable endpoint prefilled.
-- **Mix model sources**: choose OpenRouter, direct provider APIs and custom OpenAI-compatible endpoints in the same test. Discover model IDs automatically or enter them manually.
-- **Keep results separate**: answers, citations and failures retain their endpoint, model and search setting, even when model names match.
-- **Browse the full model catalog**: filter by mainstream platform, source and search support. Custom search support is labeled unverified; structured analysis requires JSON Schema support.
-
-[Connection guide](docs/model-connections.md) · [Download v0.3.3](https://github.com/Albert-Weasker/niubigeo/releases/tag/v0.3.3) · [Docker installation](docs/deployment/docker.en.md)
-
-### v0.3 · Keyword Monitoring NEW / BETA
-
-v0.3 adds a separate Keyword Monitoring module in the workbench: define custom keywords, import batches, classify prompts as Discovery, Alternative, Comparison, Brand or Use case, start from AI Coding/SaaS/GEO/comparison templates, choose hourly/daily/weekly frequency, keep independent history, configure an optional brand and aliases, and compare snapshots in Diff View. [English guide](docs/keyword-monitoring.md) · [中文指南](docs/keyword-monitoring.zh-CN.md).
-
-This release does not include a separate competitor detection dashboard. The current v0.3 scope is keyword monitoring, independent history and change comparison.
-
-
-## What can you find out?
-
-- **How AI sees your product.** What does it call your brand, and what does it think you do? Do different models agree?
-- **Who else appears.** Which products does each model associate with yours? Do you or your competitors appear in keyword tests?
-- **Which words it associates with you.** Compare the keywords models connect to your brand and other products to find differences worth investigating.
-- **Where the results come from.** Inspect original answers, returned citations and changes across repeated tests.
-
-<details>
-<summary><strong>See the workbench: PostHog model answers and evidence links</strong></summary>
-
-[![PostHog: individual domain recognition results, descriptions, competing products and evidence links](assets/screenshots/v0.2.0-rc.1/R04-models.png)](examples/cases/R04/README.md)
-
-*Read what each model actually said, then open the sources to check. An original screenshot from the September 8, 2026 study. [Read the PostHog case](examples/cases/R04/README.md).*
-
-</details>
-
-<a id="quick-start"></a>
-<a id="3-minute-audit"></a>
-
-## Get started
-
-**Want to see it in action first? [Explore 20 real cases](examples/README.md).** No installation or API key needed.
-
-To test your own product, you will need Node.js 22.13+ and your own OpenRouter API key:
+Every release ships SHA256-verified standalone binaries for `darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, and `windows-x64.exe` on [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases).
 
 ```bash
-git clone --branch v0.3.3 --depth 1 https://github.com/Albert-Weasker/niubigeo.git
-cd niubigeo
-npm ci
-cp .env.example .env
+# macOS & Linux
+curl -fsSL https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.sh | sh
 ```
 
-Set `OPENROUTER_API_KEY` in `.env`, then start the app:
+```powershell
+# Windows (PowerShell)
+irm https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.ps1 | iex
+```
+
+### Step 1 — Explore 19 Real Cases Locally (No API Key Required)
 
 ```bash
-npm run server
+niubigeo ui --port 8787
 ```
 
-Open [**http://localhost:8787**](http://localhost:8787) to create your first project.
+Launches `http://127.0.0.1:8787` directly from the static workbench embedded inside the binary (or open the hosted static mirror at [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/)). Inspect **19 real archived showcase cases** (`PostHog`, `Vercel`, `Supabase`, `Sentry`, `Linear`, `Notion`, `Figma`, `Cloudflare`, `GitHub`, `GitLab`, `Docker`, and more) immediately with zero API key. Supports Light/Dark/System themes, `en` / `zh-CN` / `pt-BR`, IndexedDB local history caching, and offline sanitized `.html` / `.md` / `.csv` / `.json` report exports.
 
-Prefer a container? Follow the [Docker guide](docs/deployment/docker.en.md). Existing users should read [Backups and upgrades](docs/upgrade.md).
+| Light Mode — Diagnose & Raw Evidence | Dark Mode — Competitors & Source Gaps |
+| :---: | :---: |
+| ![NiubiGEO Open-Source Static Workbench Light Mode Diagnose](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO Open-Source Static Workbench Dark Mode Competitors and Gaps](./docs/assets/screenshots/workbench-dark-competitors.png) |
 
-<a id="how-to"></a>
+### Step 2 — Run Live Multi-AI Diagnostics from Terminal
 
-## How to use it
+Get a pay-as-you-go key (`ngk_live_...`) at [niubigeo.ai/platform](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_quickstart) (or paste it into the workbench top bar):
 
-1. **Enter a domain.** Create a project for your product. It is saved before you start testing.
-2. **Choose your models.** Search for and select one or more models, then set web search separately for each.
-3. **Save your configuration and start a test.** Models answer independently. If one fails, the other results remain available.
-4. **Open the results.** Review descriptions, competitors, keywords and sources. Open the original answer to check a finding.
-5. **Keep observing.** Confirm the keywords you want to test, then run keyword tests. Repeat measurements or set up scheduled monitoring to collect comparable records.
+```bash
+# Save API key locally (~/.config/niubigeo/config.json, chmod 0600)
+# Or set NIUBIGEO_API_KEY in your environment
+niubigeo auth set ngk_live_...
 
-Start with one model, then add more once you know what to look for. Reading the cases is free; testing your own project incurs model and search API charges.
+# Diagnose a commercial domain or GitHub repository and export a standalone sanitized report
+niubigeo diagnose posthog.com --out report.html
+niubigeo diagnose Albert-Weasker/niubigeo --json
 
-### Talk to the video advisor
+# Inspect competitor citation gaps, stream the Hosted GEO Agent, and audit credit usage
+niubigeo gaps posthog.com
+niubigeo agent "Profile posthog.com and output 2 prioritized citation fixes." --max-credits 30
+niubigeo usage
+```
 
-The workbench shows a small advisor card by default. Click it to open the [official advisor entry point](https://niubigeo.ai/advisor), which redirects to the [NiubiStar-hosted video advisor](https://video.niubistar.com/niubigeo). You do not need to provide an API key to use the advisor.
-
-The local workbench loads no third-party script, iframe or video for this card, and the link does not include project data or model API keys. Choose which project details to share during your conversation on the external service.
-
-To hide the card, set `NIUBIGEO_VIDEO_ADVISOR_ENABLED=false` in `.env` and restart the server, or recreate the web container with `docker compose up -d`. `0` and `off` also hide it. Local diagnostics continue to work with the card disabled. This link adds no payment requirement and does not change the Apache-2.0 license.
-
-<a id="features"></a>
-
-## From one answer to ongoing observation
-
-| What you want to do | What NiubiGEO provides |
-| :--- | :--- |
-| **Manage several products** | Each domain has its own project, configuration, runs and evidence. Switch projects without mixing products into one report. |
-| **Compare models** | Search, filter and select OpenRouter models. Inspect each model’s answer, result and errors, and retry a failed model separately. |
-| **Choose whether to use web search** | Set each model to offline or its supported native search mode. Results retain the actual execution conditions. |
-| **Understand brand and competitor descriptions** | Read business descriptions, categories, competing products and their associated keywords side by side. |
-| **See who appears without naming your brand** | Confirm keywords, then test them without including your target brand’s name. Inspect actual mentions, recommendations and original wording. |
-| **Check the evidence** | Original answers, text locations, Provider citations and ordinary answer URLs are shown separately. Failures and uncertainty remain on record. |
-| **Build a history** | Save what you want to measure, repeat tests or schedule them. Follow historical records and data points back to the answers behind them. |
-
-<a id="monitoring"></a>
-
-### From snapshot to Diff View
-
-A single answer is a snapshot. Repeated runs become an observation. The v0.3 keyword module makes the change explicit after two runs:
+Sample terminal output from a live run on `posthog.com`:
 
 ```text
-September                         October
-1. Cursor                         1. Claude Code ↑
-2. Windsurf                       2. Cursor ↓
-3. Claude Code                    3. Windsurf
-
-Sources: 3                       Sources: 4 (+1)
+PostHog (posthog.com)
+Mention: 100.0%  ·  Recommendation: 50.0%  ·  Top-Pick: 50.0%  ·  Citations: 5
+Platform: deepseek (100.0% / 50.0% / 50.0% / completed)
+Competitors: Matomo (50.0%), Amplitude (50.0%), Mixpanel (50.0%), OpenLens (50.0%)
+Third-Party Citations: databuddy.cc, datadab.com, github.com, selfhosting.sh, visionlabs.com
 ```
 
-The real Diff View compares the stored runs and shows added or removed recommendations, position changes and source links. The layout above is illustrative; its values are examples, not a published experiment. It does not invent a score or pretend that a single answer represents every AI system.
+### CLI Command Reference
 
-### Repeated measurements and scheduled monitoring
-
-The first domain test shows how models describe your product now. Confirm the competing products and keywords to measure that scope again or create a schedule. Previous records remain when your model selection changes; new models do not acquire invented history.
-
-Scheduled execution requires the [monitoring worker](docs/deployment/docker.en.md) to be running. [PostHog’s three recorded measurements](examples/cases/R04/README.md) include a scheduled run, with answers and failures available for each. A few minutes of repeated tests do not establish long-term growth.
-
-**[How it works in detail](docs/how-it-works.md)** · [Metrics and comparison conditions](docs/measurement-methodology.md) · [Known issues](docs/known-issues.md)
-
-<a id="cases"></a>
-
-## Three real examples
-
-| Notion | Figma | PostHog |
-| :--- | :--- | :--- |
-| [How models describe a product](#case-notion) | [Who appears without naming a brand](#case-figma) | [Sources and repeated tests](#case-posthog) |
-
-<a id="case-notion"></a>
-
-### Notion · One product, different descriptions
-
-In the `notion.so` test, models emphasized different aspects of the product: notes, a workspace and collaboration. They also named different competing products.
-
-Reading the answers side by side shows which capabilities each model mentioned, which it left out and which products it associated with Notion.
-
-These are descriptions from this test. Recognizing a domain after being asked about it is not the same as recommending it unprompted.
-
-**[Read Notion’s descriptions and competing products](examples/cases/R08/README.md)**
-
-<details>
-<summary>View Notion’s original model-results screenshot</summary>
-
-![Notion: descriptions, competing products and keywords returned by three models](assets/screenshots/v0.2.0-rc.1/R08-models.png)
-
-</details>
-
-<a id="case-figma"></a>
-
-### Figma · Who appears when the brand is not named?
-
-In a **Prototyping** keyword test that did not name Figma, two offline answers mainly explained the concept of prototyping. An answer with web search requested named Figma and described its prototyping features.
-
-This reveals which answers named an actual product and which only explained a concept. A brand mention, a positive description and an explicit recommendation are different things.
-
-> Figma’s prototyping tools make it easy to build and share high-fidelity, no-code, interactive prototypes.
-
-*Excerpt from the original answer: [GPT-4.1 mini · native search requested](examples/cases/R14/README.md#attempt-2afd57bb-3566-40f2-b339-995bd17b3687).*
-
-**[Explore the Figma keyword test](examples/cases/R14/README.md)**
-
-<a id="case-posthog"></a>
-
-### PostHog · Follow a source back to the answer
-
-In the **Feature Flags** test for PostHog, model responses returned citations to pages including a Splunk blog post. NiubiGEO stores these separately from ordinary URLs in the answer text.
-
-Follow a source to the corresponding answer and check where it appeared. A citation helps you inspect the response; it does not, by itself, explain why a model recommended something.
-
-The case also includes three closely spaced measurements, one triggered by a schedule. Each run includes its results and failures. These records demonstrate repeated testing, not long-term growth.
-
-**[Explore PostHog’s sources and repeated measurements](examples/cases/R04/README.md)**
-
-### 17 more products
-
-The collection covers **20 real domains**, each with at least one analyzable domain answer. **11 cases also ran keyword tests.** Every case includes its test conditions, results, original answers and screenshots, along with failures and unresolved findings.
-
-**[Browse all cases](examples/README.md)** · [Known issues](docs/known-issues.md)
-
----
-
-<a id="niubigeo-vs-commercial-ai-visibility-tools"></a>
-
-## Which AI visibility tool fits your team?
-
-**Choose NiubiGEO** when you want free access to the source, self-hosting, model choice with your own API key, and domain and keyword tests that you can trace back to the original evidence. You cover model, search and hosting costs.
-
-**Consider a commercial platform** when hosted services, marketing workflows or an existing search dataset matter more to you. The priorities below offer a starting point.
-
-| Tool and official site | Consider it when you need |
+| Command | Purpose |
 | :--- | :--- |
-| [Profound](https://www.tryprofound.com/) | AI brand monitoring, prompt-demand data and content marketing workflows. |
-| [Peec AI](https://peec.ai/) | AI search analytics and brand-performance tracking for marketing teams. |
-| [Otterly.AI](https://otterly.ai/) | AI search monitoring, content audits and optimization guidance. |
-| [Semrush AI Visibility](https://www.semrush.com/pricing/ai/) | AI visibility and brand-performance tracking within the Semrush product suite. |
-| [Ahrefs Brand Radar](https://ahrefs.com/brand-radar) | A brand visibility index, custom prompt tracking and search data. |
-| [AthenaHQ](https://athenahq.ai/) | AI search citation analysis, content-gap discovery and action guidance. |
-| [Scrunch](https://scrunch.com/) | Brand monitoring, citation analysis and content delivery for AI agents. |
+| `niubigeo login` / `auth set <key>` / `auth status` / `auth clear` | Save, verify, or remove `ngk_live_...` (`0600`); overridden by `NIUBIGEO_API_KEY` or `--key` |
+| `niubigeo ui [--port 8787]` | Serve the embedded zero-backend static web workbench locally |
+| `niubigeo diagnose <domain\|owner/repo>` | Multi-AI diagnosis (`--models`, `--atomic`, `--max-credits`, `--out report.html\|.md\|.csv\|.json`, `--json`, `--md`) |
+| `niubigeo gaps [target]` | Inspect competing brands and missing high-authority third-party citation URLs |
+| `niubigeo competitors list\|analysis\|diagnose` | Inspect tracked competitors or run an independent competitor diagnosis |
+| `niubigeo agent "<goal>" [--max-credits 30]` | Stream Hosted GEO Agent steps via SSE (`agent list\|inspect\|cancel`) |
+| `niubigeo monitoring list\|create\|snapshot\|diff` | Manage fixed-scope monitoring baselines and snapshot diffs |
+| `niubigeo usage` / `analytics --period weekly` / `logs --track api\|agent` | Audit credit balance, dual-track API vs Agent spend, and separated request/run logs |
+| `niubigeo webhooks list\|create\|rotate\|test\|deliveries` | Configure outbound webhooks and HMAC signing secrets |
+| `niubigeo ci check --target acme.com --fail-under 35` | Visibility regression gate (exits `0` on pass, `2` below threshold) |
+| `niubigeo upgrade [--version v1.x.y]` | Self-upgrade the standalone binary with SHA256 verification |
 
-*These are selection suggestions based on the linked official sites, checked on September 8, 2026, not a controlled benchmark or ranking. Check each vendor’s site for current plans and capabilities.*
+All atomic pipeline stages support `--json` and stdin/stdout pipes:
 
-<a id="why"></a>
-
-## Why we built NiubiGEO
-
-Product teams need more than a score. We want to know whether our product is being seen, where it is misunderstood, why a competitor appears in an answer and what to investigate next.
-
-Without the original answers, sources and test conditions, it is hard to know which findings to trust or where to spend your time and budget.
-
-NiubiGEO makes those questions easier to investigate: read different models’ answers, spot differences in descriptions and keywords, check the sources and keep observing. Where the evidence is missing, the result stays uncertain. Failed runs stay on record, too.
-
-### Where we want to go
-
-Give developers, small teams and brands a way to check for themselves how AI describes their products.
-
-An inaccurate description can point you back to your website or docs. Different keywords associated with competitors may reveal something worth investigating. After changing your content, you can test again and observe subsequent answers.
-
-We want NiubiGEO to help you find questions worth acting on and keep a record you can revisit. Publishing an article does not guarantee an AI recommendation, and one answer is not a permanent ranking.
-
-<a id="official-services"></a>
-
-## Optional help after diagnosis
-
-Optional official services cover **AI visibility diagnosis, human AI testing, GEO content improvements, and content creation and publishing**. Paid diagnosis provides original API answers, returned sources, human review and action suggestions; human testing captures actual answers from agreed web or app interfaces.
-
-Use the open-source edition independently, and bring in the team when you need help. [Explore product features and official services](docs/PRODUCT-GUIDE.md) · [Talk to the AI advisor](https://video.niubistar.com/niubigeo).
-
-<a id="learning-resources"></a>
-
-## GEO resources
-
-Learn about GEO on the official NiubiGEO website:
-
-[Resources overview](https://niubigeo.ai/resources) · [GEO principles](https://niubigeo.ai/resources/principles) · [Optimization methods](https://niubigeo.ai/resources/methods) · [GEO glossary](https://niubigeo.ai/resources/glossary).
-
-<a id="community"></a>
-
-## Open source, costs and community
-
-Community Edition is free, open source and self-hosted under **[Apache-2.0](LICENSE)**. Bring your own API key and pay for the models, search services and hosting you use.
-
-To contribute code, report an issue or join the discussion, open an [Issue](https://github.com/Albert-Weasker/niubigeo/issues) or a [Pull Request](https://github.com/Albert-Weasker/niubigeo/pulls).
-
-<a id="sponsors"></a>
-
-## Sponsors
-
-Thank you to the sponsors supporting NiubiGEO’s open-source development.
-
-<p align="center">
-  <a href="https://www.niubistar.com/"><strong>NiubiStar</strong></a>
-</p>
-
-NiubiStar supports NiubiGEO’s open-source development and provides the global human execution network and related promotion resources for optional official services. [Read about the relationship](docs/PRODUCT-GUIDE.md#niubistar--niubigeo).
-
-<a id="docs"></a>
-
-## Documentation and project links
-
-[GitHub repository](https://github.com/Albert-Weasker/niubigeo) · [Releases](https://github.com/Albert-Weasker/niubigeo/releases) · [Container packages](https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo) · [Report an issue](https://github.com/Albert-Weasker/niubigeo/issues) · [Contribute code](https://github.com/Albert-Weasker/niubigeo/pulls)
-
-- [How it works](docs/how-it-works.md) · [Architecture](docs/ARCHITECTURE.md)
-- [Measurement methodology](docs/measurement-methodology.md) · [Sources and evidence](docs/evidence-model.md)
-- [Deployment](docs/deployment/docker.en.md) · [Backups and upgrades](docs/upgrade.md)
-- [Known issues](docs/known-issues.md) · [Limitations](docs/limitations.md) · [Release notes](https://github.com/Albert-Weasker/niubigeo/releases/tag/v0.3.3)
-- [Contributing](CONTRIBUTING.md) · [Security policy](SECURITY.md) · [License](LICENSE)
+```bash
+niubigeo context profile https://posthog.com --json \
+  | niubigeo context prompts --count 6 --json \
+  | niubigeo probe --stream --json \
+  | niubigeo analyze --json
+```
 
 ---
 
-NiubiGEO observes Provider API responses, not results from consumer chat interfaces. Offline and web-enabled tests should be interpreted separately. Traditional search-engine rank tracking is not included.
+## CI/CD GitHub Action, TypeScript SDK & AI Coding Agents
+
+### GitHub Action (`action.yml`)
+
+Downloads the SHA256-verified Linux standalone binary directly from GitHub Releases (no Node.js setup step, ~1s startup). See [`.github/workflows/geo-check-example.yml`](.github/workflows/geo-check-example.yml):
+
+```yaml
+- name: Check AI visibility with NiubiGEO
+  uses: Albert-Weasker/niubigeo@v1
+  with:
+    api-key: ${{ secrets.NIUBIGEO_API_KEY }}
+    target: posthog.com
+    run-fresh: "true"
+    metric: recommendation
+    fail-under: "35"
+    report-path: geo-report.md
+```
+
+### TypeScript SDK (`src/sdk`)
+
+Zero runtime dependencies; works identically in Node 20+, Bun, Deno, and browsers using native `fetch` and Web Streams (installable directly from GitHub via `npm install github:Albert-Weasker/niubigeo` or vendored from [`src/sdk/`](src/sdk/)):
+
+```ts
+import { NiubiGEOClient } from "./src/sdk/index.js";
+
+const client = new NiubiGEOClient({
+  apiKey: process.env.NIUBIGEO_API_KEY!,
+});
+
+const me = await client.getMe();
+console.log("Available credits:", me.credits.available);
+
+const analytics = await client.getUsageAnalytics({ period: "weekly" });
+console.log(analytics.overview.api_spend.credits, analytics.overview.agent_spend.credits);
+
+const run = await client.createAgentRun({
+  goal: "Analyze competitor citation gaps for posthog.com",
+  max_credits: 30,
+  max_steps: 4,
+});
+
+for await (const event of client.streamAgentEvents(run.agent_run_id)) {
+  console.log(event.event, event.data);
+}
+```
+
+### AI Coding Agents (`SKILL.md`)
+
+Point **Claude Code**, **Cursor**, **Codex**, or **Gemini CLI** to [`SKILL.md`](SKILL.md) to run `niubigeo diagnose ... --json` and `niubigeo gaps ... --json` directly inside your repository while honoring explicit `--max-credits` guardrails.
+
+---
+
+## How NiubiGEO Compares
+
+| Dimension | NiubiGEO (Open-Source + Cloud + Execution) | Monitoring-Only GEO SaaS (Profound, Peec AI, Otterly.AI) | Traditional SEO Suites (Semrush, Ahrefs) |
+| :--- | :--- | :--- | :--- |
+| **Open-Source CLI, SDK & CI Gate** | Apache-2.0 standalone native CLI, TypeScript SDK, `action.yml` CI gate, `SKILL.md`, auditable sanitizer | Closed web dashboards; API access restricted to higher/enterprise tiers | Web suites with SEO-centric APIs; no open-source GEO CLI/workbench |
+| **Target Assets** | Commercial domains **and** GitHub open-source repositories (`owner/repo`) | Commercial domains & brands only | Commercial domains & search keywords |
+| **AI Engine Coverage** | Global (`ChatGPT`, `Perplexity`, `Claude`, `Gemini`, `DeepSeek`) + China (`Doubao`, `Kimi`, `Qwen`, `Tencent Yuanbao`) | Primarily Western English engines | Traditional SERP focus with limited AI overview add-ons |
+| **Pricing Entry & Billing** | Zero-key 19-case showcase + pay-as-you-go Platform API credits + transparent `Free` / `Plus` / `Pro` Cloud | Monthly subscription minimums or sales-gated enterprise contracts | Seat-based subscriptions plus paid AI add-ons |
+| **Post-Audit Execution** | Raw answer evidence + third-party citation gap URLs + optional **Global Real-Device AI Testing & off-page community/media placement** | Monitoring charts and recommendations only | SEO backlink/content tools; no real-device AI recommendation verification |
+
+Full side-by-side breakdowns: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_compare) ([vs Profound](https://niubigeo.ai/compare/niubigeo-vs-profound?utm_source=github&utm_medium=readme_compare) · [vs Peec AI & Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=readme_compare) · [vs Semrush & Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=readme_compare)).
+
+---
+
+## Documentation, Data Privacy & Legacy `v0.3`
+
+### Official Resources
+
+- **Cloud & Developer Platform:** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [Platform Console](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API Reference](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer)
+- **GEO Knowledge Base:** [GEO Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [GEO Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [GEO Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer)
+- **Comparisons & Global Execution:** [Compare Platforms](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer) · [Pricing & Global Human Execution](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
+- **Release Notes & Binaries:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
+
+### Credential Hygiene & Export Sanitization
+
+- **Local-only key storage:** CLI saves credentials to `~/.config/niubigeo/config.json` (`0600`) or reads `NIUBIGEO_API_KEY`. The static web workbench stores keys strictly in browser `localStorage` or session-only memory and sends `Authorization: Bearer` directly to `https://api.niubigeo.ai/v1`.
+- **Sanitized offline reports:** All exported `.html`, `.md`, `.csv`, and `.json` files pass through the allowlist sanitizer in [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts), stripping API keys, authorization tokens, and internal upstream metadata.
+- **Static Docker option:** Build a minimal Alpine Nginx container serving only `dist/web` via `docker build -t niubigeo-workbench . && docker run --rm -p 8787:8080 niubigeo-workbench`.
+
+### Legacy `v0.3.x` Self-Hosted Archive & License
+
+Need the earlier self-hosted Node.js BYOK architecture (OpenRouter / Ollama / local file storage)? It remains preserved on the [`legacy/v0.3-selfhosted`](https://github.com/Albert-Weasker/niubigeo/tree/legacy/v0.3-selfhosted) branch and the `v0.3.3` tag.
+
+Licensed under the [Apache-2.0 License](LICENSE).

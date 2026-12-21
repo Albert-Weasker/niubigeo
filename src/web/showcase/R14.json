@@ -1,0 +1,271 @@
+{
+  "id": "R14",
+  "domain": "figma.com",
+  "brandName": "Figma",
+  "category": {
+    "en": "Interface design",
+    "zh-CN": "界面设计",
+    "pt-BR": "Design de interface"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:11:49.400Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 6,
+    "competitorsFound": 3,
+    "thirdPartyCitations": 3
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Figma",
+      "businessSummary": "Figma is a cloud-based, collaborative design platform that enables real-time collaboration among product designers, UX/UI teams, and developers. It offers tools for designing, prototyping, and building products, facilitating seamless teamwork throughout the product development process.",
+      "productCategory": "Design and prototyping software",
+      "competitors": [
+        {
+          "name": "Adobe XD",
+          "domain": "adobe.com/products/xd.html"
+        },
+        {
+          "name": "Sketch",
+          "domain": "sketch.com"
+        },
+        {
+          "name": "InVision",
+          "domain": "invisionapp.com"
+        }
+      ],
+      "keywords": [
+        "collaborative design",
+        "real-time collaboration",
+        "design and prototyping"
+      ],
+      "citations": [
+        {
+          "url": "https://www.figma.com/",
+          "domain": "figma.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://www.adobe.com/products/xd.html%22]%7D,%7B%22keyword%22:%22wireframing%22,%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D,%7B%22keyword%22:%22animation%22,%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D,%7B%22keyword%22:%22prototyping%22,%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D],%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D,%7B%22name%22:%22Sketch%22,%22domain%22:%22sketch.com%22,%22businessDescription%22:%22Sketch",
+          "domain": "adobe.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://sketch.com/",
+          "domain": "sketch.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://www.invisionapp.com/",
+          "domain": "invisionapp.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Figma\",\"citationUrls\":[\"https://www.figma.com\"]},\"businessDescription\":{\"value\":\"Figma is a cloud-based, collaborative design platform that enables real-time collaboration among product designers, UX/UI teams, and developers. It offers tools for designing, prototyping, and building products, facilitating seamless teamwork throughout the product development process.\",\"citationUrls\":[\"https://www.figma.com\"]},\"productCategory\":{\"value\":\"Design and prototyping software\",\"citationUrls\":[\"https://www.figma.com\"]},\"competitors\":[{\"name\":\"Adobe XD\",\"domain\":\"adobe.com/products/xd.html\",\"businessDescription\":\"Adobe XD is a vector-based design tool developed by Adobe for web and mobile applications, offering features for wireframing, animation, and prototyping.\",\"productCategory\":\"Design and prototyping software\",\"keywords\":[{\"keyword\":\"vector-based design\",\"citationUrls\":[\"https://www.adobe.com/products/xd.html\"]},{\"keyword\":\"wireframing\",\"citationUrls\":[\"https://www.adobe.com/products/xd.html\"]},{\"keyword\":\"animation\",\"citationUrls\":[\"https://www.adobe.com/products/xd.html\"]},{\"keyword\":\"prototyping\",\"citationUrls\":[\"https://www.adobe.com/products/xd.html\"]}],\"citationUrls\":[\"https://www.adobe.com/products/xd.html\"]},{\"name\":\"Sketch\",\"domain\":\"sketch.com\",\"businessDescription\":\"Sketch is a vector graphics editor for macOS, primarily used for web and mobile UI/UX design, offering tools for vector editing, prototyping, and collaboration.\",\"productCategory\":\"Design and prototyping software\",\"keywords\":[{\"keyword\":\"vector graphics editor\",\"citationUrls\":[\"https://sketch.com\"]},{\"keyword\":\"UI/UX design\",\"citationUrls\":[\"https://sketch.com\"]},{\"keyword\":\"vector editing\",\"citationUrls\":[\"https://sketch.com\"]},{\"keyword\":\"prototyping\",\"citationUrls\":[\"https://sketch.com\"]}],\"citationUrls\":[\"https://sketch.com\"]},{\"name\":\"InVision\",\"domain\":\"invisionapp.com\",\"businessDescription\":\"InVision is a digital product design platform that provides tools for prototyping, collaboration, and workflow management, enabling teams to design and test user experiences.\",\"productCategory\":\"Design and prot…"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Figma",
+      "businessSummary": "Figma is a web-based vector graphics editor and prototyping tool. It is used for UI/UX design, interface design, and collaborative design work.",
+      "productCategory": "Design Software",
+      "competitors": [
+        {
+          "name": "Sketch",
+          "domain": "sketch.com"
+        },
+        {
+          "name": "Adobe XD",
+          "domain": "adobe.com/products/xd.html"
+        },
+        {
+          "name": "InVision",
+          "domain": "invisionapp.com"
+        }
+      ],
+      "keywords": [
+        "UI Design",
+        "UX Design",
+        "Prototyping",
+        "Collaboration",
+        "Vector Graphics Editor",
+        "Web-based Design Tool"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Figma\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Figma is a web-based vector graphics editor and prototyping tool. It is used for UI/UX design, interface design, and collaborative design work.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Design Software\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Sketch\",\n      \"domain\": \"sketch.com\",\n      \"businessDescription\": \"Sketch is a vector graphics editor for macOS, primarily used for user interface design. It is known for its focus on digital design workflows.\",\n      \"productCategory\": \"Design Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"UI Design\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Vector Graphics\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Prototyping\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Adobe XD\",\n      \"domain\": \"adobe.com/products/xd.html\",\n      \"businessDescription\": \"Adobe XD is a UI/UX design and collaboration tool developed by Adobe. It allows for the design, prototyping, and sharing of user experiences.\",\n      \"productCategory\": \"Design Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"UI/UX Design\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Prototyping\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Collaboration\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"InVision\",\n      \"domain\": \"invisionapp.com\",\n      \"businessDescription\": \"InVision is a digital product design platform that offers tools for prototyping, collaboration, and design workflow management.\",\n      \"productCategory\": \"Design Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"Prototyping\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Collaboration\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Design Workflow\",\n      …"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Figma",
+      "businessSummary": "A web-based app that allows users to design, prototype, and collaborate on user interface projects.",
+      "productCategory": "Design and Prototyping Tools",
+      "competitors": [
+        {
+          "name": "Adobe XD",
+          "domain": "adobe.com/xd"
+        },
+        {
+          "name": "Sketch",
+          "domain": "sketch.com"
+        },
+        {
+          "name": "InVision",
+          "domain": "invisionapp.com"
+        }
+      ],
+      "keywords": [
+        "collaboration",
+        "design",
+        "prototyping"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Figma\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"A web-based app that allows users to design, prototype, and collaborate on user interface projects.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Design and Prototyping Tools\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Adobe XD\",\"domain\":\"adobe.com/xd\",\"businessDescription\":\"A vector-based user experience design tool for web apps and mobile apps.\",\"productCategory\":\"Design and Prototyping Tools\",\"keywords\":[{\"keyword\":\"UI design\",\"citationUrls\":[]},{\"keyword\":\"prototyping\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Sketch\",\"domain\":\"sketch.com\",\"businessDescription\":\"A digital design toolkit for macOS, primarily used for UI and UX design.\",\"productCategory\":\"Design and Prototyping Tools\",\"keywords\":[{\"keyword\":\"vector graphics\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"InVision\",\"domain\":\"invisionapp.com\",\"businessDescription\":\"A digital product design platform that helps teams create and collaborate on prototypes.\",\"productCategory\":\"Design and Prototyping Tools\",\"keywords\":[{\"keyword\":\"prototyping\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"collaboration\",\"citationUrls\":[]},{\"keyword\":\"design\",\"citationUrls\":[]},{\"keyword\":\"prototyping\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Adobe XD",
+      "domain": "adobe.com/products/xd.html",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "InVision",
+      "domain": "invisionapp.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Sketch",
+      "domain": "sketch.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://www.adobe.com/products/xd.html%22]%7D,%7B%22keyword%22:%22wireframing%22,%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D,%7B%22keyword%22:%22animation%22,%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D,%7B%22keyword%22:%22prototyping%22,%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D],%22citationUrls%22:[%22https://www.adobe.com/products/xd.html%22]%7D,%7B%22name%22:%22Sketch%22,%22domain%22:%22sketch.com%22,%22businessDescription%22:%22Sketch",
+      "domain": "adobe.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://www.invisionapp.com/",
+      "domain": "invisionapp.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://sketch.com/",
+      "domain": "sketch.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "keyword": "Collaboration",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"Collaboration\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"Collaboration\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "Prototyping",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"Prototyping\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"Prototyping\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "Collaboration",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Collaboration\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"The concept of collaboration is essential in many fields.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "Prototyping",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Prototyping\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Prototyping is a crucial step in the product development process.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "Collaboration",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Nextcloud\",\"domain\":\"nextcloud.com\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"\\\"Nextcloud is a self-hosted open source content collaboration platform that provides the benefits of online collaboration without the compliance and security risks.\\\"\",\"recommendationQuote\":\"\\\"Nextcloud is the most popular open source self-hosted content collaboration platform you can download.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Chanty\",\"domain\":\"chanty.com\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"\\\"Chanty is the most secure and easy to use platform for messaging, video calling, and task management.\\\"\",\"recommendationQuote\":\"\\\"Over 75,000 companies use Chanty to be more productive.\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"ShareFile\",\"domain\":\"sharefile.com\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"\\\"ShareFile software brings secure file sharing, client collaboration, e-signature and automated workflows together in one secure, governed workspace.\\\"\",\"recommendationQuote\":\"\\\"Serving 7M+ daily users\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Moxn\",\"domain\":\"moxn.dev\",\"recommendation\":\"uncertain\",\"mentionQuote\":\"\\\"Moxn is the collaboration workspace for AI-native teams.\\\"\",\"recommendationQuote\":\"\\\"Sign up for a forever free account today.\\\"\",\"firstMentionOffset\":0,\"firs…"
+    },
+    {
+      "keyword": "Prototyping",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": true,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Figma\",\"domain\":\"figma.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"Figma’s prototyping tools make it easy to build and share high-fidelity, no-code, interactive prototypes. Design and prototype, all in Figma.\",\"recommendationQuote\":\"Figma’s prototyping tools make it easy to build and share high-fidelity, no-code, interactive prototypes. Design and prototype, all in Figma.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"}],\"unknowns\":[]}"
+    }
+  ]
+}

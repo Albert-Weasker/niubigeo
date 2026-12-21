@@ -1,71 +1,21 @@
 # Contributing to NiubiGEO
 
-Thanks for helping improve NiubiGEO Community Edition.
+## Local Development
 
-The project goal is narrow: make AI visibility monitoring trustworthy, self-hosted, and understandable without hiding the method behind a black-box score.
-
-## Development Setup
+Requires Node.js 20+.
 
 ```bash
-cp .env.example .env
-npm install
-npm run self-check
-npm run server
+npm ci
+npm run dev        # Vite dev server for the static web workbench (port 8787)
+npm run typecheck  # TypeScript checks for SDK, CLI, and Web
+npm test           # Vitest unit tests (SDK + CLI)
+npm run build      # Compile SDK/CLI (dist/sdk, dist/cli) + static SPA (dist/web)
+npm run test:e2e   # Playwright end-to-end tests against built static workbench
 ```
 
-Add at least one real provider key before running audits. Missing keys must not produce fake audit results.
+## Boundaries
 
-## Contribution Areas
-
-Good first contribution areas:
-
-- Provider adapters.
-- Prompt generation improvements.
-- Competitor entity confirmation.
-- Citation relevance classification.
-- Report wording and evidence links.
-- Bilingual UI and report copy.
-- Docker and installation polish.
-- Public sample reports based on non-sensitive real provider output.
-
-## Product Rules
-
-Contributions must follow these rules:
-
-- Real provider data only for audit results.
-- No mock provider in the core catalog.
-- API results must stay labeled as API results.
-- Provider keys cannot cross provider boundaries.
-- Ordinary web search cannot be used as a substitute for provider citations.
-- User-facing reports must answer business questions, not expose internal scorecards.
-- Every main report conclusion must link to supporting AI answers or sources.
-- Raw JSON, token cost, latency, prompt IDs, run IDs, SOV, and technical evidence sections must not appear in the main report.
-
-## Before Opening A Pull Request
-
-Run:
-
-```bash
-npm run self-check
-```
-
-Also check that your change does not commit secrets or generated private data:
-
-```bash
-rg -n "OPENROUTER|OPENAI|ANTHROPIC|GEMINI|PERPLEXITY|DEEPSEEK|api_key|secret|token" .
-```
-
-Do not include `.env`, customer reports, private prompts, private domains, or sensitive generated run data.
-
-## Documentation
-
-Run `npm run docs:check-links` after editing or moving documentation and linked files. This checks relative Markdown and embedded HTML links and images against Git-tracked targets; untracked local files do not satisfy the check. GitHub Actions runs the same check for pushes and pull requests. External URLs and page anchors are outside this check's scope.
-
-When changing report behavior, update:
-
-- `docs/REPORT_STANDARD.md`
-- `docs/CAPABILITY_MATRIX.md`
-- `README.md`
-- `README.zh-CN.md`
-
-When changing provider behavior, document the source label and key boundary.
+- Keep `src/sdk/` and `src/cli/` strictly zero-dependency (standard `fetch`, Web Streams, and Node.js built-ins only).
+- Do not introduce local server databases, backend API proxies, or third-party model keys into `main`.
+- Keep all browser request headers within the CORS allowlist of `https://api.niubigeo.ai` (`Authorization`, `Content-Type`, `Accept`, `Accept-Language`, `Idempotency-Key`, `X-Request-Id`).
+- All three web locales (`en`, `zh-CN`, `pt-BR`) must remain complete when adding UI keys.
