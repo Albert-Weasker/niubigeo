@@ -39,7 +39,7 @@ Pipe live AI recommendation rates, competitor pressure, and third-party citation
 
 ### NiubiGEO Cloud
 
-No vanity scores. Inspect full 4-model raw answers for `posthog.com`, trace 190 third-party citations (`Amplitude 8/30` vs `PostHog 7/30`), and launch **global real-device AI testing and off-page citation execution** directly from your workspace.
+Inspect full 4-model raw answers for `posthog.com`, trace 190 third-party citations (`Amplitude 8/30` vs `PostHog 7/30`), and launch **global real-device AI testing and off-page citation execution** directly from your workspace.
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_cloud_demo">
@@ -53,7 +53,7 @@ No vanity scores. Inspect full 4-model raw answers for `posthog.com`, trace 190 
 
 | Surface | Deliverables | Access | Pricing / License |
 | :--- | :--- | :--- | :--- |
-| **Open-Source CLI & Workbench** | Single-file `niubigeo` CLI, TypeScript SDK, 19-case static workbench, CI Action, Coding Agent `SKILL.md` | Zero-setup install | `Apache-2.0` |
+| **Open-Source CLI & Workbench** | Single-file `niubigeo` CLI, TypeScript SDK, 19-case static workbench, CI Action, Coding Agent `SKILL.md` | Single-binary install | `Apache-2.0` |
 | **NiubiGEO Platform API** | Live multi-AI web-search REST endpoints & streaming GEO Agent, `api.niubigeo.ai/v1` | `Bearer ngk_live_...` | [Pay-as-you-go credits](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) |
 | **NiubiGEO Cloud** | Multi-brand team workspace, automated baseline monitoring & raw answer evidence canvas, `niubigeo.ai` | Instant browser access | `Free` · `Plus` · `Pro` · `Enterprise` |
 | **Global Execution** | Multi-region real-device AI calibration, buyer outreach, technical community & authority-media placement | [Launch from citation gaps](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_matrix) | Credits / `Enterprise` |
@@ -74,13 +74,13 @@ curl -fsSL https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/instal
 irm https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.ps1 | iex
 ```
 
-### Explore 19 Real Cases Without an API Key
+### 19 Built-In Brand Audits
 
 ```bash
 niubigeo ui
 ```
 
-Opens `http://127.0.0.1:8787` with 19 archived real-world audits including `PostHog`, `Vercel`, `Supabase`, `Sentry`, `Linear`, `Notion`, `Figma`, and `Cloudflare`, with `en` / `zh-CN` / `pt-BR` and sanitized exports, or open [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/).
+Opens `http://127.0.0.1:8787` with 19 archived real-world audits including `PostHog`, `Vercel`, `Supabase`, `Sentry`, `Linear`, `Notion`, `Figma`, and `Cloudflare`, with `en` / `zh-CN` / `pt-BR` and report exports, or open [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/).
 
 | Light Mode — Diagnosis & Raw Evidence | Dark Mode — Competitors & Source Gaps |
 | :---: | :---: |
@@ -102,10 +102,26 @@ niubigeo usage
 
 ```text
 PostHog (posthog.com)
-Mention: 100.0%  ·  Recommendation: 50.0%  ·  Top-Pick: 50.0%  ·  Citations: 5
-Platform: deepseek (100.0% / 50.0% / 50.0% / completed)
-Competitors: Matomo (50.0%), Amplitude (50.0%), Mixpanel (50.0%), OpenLens (50.0%)
-Third-Party Citations: databuddy.cc, datadab.com, github.com, selfhosting.sh, visionlabs.com
+Mention: 75.0%  ·  Recommendation: 45.8%  ·  Top-Pick: 23.3%  ·  Citations: 190
+
+Platform    Mention  Recommend  Top Pick  Status
+──────────  ───────  ─────────  ────────  ─────────
+chatgpt     83.3%    50.0%      25.0%     completed
+perplexity  83.3%    50.0%      33.3%     completed
+claude      66.7%    41.7%      16.7%     completed
+gemini      66.7%    41.7%      16.7%     completed
+
+Competitor    Domain            Mentions  Share
+────────────  ────────────────  ────────  ─────
+Amplitude     amplitude.com     8         26.7%
+Mixpanel      mixpanel.com      7         23.3%
+LaunchDarkly  launchdarkly.com  5         16.7%
+
+Third-Party Domain  Channel             URL
+──────────────────  ──────────────────  ─────────────────────────────────────────────────────────────────
+dev.to              vertical_community  https://dev.to/lindesvard/how-i-accidentally-built-my-own-...
+selfhosting.sh      other_independent   https://selfhosting.sh/compare/posthog-vs-matomo
+hackceleration.com  other_independent   https://hackceleration.com/labs/best/product-analytics-startups
 ```
 
 ### Commands
@@ -193,12 +209,12 @@ Point **Claude Code**, **Cursor**, **Codex**, or **Gemini CLI** to [`SKILL.md`](
 
 ## Why NiubiGEO
 
-| Dimension | NiubiGEO | Black-Box Monitoring GEO SaaS (Profound, Peec AI, Otterly.AI) | Traditional SEO Suites (Semrush, Ahrefs) |
+| Dimension | NiubiGEO | Monitoring-Only GEO SaaS (Profound, Peec AI, Otterly.AI) | Traditional SEO Suites (Semrush, Ahrefs) |
 | :--- | :--- | :--- | :--- |
-| **Verifiable Raw Evidence** | Full model answers, exact third-party URLs, open-source CLI/SDK & auditable exports | Closed dashboards and opaque visibility scores | SERP rankings with thin AI overview widgets |
+| **Verifiable Raw Evidence** | Full model answers, exact third-party URLs, open-source CLI/SDK & auditable exports | Closed dashboards and aggregated scores | SERP rankings with thin AI overview widgets |
 | **Dual-Asset Coverage** | Commercial websites **and** GitHub open-source repositories | Domains and brand names only | Domains and search keywords |
 | **Global + China AI Engines** | ChatGPT, Perplexity, Claude, Gemini, DeepSeek, Doubao, Kimi, Qwen, Tencent Yuanbao | Primarily Western English engines | Traditional search engines first |
-| **Self-Serve Pay-As-You-Go** | Zero-key 19-case workbench, credit-based API, transparent `Free` / `Plus` / `Pro` Cloud | High monthly minimums or sales-gated enterprise contracts | Seat-based subscriptions plus paid AI add-ons |
+| **Self-Serve & Pay-As-You-Go** | 19 built-in brand audits, credit-based API, `Free` / `Plus` / `Pro` Cloud | High monthly minimums or sales-gated enterprise contracts | Seat-based subscriptions plus paid AI add-ons |
 | **Gap-to-Execution Delivery** | Global real-device AI testing plus turnkey community and authority-media citation placement | Monitoring and recommendations only | Backlink tools with no real-device AI verification |
 
 Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_compare) · [vs Profound](https://niubigeo.ai/compare/niubigeo-vs-profound?utm_source=github&utm_medium=readme_compare) · [vs Peec AI & Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=readme_compare) · [vs Semrush & Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=readme_compare)
@@ -211,6 +227,6 @@ Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=g
 - **GEO Library:** [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **Releases:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
-API keys stay strictly local in `~/.config/niubigeo/config.json` or browser `localStorage`, and exported reports are sanitized through [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts).
+Credentials are stored in `~/.config/niubigeo/config.json`; exported reports pass through field filtering in [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts).
 
 `v1.0` uses a single-file client connected to the cloud gateway, requiring no local database or OpenRouter / Ollama third-party keys; the legacy self-hosted codebase is archived on [`legacy/v0.3-selfhosted`](https://github.com/Albert-Weasker/niubigeo/tree/legacy/v0.3-selfhosted). Licensed under [Apache-2.0](LICENSE).
