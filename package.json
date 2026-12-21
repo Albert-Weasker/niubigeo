@@ -31,10 +31,12 @@
   },
   "exports": {
     ".": {
+      "bun": "./src/sdk/index.ts",
       "types": "./dist/sdk/index.d.ts",
       "import": "./dist/sdk/index.js"
     },
     "./sdk": {
+      "bun": "./src/sdk/index.ts",
       "types": "./dist/sdk/index.d.ts",
       "import": "./dist/sdk/index.js"
     }
@@ -59,6 +61,7 @@
     "test:e2e": "playwright test",
     "ui": "node ./bin/niubigeo.js ui",
     "cli": "node ./bin/niubigeo.js",
+    "prepare": "npm run build:node",
     "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {},
