@@ -1,0 +1,147 @@
+name: "NiubiGEO AI Visibility Gate"
+description: "Check brand or GitHub repository AI visibility via api.niubigeo.ai using the zero-dependency standalone niubigeo binary and fail CI when below threshold."
+branding:
+  icon: "eye"
+  color: "gray-dark"
+
+inputs:
+  api-key:
+    description: "NiubiGEO Developer API key (ngk_live_...)"
+    required: true
+  target:
+    description: "Enterprise domain (acme.com) or GitHub repo (owner/repo)"
+    required: false
+  brand-id:
+    description: "Existing NiubiGEO workspace brand_id"
+    required: false
+  run-id:
+    description: "Existing completed run_id to check without launching a new diagnosis"
+    required: false
+  fail-under:
+    description: "Minimum required rate (0-100 percentage or 0-1 ratio)"
+    required: true
+    default: "30"
+  metric:
+    description: "Metric to gate on: recommendation | mention | top_pick"
+    required: false
+    default: "recommendation"
+  models:
+    description: "Optional comma-separated AI platform IDs when launching a fresh diagnosis"
+    required: false
+  run-fresh:
+    description: "Run a fresh diagnosis before checking threshold (true/false)"
+    required: false
+    default: "false"
+  api-url:
+    description: "Override API gateway URL"
+    required: false
+    default: "https://api.niubigeo.ai"
+  report-path:
+    description: "Optional path to write a sanitized Markdown or HTML report"
+    required: false
+  version:
+    description: "Optional release tag (e.g. v1.0.0) or 'latest'"
+    required: false
+    default: "latest"
+
+outputs:
+  passed:
+    description: "Whether the visibility check passed (true/false)"
+    value: ${{ steps.gate.outputs.passed }}
+  actual-pct:
+    description: "Measured visibility percentage"
+    value: ${{ steps.gate.outputs.actual_pct }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Download standalone niubigeo binary & run visibility gate
+      id: gate
+      shell: bash
+      env:
+        NIUBIGEO_API_KEY: ${{ inputs.api-key }}
+        NIUBIGEO_API_URL: ${{ inputs.api-url }}
+        NIUBIGEO_VERSION: ${{ inputs.version }}
+      run: |
+        set -euo pipefail
+
+        ARCH_RAW="$(uname -m)"
+        case "$ARCH_RAW" in
+          x86_64|amd64)  ARCH="x64" ;;
+          arm64|aarch64) ARCH="arm64" ;;
+          *) echo "Unsupported runner arch: $ARCH_RAW" >&2; exit 1 ;;
+        esac
+
+        OS_RAW="$(uname -s)"
+        case "$OS_RAW" in
+          Linux)  OS="linux" ;;
+          Darwin) OS="darwin" ;;
+          *) echo "Unsupported runner OS: $OS_RAW" >&2; exit 1 ;;
+        esac
+
+        ASSET="niubigeo-${OS}-${ARCH}"
+        if [ "$NIUBIGEO_VERSION" = "latest" ]; then
+          BASE_URL="https://github.com/Albert-Weasker/niubigeo/releases/latest/download"
+        else
+          TAG="$NIUBIGEO_VERSION"
+          [[ "$TAG" == v* ]] || TAG="v$TAG"
+          BASE_URL="https://github.com/Albert-Weasker/niubigeo/releases/download/${TAG}"
+        fi
+
+        TMP_BIN_DIR="$(mktemp -d)"
+        trap 'rm -rf "$TMP_BIN_DIR"' EXIT
+
+        curl -fsSL --retry 3 "${BASE_URL}/${ASSET}" -o "${TMP_BIN_DIR}/niubigeo"
+        curl -fsSL --retry 3 "${BASE_URL}/SHA256SUMS" -o "${TMP_BIN_DIR}/SHA256SUMS"
+
+        EXPECTED_SHA="$(awk -v f="$ASSET" '$2 == f || $2 == "*"f { print $1; exit }' "${TMP_BIN_DIR}/SHA256SUMS")"
+        if command -v sha256sum >/dev/null 2>&1; then
+          ACTUAL_SHA="$(sha256sum "${TMP_BIN_DIR}/niubigeo" | awk '{ print $1 }')"
+        else
+          ACTUAL_SHA="$(shasum -a 256 "${TMP_BIN_DIR}/niubigeo" | awk '{ print $1 }')"
+        fi
+        if [ -z "$EXPECTED_SHA" ] || [ "$ACTUAL_SHA" != "$EXPECTED_SHA" ]; then
+          echo "SHA256 verification failed for ${ASSET}" >&2
+          exit 1
+        fi
+
+        chmod +x "${TMP_BIN_DIR}/niubigeo"
+        BIN="${TMP_BIN_DIR}/niubigeo"
+
+        if [ "${{ inputs.run-fresh }}" = "true" ] && [ -n "${{ inputs.target }}" ]; then
+          DIAG_ARGS=("diagnose" "${{ inputs.target }}")
+          if [ -n "${{ inputs.models }}" ]; then
+            DIAG_ARGS+=("--models" "${{ inputs.models }}")
+          fi
+          if [ -n "${{ inputs.report-path }}" ]; then
+            DIAG_ARGS+=("--out" "${{ inputs.report-path }}")
+          fi
+          "$BIN" "${DIAG_ARGS[@]}"
+        fi
+
+        CHECK_ARGS=("ci" "check" "--fail-under" "${{ inputs.fail-under }}" "--metric" "${{ inputs.metric }}" "--json")
+        if [ -n "${{ inputs.run-id }}" ]; then
+          CHECK_ARGS+=("--run" "${{ inputs.run-id }}")
+        elif [ -n "${{ inputs.brand-id }}" ]; then
+          CHECK_ARGS+=("--brand" "${{ inputs.brand-id }}")
+        elif [ -n "${{ inputs.target }}" ]; then
+          CHECK_ARGS+=("--target" "${{ inputs.target }}")
+        fi
+
+        set +e
+        OUT="$("$BIN" "${CHECK_ARGS[@]}")"
+        RC=$?
+        set -e
+        echo "$OUT"
+
+        if command -v jq >/dev/null 2>&1; then
+          PASSED="$(printf '%s' "$OUT" | jq -r '.passed // false' 2>/dev/null || echo "false")"
+          ACTUAL="$(printf '%s' "$OUT" | jq -r '.actual_pct // ""' 2>/dev/null || echo "")"
+        else
+          PASSED="$(printf '%s' "$OUT" | grep -o '"passed"[[:space:]]*:[[:space:]]*true' >/dev/null && echo "true" || echo "false")"
+          ACTUAL="$(printf '%s' "$OUT" | sed -n 's/.*"actual_pct"[[:space:]]*:[[:space:]]*\([0-9.]*\).*/\1/p' | head -n 1)"
+        fi
+
+        echo "passed=${PASSED}" >> "$GITHUB_OUTPUT"
+        echo "actual_pct=${ACTUAL}" >> "$GITHUB_OUTPUT"
+        exit $RC

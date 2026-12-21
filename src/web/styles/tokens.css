@@ -1,0 +1,151 @@
+:root,
+[data-theme="light"] {
+  --bg: #faf9f5;
+  --sidebar: #f4f2ec;
+  --surface: #ffffff;
+  --surface-2: #f4f2ec;
+  --surface-hover: #eeece4;
+  --border: #e8e6dc;
+  --border-strong: #d5d2c6;
+  --ink: #141413;
+  --ink-2: #5c5b55;
+  --ink-3: #838178;
+
+  --accent: #141413;
+  --accent-ink: #faf9f5;
+  --track-api: #2f6f55;
+  --track-api-soft: rgba(47, 111, 85, 0.11);
+  --track-api-border: rgba(47, 111, 85, 0.28);
+  --track-agent: #b86b35;
+  --track-agent-soft: rgba(184, 107, 53, 0.11);
+  --track-agent-border: rgba(184, 107, 53, 0.3);
+
+  --positive: #2f6f55;
+  --positive-soft: rgba(47, 111, 85, 0.1);
+  --warning: #a16207;
+  --warning-soft: rgba(161, 98, 7, 0.1);
+  --danger: #b91c1c;
+  --danger-soft: rgba(185, 28, 28, 0.09);
+
+  --shadow-sm: 0 1px 2px rgba(20, 20, 19, 0.04);
+  --shadow-md: 0 8px 24px rgba(20, 20, 19, 0.08);
+  --shadow-drawer: -12px 0 36px rgba(20, 20, 19, 0.12);
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #141413;
+  --sidebar: #181816;
+  --surface: #1c1c1a;
+  --surface-2: #242421;
+  --surface-hover: #2c2c28;
+  --border: #2c2c28;
+  --border-strong: #3d3d37;
+  --ink: #f4f2ec;
+  --ink-2: #b4b2a8;
+  --ink-3: #848279;
+
+  --accent: #f4f2ec;
+  --accent-ink: #141413;
+  --track-api: #4fb088;
+  --track-api-soft: rgba(79, 176, 136, 0.14);
+  --track-api-border: rgba(79, 176, 136, 0.34);
+  --track-agent: #df9157;
+  --track-agent-soft: rgba(223, 145, 87, 0.14);
+  --track-agent-border: rgba(223, 145, 87, 0.34);
+
+  --positive: #4fb088;
+  --positive-soft: rgba(79, 176, 136, 0.14);
+  --warning: #eab308;
+  --warning-soft: rgba(234, 179, 8, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.14);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --shadow-drawer: -14px 0 40px rgba(0, 0, 0, 0.52);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  height: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--border-strong);
+  outline-offset: 2px;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+@media print {
+  [data-theme="dark"] {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --border: #d5d2c6;
+    --ink: #141413;
+    --ink-2: #5c5b55;
+  }
+  .wb-sidebar,
+  .wb-topbar,
+  .wb-no-print {
+    display: none !important;
+  }
+}

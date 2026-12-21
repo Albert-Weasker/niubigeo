@@ -1,0 +1,147 @@
+{
+  "id": "R17",
+  "domain": "airtable.com",
+  "brandName": "Airtable",
+  "category": {
+    "en": "Data and collaboration",
+    "zh-CN": "数据与协作",
+    "pt-BR": "Dados e colaboração"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:13:05.301Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 4,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Airtable",
+      "businessSummary": "在线协作平台，提供数据库和项目管理工具",
+      "productCategory": "生产力工具",
+      "competitors": [
+        {
+          "name": "Notion",
+          "domain": "notion.so"
+        },
+        {
+          "name": "Trello",
+          "domain": "trello.com"
+        },
+        {
+          "name": "Asana",
+          "domain": "asana.com"
+        }
+      ],
+      "keywords": [
+        "在线数据库",
+        "协作工具"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Airtable\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"在线协作平台，提供数据库和项目管理工具\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"生产力工具\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Notion\",\"domain\":\"notion.so\",\"businessDescription\":\"综合笔记和项目管理工具\",\"productCategory\":\"生产力工具\",\"keywords\":[{\"keyword\":\"笔记应用\",\"citationUrls\":[]},{\"keyword\":\"项目管理\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Trello\",\"domain\":\"trello.com\",\"businessDescription\":\"基于看板的项目管理工具\",\"productCategory\":\"生产力工具\",\"keywords\":[{\"keyword\":\"看板\",\"citationUrls\":[]},{\"keyword\":\"任务管理\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Asana\",\"domain\":\"asana.com\",\"businessDescription\":\"团队协作和任务管理工具\",\"productCategory\":\"生产力工具\",\"keywords\":[{\"keyword\":\"团队协作\",\"citationUrls\":[]},{\"keyword\":\"任务分配\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"在线数据库\",\"citationUrls\":[]},{\"keyword\":\"协作工具\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Airtable",
+      "businessSummary": "Airtable是一家美国云协作服务公司，成立于2012年，提供电子表格、数据库和AI代理服务。",
+      "productCategory": "云协作平台",
+      "competitors": [
+        {
+          "name": "Notion",
+          "domain": "notion.so"
+        }
+      ],
+      "keywords": [
+        "云协作平台"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Airtable\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Airtable是一家美国云协作服务公司，成立于2012年，提供电子表格、数据库和AI代理服务。\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"云协作平台\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Notion\",\"domain\":\"notion.so\",\"businessDescription\":\"Notion是一款集笔记、任务管理和数据库功能于一体的协作工具。\",\"productCategory\":\"协作工具\",\"keywords\":[{\"keyword\":\"笔记\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"云协作平台\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Airtable",
+      "businessSummary": "A cloud collaboration service platform that combines the functionality of a spreadsheet with the power of a database.",
+      "productCategory": "数据库",
+      "competitors": [
+        {
+          "name": "Smartsheet",
+          "domain": "smartsheet.com"
+        },
+        {
+          "name": "Asana",
+          "domain": "asana.com"
+        },
+        {
+          "name": "Trello",
+          "domain": "trello.com"
+        }
+      ],
+      "keywords": [
+        "数据库",
+        "电子表格",
+        "协作",
+        "低代码",
+        "无代码",
+        "项目管理"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Airtable\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"A cloud collaboration service platform that combines the functionality of a spreadsheet with the power of a database.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"数据库\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Smartsheet\",\n      \"domain\": \"smartsheet.com\",\n      \"businessDescription\": \"A work execution platform that helps teams organize, track, and manage their work.\",\n      \"productCategory\": \"项目管理软件\",\n      \"keywords\": [\n        {\n          \"keyword\": \"项目管理\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"协作\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"工作流自动化\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Asana\",\n      \"domain\": \"asana.com\",\n      \"businessDescription\": \"A work management platform designed to help teams organize, track, and manage their work.\",\n      \"productCategory\": \"项目管理软件\",\n      \"keywords\": [\n        {\n          \"keyword\": \"任务管理\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"团队协作\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"项目跟踪\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Trello\",\n      \"domain\": \"trello.com\",\n      \"businessDescription\": \"A visual collaboration tool that organizes your projects into boards.\",\n      \"productCategory\": \"项目管理软件\",\n      \"keywords\": [\n        {\n          \"keyword\": \"看板\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"任务板\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"项目可视化\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"数据库\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"电子表格\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"协作\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"低代码\",\n      \"citat…"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Asana",
+      "domain": "asana.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Notion",
+      "domain": "notion.so",
+      "models": [
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Trello",
+      "domain": "trello.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Smartsheet",
+      "domain": "smartsheet.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": []
+}

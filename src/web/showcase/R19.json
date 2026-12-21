@@ -1,0 +1,209 @@
+{
+  "id": "R19",
+  "domain": "n8n.io",
+  "brandName": "n8n",
+  "category": {
+    "en": "Workflow automation",
+    "zh-CN": "工作流自动化",
+    "pt-BR": "Automação de fluxos"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:14:03.395Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 6,
+    "competitorsFound": 4,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "n8n",
+      "businessSummary": "一个开源的、可扩展的工作流自动化工具，允许用户连接各种应用程序和服务，并自动化重复性任务。",
+      "productCategory": "工作流自动化",
+      "competitors": [
+        {
+          "name": "Zapier",
+          "domain": "zapier.com"
+        },
+        {
+          "name": "Make (formerly Integromat)",
+          "domain": "make.com"
+        },
+        {
+          "name": "IFTTT",
+          "domain": "ifttt.com"
+        }
+      ],
+      "keywords": [
+        "工作流自动化",
+        "开源",
+        "节点式编程",
+        "集成"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"n8n\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"一个开源的、可扩展的工作流自动化工具，允许用户连接各种应用程序和服务，并自动化重复性任务。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"工作流自动化\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Zapier\",\n      \"domain\": \"zapier.com\",\n      \"businessDescription\": \"一个流行的集成平台，允许用户连接不同的Web应用程序并自动化工作流程。\",\n      \"productCategory\": \"工作流自动化\",\n      \"keywords\": [\n        {\n          \"keyword\": \"工作流自动化\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"应用集成\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Make (formerly Integromat)\",\n      \"domain\": \"make.com\",\n      \"businessDescription\": \"一个强大的可视化自动化平台，用于连接应用程序和创建复杂的工作流程。\",\n      \"productCategory\": \"工作流自动化\",\n      \"keywords\": [\n        {\n          \"keyword\": \"工作流自动化\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"可视化编程\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"IFTTT\",\n      \"domain\": \"ifttt.com\",\n      \"businessDescription\": \"一个简单的服务，用于连接应用程序和设备，创建基于触发器的自动化。\",\n      \"productCategory\": \"工作流自动化\",\n      \"keywords\": [\n        {\n          \"keyword\": \"工作流自动化\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"物联网\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"工作流自动化\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"开源\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"节点式编程\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"集成\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "n8n",
+      "businessSummary": "n8n是一款可扩展的工作流自动化工具，允许用户通过开放模型将任何事物连接到一切。",
+      "productCategory": "工作流自动化平台",
+      "competitors": [],
+      "keywords": [
+        "工作流自动化",
+        "可扩展"
+      ],
+      "citations": [
+        {
+          "url": "https://n8n.io/",
+          "domain": "n8n.io",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"n8n\",\"citationUrls\":[\"https://n8n.io\"]},\"businessDescription\":{\"value\":\"n8n是一款可扩展的工作流自动化工具，允许用户通过开放模型将任何事物连接到一切。\",\"citationUrls\":[\"https://n8n.io\"]},\"productCategory\":{\"value\":\"工作流自动化平台\",\"citationUrls\":[\"https://n8n.io\"]},\"competitors\":[],\"brandKeywords\":[{\"keyword\":\"工作流自动化\",\"citationUrls\":[\"https://n8n.io\"]},{\"keyword\":\"可扩展\",\"citationUrls\":[\"https://n8n.io\"]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "n8n",
+      "businessSummary": "开源自动化工作流工具",
+      "productCategory": "自动化软件",
+      "competitors": [
+        {
+          "name": "Zapier",
+          "domain": "zapier.com"
+        },
+        {
+          "name": "Integromat",
+          "domain": "integromat.com"
+        }
+      ],
+      "keywords": [
+        "开源",
+        "工作流自动化"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"n8n\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"开源自动化工作流工具\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"自动化软件\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Zapier\",\"domain\":\"zapier.com\",\"businessDescription\":\"在线自动化工具\",\"productCategory\":\"自动化软件\",\"keywords\":[{\"keyword\":\"自动化\",\"citationUrls\":[]},{\"keyword\":\"工作流\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Integromat\",\"domain\":\"integromat.com\",\"businessDescription\":\"在线自动化平台\",\"productCategory\":\"自动化软件\",\"keywords\":[{\"keyword\":\"自动化\",\"citationUrls\":[]},{\"keyword\":\"集成\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"开源\",\"citationUrls\":[]},{\"keyword\":\"工作流自动化\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Zapier",
+      "domain": "zapier.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "IFTTT",
+      "domain": "ifttt.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Integromat",
+      "domain": "integromat.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Make (formerly Integromat)",
+      "domain": "make.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": [
+    {
+      "keyword": "工作流自动化",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Power Automate\",\"domain\":\"www.microsoft.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"Power Automate：业务流程工作流自动化 | Microsoft Power Platform\",\"recommendationQuote\":\"Power Automate：业务流程工作流自动化 | Microsoft Power Platform\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Slickflow\",\"domain\":\"www.slickflow.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"Slickflow - AI多智能体工作流引擎 | LLM · RAG · Agent\",\"recommendationQuote\":\"Slickflow - AI多智能体工作流引擎 | LLM · RAG · Agent\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"FlowSpark\",\"domain\":\"flowspark.net\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"FlowSpark - 企业级AI智能体 | 智能工作流自动化平台\",\"recommendationQuote\":\"FlowSpark - 企业级AI智能体 | 智能工作流自动化平台\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Atlassian\",\"domain\":\"www.atlassian.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"自动化 - 内置于 Atlassian 平台 | Atlassian\",\"recommendationQuote\":\"自动化 - 内置于 Atlassian 平台 | Atlassian\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Zoho Flow\",\"domain\":\"www.zoho.com.cn\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"Zoho Flow：自动化工作流的集成平台\",\"recommendationQuote\":\"Zoho Flow：自动化工作流的集成平台\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"n…"
+    },
+    {
+      "keyword": "开源",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"ByteZoneX\",\"domain\":\"www.bytezonex.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"ByteZoneX 提供了按用途、平台、部署方式和开源状态筛选开源工具与软件的功能。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"多码网\",\"domain\":\"www.somanycode.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"多码网是一个免费公益的代码项目分享网站，收录了 52,489+ 个开源源码项目与 663+ 个 Awesome 精选合集。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"云图AI\",\"domain\":\"www.yuntusuo.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"云图AI 聚合 AI 工具、Agent 框架、Workflow、数据库、DevOps 与云原生软件，提供项目介绍、GitHub 数据、官方下载地址、替代产品和 Docker 部署指南。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"GitHubStore\",\"domain\":\"githubstore.cc\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"GitHubStore 精选 AI 工具、智能体与 MCP 技能，实时评分与趋势追踪。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"ReelOS.ai\",\"domain\":\"www.reelos.ai\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"ReelOS.ai 提供了一个开源方案库，收录了 1158 个开源与部分开源项目，涵盖 11 个领域。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"B3log\",\"domain\":\"b3log.org\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"B3l…"
+    },
+    {
+      "keyword": "工作流自动化",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"工作流自动化\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"工作流自动化\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "开源",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"开源\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"开源\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "工作流自动化",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"工作流自动化\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"工作流自动化\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "开源",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "开源软件",
+        "Linux",
+        "Apache",
+        "Git"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"开源软件\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"开源软件是指源代码公开的软件，任何人都可以查看、使用、修改和分发。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Linux\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"例如，Linux是一个著名的开源操作系统。\",\"recommendationQuote\":null,\"firstMentionOffset\":45,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Apache\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Apache是一个流行的开源Web服务器。\",\"recommendationQuote\":null,\"firstMentionOffset\":78,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Git\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"Git是一个开源的版本控制系统。\",\"recommendationQuote\":null,\"firstMentionOffset\":112,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "R12",
+  "domain": "gitlab.com",
+  "brandName": "GitLab",
+  "category": {
+    "en": "Software development collaboration",
+    "zh-CN": "软件开发协作",
+    "pt-BR": "Colaboração em software"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:10:37.136Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 3,
+    "competitorsFound": 3,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "GitLab",
+      "businessSummary": "GitLab is a web-based DevOps lifecycle tool that provides a Git-repository manager, issue tracking, code review, CI/CD pipeline, and more.",
+      "productCategory": "DevOps Platform",
+      "competitors": [
+        {
+          "name": "GitHub",
+          "domain": "github.com"
+        },
+        {
+          "name": "Bitbucket",
+          "domain": "bitbucket.org"
+        },
+        {
+          "name": "Azure DevOps",
+          "domain": "azure.microsoft.com/en-us/products/devops/"
+        }
+      ],
+      "keywords": [
+        "DevOps",
+        "Git repository",
+        "CI/CD",
+        "code review",
+        "issue tracking"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"GitLab\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"GitLab is a web-based DevOps lifecycle tool that provides a Git-repository manager, issue tracking, code review, CI/CD pipeline, and more.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"DevOps Platform\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"GitHub\",\n      \"domain\": \"github.com\",\n      \"businessDescription\": \"GitHub is a web-based platform that provides version control using Git. It offers distributed version control, source code management, and collaboration features.\",\n      \"productCategory\": \"Code Hosting and Collaboration\",\n      \"keywords\": [\n        {\n          \"keyword\": \"code hosting\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"version control\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"collaboration\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"CI/CD\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Bitbucket\",\n      \"domain\": \"bitbucket.org\",\n      \"businessDescription\": \"Bitbucket is a web-based version control repository hosting service. It offers Git and Mercurial revision control systems.\",\n      \"productCategory\": \"Code Hosting and Collaboration\",\n      \"keywords\": [\n        {\n          \"keyword\": \"code hosting\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"version control\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"collaboration\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Azure DevOps\",\n      \"domain\": \"azure.microsoft.com/en-us/products/devops/\",\n      \"businessDescription\": \"Azure DevOps is a set of services that provides developers with a set of tools to plan, collaborate on code development, and build and deploy applications.\",\n      \"productCategory\": \"DevOps Platform\",\n      \"keywords\": [\n        {\n          \"keyword\": \"DevOps\",\n          \"citationUrls\": …"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "GitLab",
+      "businessSummary": "A web-based DevOps lifecycle tool that provides a Git repository manager providing wiki, issue tracking, and CI/CD pipeline features.",
+      "productCategory": "DevOps tools",
+      "competitors": [
+        {
+          "name": "GitHub",
+          "domain": "github.com"
+        },
+        {
+          "name": "Bitbucket",
+          "domain": "bitbucket.org"
+        }
+      ],
+      "keywords": [
+        "Git",
+        "repository",
+        "CI/CD"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"GitLab\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"A web-based DevOps lifecycle tool that provides a Git repository manager providing wiki, issue tracking, and CI/CD pipeline features.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"DevOps tools\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"GitHub\",\"domain\":\"github.com\",\"businessDescription\":\"A web-based platform used for version control and collaboration.\",\"productCategory\":\"Version control and collaboration tools\",\"keywords\":[{\"keyword\":\"version control\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Bitbucket\",\"domain\":\"bitbucket.org\",\"businessDescription\":\"A web-based version control repository hosting service owned by Atlassian.\",\"productCategory\":\"Version control and collaboration tools\",\"keywords\":[{\"keyword\":\"repository hosting\",\"citationUrls\":[]},{\"keyword\":\"version control\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"Git\",\"citationUrls\":[]},{\"keyword\":\"repository\",\"citationUrls\":[]},{\"keyword\":\"CI/CD\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "GitLab",
+      "businessSummary": "GitLab is a web-based DevOps platform and source code repository service that provides Git repository management, continuous integration/continuous deployment (CI/CD), issue tracking, and collaboration tools for developers, engineering teams, and DevOps professionals.",
+      "productCategory": "DevOps platform, source code repository service",
+      "competitors": [
+        {
+          "name": "GitHub",
+          "domain": "github.com"
+        }
+      ],
+      "keywords": [
+        "DevOps platform"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"GitLab\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"GitLab is a web-based DevOps platform and source code repository service that provides Git repository management, continuous integration/continuous deployment (CI/CD), issue tracking, and collaboration tools for developers, engineering teams, and DevOps professionals.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"DevOps platform, source code repository service\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"GitHub\",\"domain\":\"github.com\",\"businessDescription\":\"GitHub is a web-based platform for version control and collaboration, allowing developers to manage and store their code repositories.\",\"productCategory\":\"DevOps platform, source code repository service\",\"keywords\":[{\"keyword\":\"version control\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"DevOps platform\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "GitHub",
+      "domain": "github.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Bitbucket",
+      "domain": "bitbucket.org",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Azure DevOps",
+      "domain": "azure.microsoft.com/en-us/products/devops/",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": [
+    {
+      "keyword": "CI/CD",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"CI/CD\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"The term CI/CD refers to Continuous Integration and Continuous Deployment.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "CI/CD",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"CI/CD\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"CI/CD\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "CI/CD",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"GitHub Actions\",\"domain\":\"github.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"GitHub Actions is GitHub's built-in CI/CD and workflow automation product for building, testing, and deploying code directly from a GitHub repository.\",\"recommendationQuote\":\"GitHub Actions is GitHub's built-in CI/CD and workflow automation product for building, testing, and deploying code directly from a GitHub repository.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"GitLab CI/CD\",\"domain\":\"gitlab.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"GitLab CI/CD provides an integrated solution within the GitLab platform, eliminating the need for separate third-party CI/CD tools.\" ,\"recommendationQuote\":\"GitLab CI/CD provides an integrated solution within the GitLab platform, eliminating the need for separate third-party CI/CD tools.\" ,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Jenkins\",\"domain\":\"jenkins.io\",\"recommendation\":\"positive\",\"mentionQuote\":\"Jenkins remains one of the most widely adopted CI/CD tools due to its open-source nature, extensive plugin library, and flexibility.\" ,\"recommendationQuote\":\"Jenkins remains one of the most widely adopted CI/CD tools due to its open-source nature, extensive plugin library, and flexibility.\" ,\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"CircleCI\",\"domain…"
+    }
+  ]
+}

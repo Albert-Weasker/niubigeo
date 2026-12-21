@@ -1,0 +1,153 @@
+{
+  "id": "R15",
+  "domain": "framer.com",
+  "brandName": "Framer",
+  "category": {
+    "en": "Website building",
+    "zh-CN": "网站制作",
+    "pt-BR": "Criação de sites"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:12:26.602Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 5,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Framer",
+      "businessSummary": "Framer是一款由人工智能驱动的网站构建器，旨在帮助用户无需编码即可创建专业网站。",
+      "productCategory": "网站构建器",
+      "competitors": [
+        {
+          "name": "Wix",
+          "domain": "wix.com"
+        }
+      ],
+      "keywords": [
+        "人工智能设计代理"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Framer\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Framer是一款由人工智能驱动的网站构建器，旨在帮助用户无需编码即可创建专业网站。\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"网站构建器\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Wix\",\"domain\":\"wix.com\",\"businessDescription\":\"Wix是一款流行的网站构建平台，提供多种模板和拖放功能，适合用户创建自定义网站。\",\"productCategory\":\"网站构建器\",\"keywords\":[{\"keyword\":\"网站构建器\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"人工智能设计代理\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Framer",
+      "businessSummary": "一个用于构建网站和应用程序的无代码设计工具。",
+      "productCategory": "无代码开发平台",
+      "competitors": [
+        {
+          "name": "Webflow",
+          "domain": "webflow.com"
+        },
+        {
+          "name": "Editor X",
+          "domain": "editorx.com"
+        },
+        {
+          "name": "Bubble",
+          "domain": "bubble.io"
+        }
+      ],
+      "keywords": [
+        "无代码",
+        "网站设计",
+        "原型设计",
+        "UI 设计",
+        "Web 开发"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Framer\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"一个用于构建网站和应用程序的无代码设计工具。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"无代码开发平台\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Webflow\",\n      \"domain\": \"webflow.com\",\n      \"businessDescription\": \"一个用于构建、启动和扩展网站的无代码网站构建器。\",\n      \"productCategory\": \"无代码网站构建器\",\n      \"keywords\": [\n        {\n          \"keyword\": \"无代码\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"网站构建器\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Editor X\",\n      \"domain\": \"editorx.com\",\n      \"businessDescription\": \"一个为设计师和机构设计的响应式网站构建平台。\",\n      \"productCategory\": \"网站构建平台\",\n      \"keywords\": [\n        {\n          \"keyword\": \"响应式设计\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"网站开发\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Bubble\",\n      \"domain\": \"bubble.io\",\n      \"businessDescription\": \"一个强大的无代码开发平台，用于构建 Web 应用程序。\",\n      \"productCategory\": \"无代码开发平台\",\n      \"keywords\": [\n        {\n          \"keyword\": \"Web 应用程序\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"无代码\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"无代码\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"网站设计\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"原型设计\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"UI 设计\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"Web 开发\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Framer",
+      "businessSummary": "设计和构建网站的工具",
+      "productCategory": "网站构建工具",
+      "competitors": [
+        {
+          "name": "Wix",
+          "domain": "wix.com"
+        },
+        {
+          "name": "Squarespace",
+          "domain": "squarespace.com"
+        },
+        {
+          "name": "Webflow",
+          "domain": "webflow.com"
+        }
+      ],
+      "keywords": [
+        "网站设计工具",
+        "无代码开发"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Framer\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"设计和构建网站的工具\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"网站构建工具\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Wix\",\"domain\":\"wix.com\",\"businessDescription\":\"网站构建平台\",\"productCategory\":\"网站构建工具\",\"keywords\":[{\"keyword\":\"网站设计\",\"citationUrls\":[]},{\"keyword\":\"拖放编辑器\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Squarespace\",\"domain\":\"squarespace.com\",\"businessDescription\":\"网站构建和托管服务\",\"productCategory\":\"网站构建工具\",\"keywords\":[{\"keyword\":\"网站模板\",\"citationUrls\":[]},{\"keyword\":\"电子商务\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Webflow\",\"domain\":\"webflow.com\",\"businessDescription\":\"可视化网站构建平台\",\"productCategory\":\"网站构建工具\",\"keywords\":[{\"keyword\":\"响应式设计\",\"citationUrls\":[]},{\"keyword\":\"CMS\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"网站设计工具\",\"citationUrls\":[]},{\"keyword\":\"无代码开发\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Webflow",
+      "domain": "webflow.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Wix",
+      "domain": "wix.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Bubble",
+      "domain": "bubble.io",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Editor X",
+      "domain": "editorx.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Squarespace",
+      "domain": "squarespace.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": []
+}

@@ -1,0 +1,145 @@
+{
+  "id": "R16",
+  "domain": "webflow.com",
+  "brandName": "Webflow",
+  "category": {
+    "en": "Website building",
+    "zh-CN": "网站制作",
+    "pt-BR": "Criação de sites"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:12:45.791Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 4,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Webflow",
+      "businessSummary": "A web development platform that allows users to design, build, and launch responsive websites visually, without writing code.",
+      "productCategory": "Web design and development tools",
+      "competitors": [
+        {
+          "name": "Wix",
+          "domain": "wix.com"
+        },
+        {
+          "name": "Squarespace",
+          "domain": "squarespace.com"
+        },
+        {
+          "name": "WordPress",
+          "domain": "wordpress.org"
+        }
+      ],
+      "keywords": [
+        "no code",
+        "responsive design"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Webflow\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"A web development platform that allows users to design, build, and launch responsive websites visually, without writing code.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Web design and development tools\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Wix\",\"domain\":\"wix.com\",\"businessDescription\":\"A cloud-based web development platform that allows users to create HTML5 websites and mobile sites through the use of online drag and drop tools.\",\"productCategory\":\"Website builder\",\"keywords\":[{\"keyword\":\"website builder\",\"citationUrls\":[]},{\"keyword\":\"drag and drop\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Squarespace\",\"domain\":\"squarespace.com\",\"businessDescription\":\"A website building and hosting service that provides software as a service for website development and hosting.\",\"productCategory\":\"Website builder\",\"keywords\":[{\"keyword\":\"website design\",\"citationUrls\":[]},{\"keyword\":\"e-commerce\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"WordPress\",\"domain\":\"wordpress.org\",\"businessDescription\":\"An open-source content management system that allows users to create and manage websites easily.\",\"productCategory\":\"Content management system\",\"keywords\":[{\"keyword\":\"CMS\",\"citationUrls\":[]},{\"keyword\":\"blogging platform\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"no code\",\"citationUrls\":[]},{\"keyword\":\"responsive design\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Webflow",
+      "businessSummary": "Webflow is a visual web design platform, CMS, and hosting provider for building production websites and prototypes.",
+      "productCategory": "Website building and hosting services",
+      "competitors": [
+        {
+          "name": "Wix",
+          "domain": "wix.com"
+        }
+      ],
+      "keywords": [
+        "visual web design platform"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Webflow\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Webflow is a visual web design platform, CMS, and hosting provider for building production websites and prototypes.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Website building and hosting services\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Wix\",\"domain\":\"wix.com\",\"businessDescription\":\"Wix is a cloud-based web development platform that allows users to create HTML5 websites and mobile sites through the use of online drag and drop tools.\",\"productCategory\":\"Website building and hosting services\",\"keywords\":[{\"keyword\":\"drag-and-drop website builder\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"visual web design platform\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Webflow",
+      "businessSummary": "A web design tool that allows users to design, build, and launch websites without writing code.",
+      "productCategory": "Website Builder",
+      "competitors": [
+        {
+          "name": "Wix",
+          "domain": "wix.com"
+        },
+        {
+          "name": "Squarespace",
+          "domain": "squarespace.com"
+        },
+        {
+          "name": "Shopify",
+          "domain": "shopify.com"
+        }
+      ],
+      "keywords": [
+        "no-code website builder",
+        "visual web design",
+        "CMS",
+        "web development platform"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Webflow\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"A web design tool that allows users to design, build, and launch websites without writing code.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Website Builder\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Wix\",\n      \"domain\": \"wix.com\",\n      \"businessDescription\": \"A cloud-based web development platform that allows users to create websites and mobile sites.\",\n      \"productCategory\": \"Website Builder\",\n      \"keywords\": [\n        {\n          \"keyword\": \"website builder\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"drag and drop website\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Squarespace\",\n      \"domain\": \"squarespace.com\",\n      \"businessDescription\": \"A website building and hosting company that provides freemium as its product.\",\n      \"productCategory\": \"Website Builder\",\n      \"keywords\": [\n        {\n          \"keyword\": \"website builder\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"e-commerce website\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Shopify\",\n      \"domain\": \"shopify.com\",\n      \"businessDescription\": \"An e-commerce platform that allows businesses to create and manage their online stores.\",\n      \"productCategory\": \"E-commerce Platform\",\n      \"keywords\": [\n        {\n          \"keyword\": \"e-commerce platform\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"online store builder\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"no-code website builder\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"visual web design\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"CMS\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"web development platform\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Wix",
+      "domain": "wix.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Squarespace",
+      "domain": "squarespace.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Shopify",
+      "domain": "shopify.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "WordPress",
+      "domain": "wordpress.org",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": []
+}

@@ -1,0 +1,163 @@
+{
+  "id": "R11",
+  "domain": "github.com",
+  "brandName": "GitHub",
+  "category": {
+    "en": "Code collaboration",
+    "zh-CN": "代码协作",
+    "pt-BR": "Colaboração de código"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:10:09.352Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 3,
+    "competitorsFound": 2,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "GitHub",
+      "businessSummary": "一个基于云的代码托管服务平台，提供版本控制、代码审查、项目管理和协作工具。",
+      "productCategory": "软件开发工具",
+      "competitors": [
+        {
+          "name": "GitLab",
+          "domain": "gitlab.com"
+        },
+        {
+          "name": "Bitbucket",
+          "domain": "bitbucket.org"
+        }
+      ],
+      "keywords": [
+        "代码托管",
+        "版本控制",
+        "软件开发",
+        "开源社区",
+        "协作"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"GitHub\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"一个基于云的代码托管服务平台，提供版本控制、代码审查、项目管理和协作工具。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"软件开发工具\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"GitLab\",\n      \"domain\": \"gitlab.com\",\n      \"businessDescription\": \"一个提供软件开发生命周期中所有功能的集成平台，包括项目规划、代码管理、CI/CD、监控和安全。\",\n      \"productCategory\": \"软件开发工具\",\n      \"keywords\": [\n        {\n          \"keyword\": \"代码托管\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"版本控制\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"CI/CD\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Bitbucket\",\n      \"domain\": \"bitbucket.org\",\n      \"businessDescription\": \"一个由 Atlassian 提供的基于 Git 的代码托管服务，支持私有和公共仓库，并与 Jira 等其他 Atlassian 产品集成。\",\n      \"productCategory\": \"软件开发工具\",\n      \"keywords\": [\n        {\n          \"keyword\": \"代码托管\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"版本控制\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"项目管理\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"代码托管\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"版本控制\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"软件开发\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"开源社区\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"协作\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "GitHub",
+      "businessSummary": "一个用于版本控制和协作的软件开发平台",
+      "productCategory": "代码托管和版本控制",
+      "competitors": [
+        {
+          "name": "GitLab",
+          "domain": "gitlab.com"
+        },
+        {
+          "name": "Bitbucket",
+          "domain": "bitbucket.org"
+        }
+      ],
+      "keywords": [
+        "开源",
+        "协作",
+        "开发者"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"GitHub\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"一个用于版本控制和协作的软件开发平台\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"代码托管和版本控制\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"GitLab\",\"domain\":\"gitlab.com\",\"businessDescription\":\"一个提供代码托管和CI/CD的开发平台\",\"productCategory\":\"代码托管和版本控制\",\"keywords\":[{\"keyword\":\"代码托管\",\"citationUrls\":[]},{\"keyword\":\"CI/CD\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Bitbucket\",\"domain\":\"bitbucket.org\",\"businessDescription\":\"一个用于代码托管和版本控制的服务\",\"productCategory\":\"代码托管和版本控制\",\"keywords\":[{\"keyword\":\"代码托管\",\"citationUrls\":[]},{\"keyword\":\"版本控制\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"开源\",\"citationUrls\":[]},{\"keyword\":\"协作\",\"citationUrls\":[]},{\"keyword\":\"开发者\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "GitHub",
+      "businessSummary": "GitHub是一个在线软件源代码托管服务平台，提供版本控制和协作功能，供开发者创建、存储、管理和分享代码。",
+      "productCategory": "在线软件源代码托管服务平台",
+      "competitors": [
+        {
+          "name": "GitLab",
+          "domain": "gitlab.com"
+        }
+      ],
+      "keywords": [
+        "GitHub"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"GitHub\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"GitHub是一个在线软件源代码托管服务平台，提供版本控制和协作功能，供开发者创建、存储、管理和分享代码。\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"在线软件源代码托管服务平台\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"GitLab\",\"domain\":\"gitlab.com\",\"businessDescription\":\"GitLab是一个基于Web的Git仓库管理工具，提供源代码管理、CI/CD和DevOps功能。\",\"productCategory\":\"在线软件源代码托管服务平台\",\"keywords\":[{\"keyword\":\"GitLab\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"GitHub\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "GitLab",
+      "domain": "gitlab.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Bitbucket",
+      "domain": "bitbucket.org",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    }
+  ],
+  "citations": [],
+  "probes": [
+    {
+      "keyword": "协作",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"协作\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"协作\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "协作",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "彩漩PPT",
+        "WPS协作",
+        "Atlassian",
+        "Boardmix博思白板",
+        "Zoom Workplace",
+        "CoDesign设计协作平台"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"彩漩PPT\",\"domain\":\"caixuan.cc\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"彩漩PPT ｜一站式 PPT 协作分享平台\",\"recommendationQuote\":\"彩漩PPT ｜一站式 PPT 协作分享平台\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"WPS协作\",\"domain\":\"kimxz.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"WPS协作\",\"recommendationQuote\":\"WPS协作\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Atlassian\",\"domain\":\"atlassian.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"Atlassian Cloud 平台\",\"recommendationQuote\":\"Atlassian Cloud 平台\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Boardmix博思白板\",\"domain\":\"boardmix.cn\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"Boardmix博思白板\",\"recommendationQuote\":\"Boardmix博思白板\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"Zoom Workplace\",\"domain\":\"zoom.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"Zoom Workplace\",\"recommendationQuote\":\"Zoom Workplace\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"},{\"name\":\"CoDesign设计协作平台\",\"domain\":\"cloud.tencent.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"CoDesign设计协作平台\",\"recommendationQuote\":\"CoDesign设计协作平台\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\"…"
+    },
+    {
+      "keyword": "协作",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [
+        "协作工具"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"协作工具\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"在现代工作环境中，协作工具变得越来越重要。\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    }
+  ]
+}

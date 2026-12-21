@@ -1,0 +1,161 @@
+{
+  "id": "R08",
+  "domain": "notion.so",
+  "brandName": "Notion",
+  "category": {
+    "en": "Document collaboration",
+    "zh-CN": "文档协作",
+    "pt-BR": "Colaboração em documentos"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:08:55.018Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 6,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Notion",
+      "businessSummary": "Productivity and collaboration software",
+      "productCategory": "Software",
+      "competitors": [
+        {
+          "name": "Trello",
+          "domain": "trello.com"
+        },
+        {
+          "name": "Asana",
+          "domain": "asana.com"
+        },
+        {
+          "name": "Microsoft OneNote",
+          "domain": "onenote.com"
+        }
+      ],
+      "keywords": [
+        "productivity",
+        "collaboration",
+        "note-taking"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Notion\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Productivity and collaboration software\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Software\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Trello\",\"domain\":\"trello.com\",\"businessDescription\":\"Project management tool\",\"productCategory\":\"Software\",\"keywords\":[{\"keyword\":\"project management\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Asana\",\"domain\":\"asana.com\",\"businessDescription\":\"Work management platform\",\"productCategory\":\"Software\",\"keywords\":[{\"keyword\":\"task management\",\"citationUrls\":[]},{\"keyword\":\"team collaboration\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Microsoft OneNote\",\"domain\":\"onenote.com\",\"businessDescription\":\"Note-taking application\",\"productCategory\":\"Software\",\"keywords\":[{\"keyword\":\"note-taking\",\"citationUrls\":[]},{\"keyword\":\"organization\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"productivity\",\"citationUrls\":[]},{\"keyword\":\"collaboration\",\"citationUrls\":[]},{\"keyword\":\"note-taking\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Notion",
+      "businessSummary": "Notion is an all-in-one workspace application that enables users to write, plan, collaborate, and organize. It combines the features of note-taking, task management, databases, and project management into a single platform.",
+      "productCategory": "Productivity Software",
+      "competitors": [
+        {
+          "name": "Evernote",
+          "domain": "evernote.com"
+        }
+      ],
+      "keywords": [
+        "workspace"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Notion\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Notion is an all-in-one workspace application that enables users to write, plan, collaborate, and organize. It combines the features of note-taking, task management, databases, and project management into a single platform.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Productivity Software\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Evernote\",\"domain\":\"evernote.com\",\"businessDescription\":\"Evernote is a note-taking and organization application that allows users to capture, organize, and share notes and information across devices.\",\"productCategory\":\"Productivity Software\",\"keywords\":[{\"keyword\":\"note-taking\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"workspace\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Notion",
+      "businessSummary": "A workspace application that combines notes, tasks, and wikis.",
+      "productCategory": "Productivity Software",
+      "competitors": [
+        {
+          "name": "Coda",
+          "domain": "coda.io"
+        },
+        {
+          "name": "Airtable",
+          "domain": "airtable.com"
+        },
+        {
+          "name": "Asana",
+          "domain": "asana.com"
+        }
+      ],
+      "keywords": [
+        "all-in-one workspace",
+        "note-taking app",
+        "project management tool",
+        "knowledge base",
+        "wiki software"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Notion\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"A workspace application that combines notes, tasks, and wikis.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Productivity Software\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Coda\",\n      \"domain\": \"coda.io\",\n      \"businessDescription\": \"A new doc that blends documents, spreadsheets, and apps into a single workspace.\",\n      \"productCategory\": \"Productivity Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"all-in-one workspace\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"document collaboration\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Airtable\",\n      \"domain\": \"airtable.com\",\n      \"businessDescription\": \"A cloud collaboration service software company that combines the capabilities of a spreadsheet with a database.\",\n      \"productCategory\": \"Productivity Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"database spreadsheet hybrid\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"no-code platform\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Asana\",\n      \"domain\": \"asana.com\",\n      \"businessDescription\": \"A work management platform that helps teams organize, track, and manage their work.\",\n      \"productCategory\": \"Productivity Software\",\n      \"keywords\": [\n        {\n          \"keyword\": \"project management\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"task management\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"all-in-one workspace\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"note-taking app\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"project management tool\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"knowledge base\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"wiki s…"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Asana",
+      "domain": "asana.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Airtable",
+      "domain": "airtable.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Coda",
+      "domain": "coda.io",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Evernote",
+      "domain": "evernote.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Microsoft OneNote",
+      "domain": "onenote.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Trello",
+      "domain": "trello.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": []
+}

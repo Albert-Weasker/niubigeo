@@ -1,0 +1,136 @@
+{
+  "id": "R03",
+  "domain": "supabase.com",
+  "brandName": "Supabase",
+  "category": {
+    "en": "Application backends",
+    "zh-CN": "开发后端",
+    "pt-BR": "Backends de aplicações"
+  },
+  "language": "zh",
+  "recordedAt": "2026-09-08T06:05:12.261Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 65.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 0,
+    "competitorsFound": 3,
+    "thirdPartyCitations": 0
+  },
+  "models": [
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Supabase",
+      "businessSummary": "Supabase是一家提供后端基础设施的开发平台，包括数据库、身份验证、存储、边缘函数等服务。该平台是开源的，但公司通过其托管的云平台和在亚马逊网络服务（AWS）上运行的企业产品获得收入。Supabase被视为Firebase的开源替代品。",
+      "productCategory": "开发者工具与基础设施、数据库",
+      "competitors": [
+        {
+          "name": "Firebase",
+          "domain": "firebase.google.com"
+        }
+      ],
+      "keywords": [
+        "Supabase"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Supabase\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"Supabase是一家提供后端基础设施的开发平台，包括数据库、身份验证、存储、边缘函数等服务。该平台是开源的，但公司通过其托管的云平台和在亚马逊网络服务（AWS）上运行的企业产品获得收入。Supabase被视为Firebase的开源替代品。\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"开发者工具与基础设施、数据库\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Firebase\",\"domain\":\"firebase.google.com\",\"businessDescription\":\"Firebase是由Google提供的开发平台，提供实时数据库、身份验证、托管等服务，旨在帮助开发者构建高质量的应用。\",\"productCategory\":\"开发者工具与基础设施、数据库\",\"keywords\":[{\"keyword\":\"实时数据库\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"Supabase\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Supabase",
+      "businessSummary": "开源后端即服务平台",
+      "productCategory": "数据库",
+      "competitors": [
+        {
+          "name": "Firebase",
+          "domain": "firebase.google.com"
+        },
+        {
+          "name": "AWS Amplify",
+          "domain": "aws.amazon.com/amplify"
+        }
+      ],
+      "keywords": [
+        "开源",
+        "后端即服务",
+        "实时功能"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Supabase\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"开源后端即服务平台\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"数据库\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"Firebase\",\"domain\":\"firebase.google.com\",\"businessDescription\":\"移动和Web应用程序开发平台\",\"productCategory\":\"后端服务\",\"keywords\":[{\"keyword\":\"实时数据库\",\"citationUrls\":[]},{\"keyword\":\"身份验证\",\"citationUrls\":[]},{\"keyword\":\"云存储\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"AWS Amplify\",\"domain\":\"aws.amazon.com/amplify\",\"businessDescription\":\"构建和部署全栈应用程序的服务\",\"productCategory\":\"后端服务\",\"keywords\":[{\"keyword\":\"云计算\",\"citationUrls\":[]},{\"keyword\":\"全栈开发\",\"citationUrls\":[]},{\"keyword\":\"托管服务\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"开源\",\"citationUrls\":[]},{\"keyword\":\"后端即服务\",\"citationUrls\":[]},{\"keyword\":\"实时功能\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Supabase",
+      "businessSummary": "一个开源的 Firebase 替代品，允许您使用 PostgreSQL 创建您的应用程序。",
+      "productCategory": "后端即服务",
+      "competitors": [
+        {
+          "name": "Firebase",
+          "domain": "firebase.google.com"
+        },
+        {
+          "name": "AWS Amplify",
+          "domain": "aws.amazon.com/amplify/"
+        },
+        {
+          "name": "Heroku",
+          "domain": "heroku.com"
+        }
+      ],
+      "keywords": [
+        "开源 Firebase 替代品",
+        "PostgreSQL",
+        "数据库即服务",
+        "身份验证",
+        "实时订阅",
+        "存储"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Supabase\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"一个开源的 Firebase 替代品，允许您使用 PostgreSQL 创建您的应用程序。\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"后端即服务\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Firebase\",\n      \"domain\": \"firebase.google.com\",\n      \"businessDescription\": \"一个由 Google 开发的应用程序开发平台，提供一系列工具和服务，帮助开发人员构建、改进和发展他们的应用程序。\",\n      \"productCategory\": \"后端即服务\",\n      \"keywords\": [\n        {\n          \"keyword\": \"后端即服务\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"移动应用开发\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"Web 应用开发\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"AWS Amplify\",\n      \"domain\": \"aws.amazon.com/amplify/\",\n      \"businessDescription\": \"一个由 Amazon Web Services (AWS) 提供的一套工具和服务的集合，用于构建、部署和托管全栈 Web 和移动应用程序。\",\n      \"productCategory\": \"后端即服务\",\n      \"keywords\": [\n        {\n          \"keyword\": \"后端即服务\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"云开发\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"全栈开发\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"Heroku\",\n      \"domain\": \"www.heroku.com\",\n      \"businessDescription\": \"一个基于云的平台即服务 (PaaS)，用于部署、管理和扩展应用程序。\",\n      \"productCategory\": \"平台即服务\",\n      \"keywords\": [\n        {\n          \"keyword\": \"平台即服务\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"应用部署\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"云托管\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"开源 Firebase 替代品\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"PostgreSQL\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"数据库即服务\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"身份验证\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"实时订阅\",\n      \"citationUrls\": []\n    },\n    {\n      …"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "Firebase",
+      "domain": "firebase.google.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "AWS Amplify",
+      "domain": "aws.amazon.com/amplify",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Heroku",
+      "domain": "heroku.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [],
+  "probes": []
+}

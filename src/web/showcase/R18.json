@@ -1,0 +1,282 @@
+{
+  "id": "R18",
+  "domain": "zapier.com",
+  "brandName": "Zapier",
+  "category": {
+    "en": "Workflow automation",
+    "zh-CN": "工作流自动化",
+    "pt-BR": "Automação de fluxos"
+  },
+  "language": "en",
+  "recordedAt": "2026-09-08T06:13:27.488Z",
+  "summary": {
+    "mentionRate": 100.0,
+    "topPickRate": 0.0,
+    "modelsTested": 3,
+    "recognizedModels": 3,
+    "probesAnalyzed": 6,
+    "competitorsFound": 4,
+    "thirdPartyCitations": 4
+  },
+  "models": [
+    {
+      "model": "google/gemini-2.5-flash-lite",
+      "displayName": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Zapier",
+      "businessSummary": "Zapier is a web application that allows users to integrate and automate workflows between different web applications. It acts as an intermediary, connecting apps like Gmail, Slack, and Trello, so they can share information and perform actions automatically.",
+      "productCategory": "Integration Platform as a Service (iPaaS)",
+      "competitors": [
+        {
+          "name": "Make",
+          "domain": "make.com"
+        },
+        {
+          "name": "IFTTT",
+          "domain": "ifttt.com"
+        }
+      ],
+      "keywords": [
+        "automation",
+        "integration",
+        "workflow",
+        "SaaS",
+        "API"
+      ],
+      "citations": [],
+      "rawAnswer": "{\n  \"domainRecognition\": \"recognized\",\n  \"analysisStatus\": \"recognized\",\n  \"recognizedBrand\": {\n    \"value\": \"Zapier\",\n    \"citationUrls\": []\n  },\n  \"businessDescription\": {\n    \"value\": \"Zapier is a web application that allows users to integrate and automate workflows between different web applications. It acts as an intermediary, connecting apps like Gmail, Slack, and Trello, so they can share information and perform actions automatically.\",\n    \"citationUrls\": []\n  },\n  \"productCategory\": {\n    \"value\": \"Integration Platform as a Service (iPaaS)\",\n    \"citationUrls\": []\n  },\n  \"competitors\": [\n    {\n      \"name\": \"Make\",\n      \"domain\": \"make.com\",\n      \"businessDescription\": \"Make (formerly Integromat) is a visual platform for connecting apps and automating workflows. It allows users to build complex automations with a drag-and-drop interface.\",\n      \"productCategory\": \"Integration Platform as a Service (iPaaS)\",\n      \"keywords\": [\n        {\n          \"keyword\": \"workflow automation\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"app integration\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    },\n    {\n      \"name\": \"IFTTT\",\n      \"domain\": \"ifttt.com\",\n      \"businessDescription\": \"IFTTT (If This Then That) is a service that connects various apps and devices, allowing users to create automated routines called 'applets'. It focuses on simpler, consumer-oriented automations.\",\n      \"productCategory\": \"Automation Platform\",\n      \"keywords\": [\n        {\n          \"keyword\": \"applets\",\n          \"citationUrls\": []\n        },\n        {\n          \"keyword\": \"smart home automation\",\n          \"citationUrls\": []\n        }\n      ],\n      \"citationUrls\": []\n    }\n  ],\n  \"brandKeywords\": [\n    {\n      \"keyword\": \"automation\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"integration\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"workflow\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"SaaS\",\n      \"citationUrls\": []\n    },\n    {\n      \"keyword\": \"API\",\n      \"citationUrls\": []\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "model": "openai/gpt-4.1-mini",
+      "displayName": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Zapier",
+      "businessSummary": "Zapier is an American software company that provides a platform for business process automation and application integration services. Its platform allows users to move data across web-based applications, automate tasks, and incorporate artificial intelligence (AI) into workflows and systems.",
+      "productCategory": "Software as a Service (SaaS)",
+      "competitors": [
+        {
+          "name": "IFTTT",
+          "domain": "ifttt.com"
+        },
+        {
+          "name": "Integromat",
+          "domain": "integromat.com"
+        }
+      ],
+      "keywords": [
+        "automation",
+        "app integration"
+      ],
+      "citations": [
+        {
+          "url": "https://zapier.com/",
+          "domain": "zapier.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": false
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Zapier%22]%7D,%22productCategory%22:%7B%22value%22:%22Software",
+          "domain": "en.wikipedia.org",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Zapier%22]%7D,%22competitors%22:[%7B%22name%22:%22IFTTT%22,%22domain%22:%22ifttt.com%22,%22businessDescription%22:%22IFTTT",
+          "domain": "en.wikipedia.org",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://ifttt.com/",
+          "domain": "ifttt.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        },
+        {
+          "url": "https://www.integromat.com/",
+          "domain": "integromat.com",
+          "title": "",
+          "kind": "answer_url",
+          "isThirdParty": true
+        }
+      ],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Zapier\",\"citationUrls\":[\"https://zapier.com\"]},\"businessDescription\":{\"value\":\"Zapier is an American software company that provides a platform for business process automation and application integration services. Its platform allows users to move data across web-based applications, automate tasks, and incorporate artificial intelligence (AI) into workflows and systems.\",\"citationUrls\":[\"https://en.wikipedia.org/wiki/Zapier\"]},\"productCategory\":{\"value\":\"Software as a Service (SaaS)\",\"citationUrls\":[\"https://en.wikipedia.org/wiki/Zapier\"]},\"competitors\":[{\"name\":\"IFTTT\",\"domain\":\"ifttt.com\",\"businessDescription\":\"IFTTT is a web-based service that allows users to create chains of simple conditional statements, called applets, to automate tasks between various web applications.\",\"productCategory\":\"Software as a Service (SaaS)\",\"keywords\":[{\"keyword\":\"automation\",\"citationUrls\":[\"https://ifttt.com\"]},{\"keyword\":\"app integration\",\"citationUrls\":[\"https://ifttt.com\"]}],\"citationUrls\":[\"https://ifttt.com\"]},{\"name\":\"Integromat\",\"domain\":\"integromat.com\",\"businessDescription\":\"Integromat is a visual integration platform that allows users to automate workflows by connecting apps and services without coding.\",\"productCategory\":\"Software as a Service (SaaS)\",\"keywords\":[{\"keyword\":\"workflow automation\",\"citationUrls\":[\"https://www.integromat.com\"]},{\"keyword\":\"app integration\",\"citationUrls\":[\"https://www.integromat.com\"]}],\"citationUrls\":[\"https://www.integromat.com\"]}],\"brandKeywords\":[{\"keyword\":\"automation\",\"citationUrls\":[\"https://zapier.com\"]},{\"keyword\":\"app integration\",\"citationUrls\":[\"https://zapier.com\"]}],\"unknowns\":[]}"
+    },
+    {
+      "model": "openai/gpt-4o-mini",
+      "displayName": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "status": "completed",
+      "recognition": "recognized",
+      "recognizedBrand": "Zapier",
+      "businessSummary": "A web-based service that allows users to automate workflows by connecting different apps and services.",
+      "productCategory": "Automation software",
+      "competitors": [
+        {
+          "name": "IFTTT",
+          "domain": "ifttt.com"
+        },
+        {
+          "name": "Integromat",
+          "domain": "integromat.com"
+        },
+        {
+          "name": "Microsoft Power Automate",
+          "domain": "powerautomate.microsoft.com"
+        }
+      ],
+      "keywords": [
+        "automation",
+        "workflow",
+        "integration"
+      ],
+      "citations": [],
+      "rawAnswer": "{\"domainRecognition\":\"recognized\",\"analysisStatus\":\"recognized\",\"recognizedBrand\":{\"value\":\"Zapier\",\"citationUrls\":[]},\"businessDescription\":{\"value\":\"A web-based service that allows users to automate workflows by connecting different apps and services.\",\"citationUrls\":[]},\"productCategory\":{\"value\":\"Automation software\",\"citationUrls\":[]},\"competitors\":[{\"name\":\"IFTTT\",\"domain\":\"ifttt.com\",\"businessDescription\":\"A service that allows users to create chains of simple conditional statements, called applets.\",\"productCategory\":\"Automation software\",\"keywords\":[{\"keyword\":\"automation\",\"citationUrls\":[]},{\"keyword\":\"app integration\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Integromat\",\"domain\":\"integromat.com\",\"businessDescription\":\"A platform for automating workflows by connecting apps and services.\",\"productCategory\":\"Automation software\",\"keywords\":[{\"keyword\":\"workflow automation\",\"citationUrls\":[]},{\"keyword\":\"app integration\",\"citationUrls\":[]}],\"citationUrls\":[]},{\"name\":\"Microsoft Power Automate\",\"domain\":\"powerautomate.microsoft.com\",\"businessDescription\":\"A cloud-based service that makes it easy to automate workflows across apps and services.\",\"productCategory\":\"Automation software\",\"keywords\":[{\"keyword\":\"workflow automation\",\"citationUrls\":[]},{\"keyword\":\"business process automation\",\"citationUrls\":[]}],\"citationUrls\":[]}],\"brandKeywords\":[{\"keyword\":\"automation\",\"citationUrls\":[]},{\"keyword\":\"workflow\",\"citationUrls\":[]},{\"keyword\":\"integration\",\"citationUrls\":[]}],\"unknowns\":[]}"
+    }
+  ],
+  "competitors": [
+    {
+      "name": "IFTTT",
+      "domain": "ifttt.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite",
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 3
+    },
+    {
+      "name": "Integromat",
+      "domain": "integromat.com",
+      "models": [
+        "OpenAI: GPT-4.1 Mini",
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 2
+    },
+    {
+      "name": "Make",
+      "domain": "make.com",
+      "models": [
+        "Google: Gemini 2.5 Flash Lite"
+      ],
+      "modelCount": 1
+    },
+    {
+      "name": "Microsoft Power Automate",
+      "domain": "powerautomate.microsoft.com",
+      "models": [
+        "OpenAI: GPT-4o-mini"
+      ],
+      "modelCount": 1
+    }
+  ],
+  "citations": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Zapier%22]%7D,%22productCategory%22:%7B%22value%22:%22Software",
+      "domain": "en.wikipedia.org",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Zapier%22]%7D,%22competitors%22:[%7B%22name%22:%22IFTTT%22,%22domain%22:%22ifttt.com%22,%22businessDescription%22:%22IFTTT",
+      "domain": "en.wikipedia.org",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://ifttt.com/",
+      "domain": "ifttt.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    },
+    {
+      "url": "https://www.integromat.com/",
+      "domain": "integromat.com",
+      "title": "",
+      "kind": "answer_url",
+      "models": [
+        "OpenAI: GPT-4.1 Mini"
+      ]
+    }
+  ],
+  "probes": [
+    {
+      "keyword": "automation",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"automation\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"The term 'automation' is widely used in various industries.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "integration",
+      "model": "OpenAI: GPT-4o-mini",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"integration\",\"domain\":null,\"recommendation\":\"mentioned\",\"mentionQuote\":\"The term 'integration' is often used in various contexts such as software, systems, and processes.\",\"recommendationQuote\":null,\"firstMentionOffset\":0,\"firstRecommendationOffset\":null,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"none\"}],\"unknowns\":[]}"
+    },
+    {
+      "keyword": "automation",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Schneider Electric\",\"domain\":\"www.3e-co.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"\\\"SCHNEIDER ELECTRIC\\\"\",\"recommendationQuote\":\"\\\"SCHNEIDER ELECTRIC\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"none\",\"firstRecommendationState\":\"none\"},{\"name\":\"Mitsubishi Electric\",\"domain\":\"www.3e-co.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"\\\"MITSUBISHI ELECTRIC\\\"\",\"recommendationQuote\":\"\\\"MITSUBISHI ELECTRIC\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"none\",\"firstRecommendationState\":\"none\"},{\"name\":\"WAGO\",\"domain\":\"www.3e-co.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"\\\"WAGO\\\"\",\"recommendationQuote\":\"\\\"WAGO\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"none\",\"firstRecommendationState\":\"none\"},{\"name\":\"SMC\",\"domain\":\"www.3e-co.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"\\\"SMC\\\"\",\"recommendationQuote\":\"\\\"SMC\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"none\",\"firstRecommendationState\":\"none\"},{\"name\":\"Turck\",\"domain\":\"www.3e-co.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"\\\"TURCK\\\"\",\"recommendationQuote\":\"\\\"TURCK\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"none\",\"firstRecommendationState\":\"none\"},{\"name\":\"Zebra\",\"domain\":\"www.3e-co.com\",\"recommendation\":\"mentioned\",\"mentionQuote\":\"\\\"ZEBRA\\\"\",\"recommendationQuote\":\"\\\"ZEBRA\\\"\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"none\",\"firstRecommendationState\":\"none\"},{\"name\":\"C…"
+    },
+    {
+      "keyword": "integration",
+      "model": "OpenAI: GPT-4.1 Mini",
+      "webSearch": true,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\"analysisStatus\":\"completed\",\"mentions\":[{\"name\":\"Optimizely Product Recommendations\",\"domain\":\"optimizely.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"Optimizely Product Recommendations lets the customer personalize each visitor’s online experience, one-to-one and in real time across all channels including but not limited to: online, mobile, email, in-store, call center, personalized catalogs, and print. Individuals see product suggestions, messages, promotions, images, and banners that are personally relevant to them.\",\"recommendationQuote\":\"Optimizely Product Recommendations lets the customer personalize each visitor’s online experience, one-to-one and in real time across all channels including but not limited to: online, mobile, email, in-store, call center, personalized catalogs, and print. Individuals see product suggestions, messages, promotions, images, and banners that are personally relevant to them.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"Kameleoon\",\"domain\":\"kameleoon.com\",\"recommendation\":\"positive\",\"mentionQuote\":\"Kameleoon offers personalized product recommendations and merchandising solutions to enhance customer engagement and sales.\",\"recommendationQuote\":\"Kameleoon offers personalized product recommendations and merchandising solutions to enhance customer engagement and sales.\",\"firstMentionOffset\":0,\"firstRecommendationOffset\":0,\"firstMentionState\":\"unique\",\"firstRecommendationState\":\"unique\"},{\"name\":\"ConvertFlow\",\"domain\":\"convertflow.com\",\"recommendation\":\"pos…"
+    },
+    {
+      "keyword": "automation",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"automation\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"automation\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    },
+    {
+      "keyword": "integration",
+      "model": "Google: Gemini 2.5 Flash Lite",
+      "webSearch": false,
+      "brandMentioned": false,
+      "brandRecommended": false,
+      "competitorsMentioned": [],
+      "citations": [],
+      "rawAnswer": "{\n  \"analysisStatus\": \"completed\",\n  \"mentions\": [\n    {\n      \"name\": \"integration\",\n      \"domain\": null,\n      \"recommendation\": \"mentioned\",\n      \"mentionQuote\": \"integration\",\n      \"recommendationQuote\": null,\n      \"firstMentionOffset\": 0,\n      \"firstRecommendationOffset\": null,\n      \"firstMentionState\": \"unique\",\n      \"firstRecommendationState\": \"none\"\n    }\n  ],\n  \"unknowns\": []\n}"
+    }
+  ]
+}

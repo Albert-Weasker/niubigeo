@@ -1,80 +1,81 @@
 {
   "name": "niubigeo",
-  "version": "0.3.3",
-  "private": true,
+  "version": "1.0.0",
+  "description": "Open-source CLI, TypeScript SDK, and zero-backend AI visibility workbench for niubigeo.ai (Platform API + Cloud + Global Real-Device AI Testing)",
   "license": "Apache-2.0",
+  "type": "module",
+  "homepage": "https://niubigeo.ai",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Albert-Weasker/niubigeo.git"
+    "url": "git+https://github.com/Albert-Weasker/niubigeo.git"
   },
-  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Albert-Weasker/niubigeo/issues"
+  },
+  "keywords": [
+    "generative-engine-optimization",
+    "geo",
+    "ai-search-visibility",
+    "ai-visibility",
+    "aeo",
+    "llm-seo",
+    "chatgpt-seo",
+    "perplexity",
+    "brand-monitoring",
+    "cli",
+    "sdk",
+    "competitor-analysis"
+  ],
+  "bin": {
+    "niubigeo": "./bin/niubigeo.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/sdk/index.d.ts",
+      "import": "./dist/sdk/index.js"
+    },
+    "./sdk": {
+      "types": "./dist/sdk/index.d.ts",
+      "import": "./dist/sdk/index.js"
+    }
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "README.md",
+    "README.zh-CN.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "audit": "tsx src/cli.ts audit",
-    "server": "tsx src/product/product-server.ts",
-    "schedule:worker": "tsx src/product/scheduling/schedule-worker.ts",
-    "schedule": "tsx src/cli.ts schedule",
-    "projects": "tsx src/cli.ts projects",
-    "import-runs": "tsx src/cli.ts import-runs",
-    "monitor:create": "tsx src/cli.ts monitor-create",
-    "monitor:run": "tsx src/cli.ts monitor-run",
-    "monitor:due": "tsx src/cli.ts monitor-due",
-    "monitor:worker": "tsx src/cli.ts monitor-worker",
-    "self-check": "npm run build && node --test dist/**/*.test.js",
-    "docs:check-links": "node scripts/check-doc-links.mjs",
-    "test:models-browser": "playwright test --config playwright.custom-models.config.ts",
-    "test:phase1-browser": "playwright test --config playwright.config.ts",
-    "test:phase2-browser": "playwright test --config playwright.phase2.config.ts",
-    "test:phase3-browser": "playwright test --config playwright.phase3.config.ts",
-    "test:phase4-browser": "playwright test --config playwright.phase4.config.ts",
-    "test:phase5-browser": "playwright test --config playwright.phase5.config.ts",
-    "test:localization-browser": "playwright test --config playwright.localization.config.ts",
-    "test:theme-browser": "playwright test --config playwright.theme-toggle.config.ts",
-    "validate:real-provider-10": "tsx scripts/validate-real-provider-10.ts",
-    "schedule:real-provider-10": "tsx scripts/real-provider-10-schedule-worker.ts",
-    "finalize:real-provider-10": "tsx scripts/finalize-real-provider-10.ts",
-    "test:real-provider-10-browser": "playwright test --config playwright.real-provider-10.config.ts",
-    "freeze:phase5": "tsx scripts/validate-phase5.ts freeze",
-    "verify:phase5": "tsx scripts/validate-phase5.ts verify",
-    "test:phase5-unit": "tsx scripts/run-phase5-unit.ts",
-    "freeze:phase4": "tsx scripts/validate-phase4.ts freeze",
-    "verify:phase4-freeze": "tsx scripts/validate-phase4.ts verify",
-    "prepare:phase4-real-report": "tsx scripts/prepare-phase4-real-report.ts",
-    "validate:phase4": "tsx scripts/run-phase4-validation.ts",
-    "finalize:phase4": "tsx scripts/finalize-phase4-validation.ts",
-    "validate:phase2-source": "tsx scripts/validate-phase2-source.ts",
-    "freeze:phase3": "tsx scripts/validate-phase3-real.ts --freeze",
-    "validate:phase3-real": "tsx scripts/validate-phase3-real.ts",
-    "freeze:phase2": "tsx scripts/freeze-phase2.ts freeze",
-    "verify:phase2-freeze": "tsx scripts/freeze-phase2.ts verify",
-    "verify:real": "tsx src/cli.ts verify-real --provider openrouter --model openai/gpt-4o-mini",
-    "test": "npm run self-check",
-    "examples:init": "tsx examples/cli.mjs init",
-    "examples:plan": "tsx examples/cli.mjs plan",
-    "examples:validate": "tsx examples/cli.mjs validate",
-    "examples:replay": "tsx examples/cli.mjs replay",
-    "examples:export": "tsx examples/cli.mjs export",
-    "examples:preflight": "tsx examples/cli.mjs preflight",
-    "examples:run": "tsx examples/cli.mjs run",
-    "test:examples": "node --test test/examples/*.test.mjs",
-    "test:keyword-monitor": "tsx --test test/keyword-monitor.test.ts",
-    "test:keyword-monitor-browser": "playwright test --config playwright.keyword-monitor.config.ts"
+    "dev": "vite",
+    "build:node": "tsc -p tsconfig.node.json",
+    "build:web": "vite build",
+    "build": "npm run build:node && npm run build:web",
+    "build:binaries": "node scripts/build-binaries.mjs",
+    "typecheck": "tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "ui": "node ./bin/niubigeo.js ui",
+    "cli": "node ./bin/niubigeo.js",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
-  "dependencies": {
-    "cheerio": "^1.2.0",
-    "cron-parser": "^5.10.0",
-    "linkify-it": "^6.1.0",
-    "marked": "^18.0.11",
-    "nodemailer": "^10.0.0"
-  },
+  "dependencies": {},
   "devDependencies": {
-    "@playwright/test": "^1.63.0",
-    "@types/node": "^24.3.0",
-    "@types/nodemailer": "^8.0.1",
-    "tsx": "^4.20.5",
-    "typescript": "^5.9.2"
+    "@playwright/test": "^1.51.1",
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.479.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.2",
+    "vitest": "^3.0.9"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=20.0.0"
   }
 }
