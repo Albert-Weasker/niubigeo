@@ -39,7 +39,7 @@
 
 ### NiubiGEO Cloud
 
-不卖虚荣打分。完整还原 `posthog.com` 4 模型原始回答、190 条第三方引用证据链（`Amplitude 8/30` vs `PostHog 7/30`），并在工作空间内一键发起**全球多地区真机 AI 实测与站外权威信源交付**。
+完整还原 `posthog.com` 4 模型原始回答、190 条第三方引用证据链（`Amplitude 8/30` vs `PostHog 7/30`），并在工作空间内一键发起**全球多地区真机 AI 实测与站外权威信源交付**。
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_cloud_demo">
@@ -53,7 +53,7 @@
 
 | 形态 | 交付内容 | 接入方式 | 计费 / 协议 |
 | :--- | :--- | :--- | :--- |
-| **Open-Source CLI & Workbench** | 单文件 `niubigeo` CLI、TypeScript SDK、19 组大厂真实案例静态工作台、CI Action 与 Coding Agent `SKILL.md` | 免部署即开即用 | `Apache-2.0` |
+| **Open-Source CLI & Workbench** | 单文件 `niubigeo` CLI、TypeScript SDK、19 组大厂真实案例静态工作台、CI Action 与 Coding Agent `SKILL.md` | 单文件即开即用 | `Apache-2.0` |
 | **NiubiGEO Platform API** | 多模型实时联网取证 REST 接口与流式 GEO Agent，`api.niubigeo.ai/v1` | `Bearer ngk_live_...` | [按量算力积分](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) |
 | **NiubiGEO Cloud** | 多品牌团队工作空间、自动基线监测与原始回答证据画布，`niubigeo.ai` | 浏览器即开即用 | `Free` · `Plus` · `Pro` · `Enterprise` |
 | **Global Execution** | 多国真机终端校准、买家触达、海外技术社区与权威媒体信源落地 | [工作空间内按缺口直达验收](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_matrix) | 积分直购 / `Enterprise` 托管 |
@@ -74,13 +74,13 @@ curl -fsSL https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/instal
 irm https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.ps1 | iex
 ```
 
-### 免 Key 预览 19 组真实案例
+### 内置 19 组大厂实测案例
 
 ```bash
 niubigeo ui
 ```
 
-打开 `http://127.0.0.1:8787` 查看 `PostHog`、`Vercel`、`Supabase`、`Sentry`、`Linear`、`Notion`、`Figma`、`Cloudflare` 等 19 组真实归档报告，支持中/英/葡三语与脱敏导出，或直接访问 [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/)。
+打开 `http://127.0.0.1:8787` 查看 `PostHog`、`Vercel`、`Supabase`、`Sentry`、`Linear`、`Notion`、`Figma`、`Cloudflare` 等 19 组真实归档报告，支持中/英/葡三语与报告导出，或直接访问 [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/)。
 
 | 浅色模式 — 诊断与原始证据 | 深色模式 — 竞品矩阵与信源缺口 |
 | :---: | :---: |
@@ -102,10 +102,26 @@ niubigeo usage
 
 ```text
 PostHog (posthog.com)
-Mention: 100.0%  ·  Recommendation: 50.0%  ·  Top-Pick: 50.0%  ·  Citations: 5
-Platform: deepseek (100.0% / 50.0% / 50.0% / completed)
-Competitors: Matomo (50.0%), Amplitude (50.0%), Mixpanel (50.0%), OpenLens (50.0%)
-Third-Party Citations: databuddy.cc, datadab.com, github.com, selfhosting.sh, visionlabs.com
+Mention: 75.0%  ·  Recommendation: 45.8%  ·  Top-Pick: 23.3%  ·  Citations: 190
+
+Platform    Mention  Recommend  Top Pick  Status
+──────────  ───────  ─────────  ────────  ─────────
+chatgpt     83.3%    50.0%      25.0%     completed
+perplexity  83.3%    50.0%      33.3%     completed
+claude      66.7%    41.7%      16.7%     completed
+gemini      66.7%    41.7%      16.7%     completed
+
+Competitor    Domain            Mentions  Share
+────────────  ────────────────  ────────  ─────
+Amplitude     amplitude.com     8         26.7%
+Mixpanel      mixpanel.com      7         23.3%
+LaunchDarkly  launchdarkly.com  5         16.7%
+
+Third-Party Domain  Channel             URL
+──────────────────  ──────────────────  ─────────────────────────────────────────────────────────────────
+dev.to              vertical_community  https://dev.to/lindesvard/how-i-accidentally-built-my-own-...
+selfhosting.sh      other_independent   https://selfhosting.sh/compare/posthog-vs-matomo
+hackceleration.com  other_independent   https://hackceleration.com/labs/best/product-analytics-startups
 ```
 
 ### 命令速查
@@ -193,12 +209,12 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 
 ## 为什么选择 NiubiGEO
 
-| 维度 | NiubiGEO | 黑盒监测型 GEO SaaS（Profound / Peec AI / Otterly.AI） | 传统 SEO 套件（Semrush / Ahrefs） |
+| 维度 | NiubiGEO | 纯监测型 GEO SaaS（Profound / Peec AI / Otterly.AI） | 传统 SEO 套件（Semrush / Ahrefs） |
 | :--- | :--- | :--- | :--- |
-| **原始证据透明可核验** | 完整模型原文、具体第三方引用 URL、开源 CLI/SDK 与可审计脱敏导出 | 闭源面板与黑盒打分 | 以传统 SERP 排名为主，AI 概览仅作附带模块 |
+| **原始证据透明可核验** | 完整模型原文、具体第三方引用 URL、开源 CLI/SDK 与可审计导出 | 闭源看板与聚合打分 | 以传统 SERP 排名为主，AI 概览仅作附带模块 |
 | **官网 + GitHub 双资产覆盖** | 同时覆盖商业官网与 GitHub 开源仓库 | 仅商业官网与品牌词 | 仅商业域名与关键词 |
 | **全球 + 中文双生态引擎** | ChatGPT、Perplexity、Claude、Gemini、DeepSeek、豆包、Kimi、通义千问、腾讯元宝 | 以欧美英文引擎为主 | 以传统搜索引擎为主 |
-| **免销售询价按量起步** | 19 组免 Key 真实案例、按量 API 积分、透明 `Free` / `Plus` / `Pro` Cloud | 高月费门槛或企业询价合约 | 高席位订阅叠加 AI 附加费 |
+| **自助接入与按量计费** | 内置 19 组实测案例、按量 API 积分、`Free` / `Plus` / `Pro` 订阅 | 高月费门槛或企业询价合约 | 高席位订阅叠加 AI 附加费 |
 | **查出缺口直接交付站外信源** | 全球真机 AI 实测校准 + 技术社区与权威媒体信源一站式交付 | 仅监测与建议报表 | 偏 SEO 外链工具，无真机 AI 实测验收 |
 
 完整对比：[niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_compare) · [对比 Profound](https://niubigeo.ai/compare/niubigeo-vs-profound?utm_source=github&utm_medium=readme_compare) · [对比 Peec AI / Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=readme_compare) · [对比 Semrush / Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=readme_compare)
@@ -211,6 +227,6 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 - **GEO 知识库：** [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **版本发布：** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
-密钥仅本地保存于 `~/.config/niubigeo/config.json` 或浏览器 `localStorage`，导出报告经 [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts) 自动脱敏。
+凭证存储于 `~/.config/niubigeo/config.json`，报告导出由 [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts) 执行字段过滤。
 
 `v1.0` 采用单文件客户端直连云端网关架构，无需部署本地数据库或配置 OpenRouter / Ollama 等第三方模型密钥；旧版自托管代码归档于 [`legacy/v0.3-selfhosted`](https://github.com/Albert-Weasker/niubigeo/tree/legacy/v0.3-selfhosted)。遵循 [Apache-2.0](LICENSE) 开源协议。
