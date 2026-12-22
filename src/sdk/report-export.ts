@@ -12,10 +12,15 @@ function escapeHtml(text: string): string {
 
 function escapeCsvCell(value: unknown): string {
   const s = value === null || value === undefined ? "" : String(value);
-  if (/[",\r\n]/.test(s)) {
-    return `"${s.replace(/"/g, '""')}"`;
+  // Neutralize spreadsheet formula injection from untrusted evidence text:
+  // a leading =, +, - or @ (after optional whitespace) would otherwise be
+  // evaluated as a formula when the CSV is opened in Excel or Sheets.
+  const firstMeaningful = s.replace(/^[\s\uFEFF]+/, "");
+  const safe = /^[=+\-@]/.test(firstMeaningful) ? `'${s}` : s;
+  if (/[",\r\n]/.test(safe)) {
+    return `"${safe.replace(/"/g, '""')}"`;
   }
-  return s;
+  return safe;
 }
 
 function fmtPct(v: number | null | undefined): string {
