@@ -18,9 +18,9 @@
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud</a> ·
+  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_nav">Benchmarks (34 Brands)</a> ·
   <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API Docs</a> ·
   <a href="https://albert-weasker.github.io/niubigeo/">Live Workbench</a> ·
-  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_nav">AI Visibility Research</a> ·
   <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">Compare</a> ·
   <a href="https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_nav">GEO Principles</a> ·
   <a href="README.zh-CN.md">简体中文</a>
@@ -31,6 +31,19 @@
   <a href="https://trendshift.io/repositories/212064?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-212064" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/212064/daily?language=TypeScript" alt="Albert-Weasker/niubigeo | Trendshift Daily" width="250" height="55" /></a>
   <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-niubigeo" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1256676&amp;theme=light&amp;t=1789989066112" alt="NiubiGEO - Open-source AI visibility. Human-powered growth. | Product Hunt" width="250" height="54" /></a>
 </p>
+
+---
+
+### Public Benchmarks · 34 Brands · 6,694 Cited URLs
+
+| Brand | Category | ChatGPT / Perplexity Mentions | #1 Picks | Brand : Rival Citations | Report |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Shopify** | Commerce & Payments | 26/26 (100.0%) | 14/26 (53.8%) | 44 : 152 | [shopify](https://niubigeo.ai/research/ecommerce-payments/shopify-ai-visibility) |
+| **Profound** | GEO Tools | 25/30 (83.3%) | 15/30 (50.0%) | 27 : 156 | [profound](https://niubigeo.ai/research/geo-tools/profound-ai-visibility) |
+| **Supabase** | Developer Tools | 24/30 (80.0%) | 9/30 (30.0%) | 50 : 106 | [supabase](https://niubigeo.ai/research/developer-tools/supabase-ai-visibility) |
+| **Ahrefs** | SEO Tools | 23/26 (88.5%) | 2/26 (7.7%) | 21 : 140 | [ahrefs](https://niubigeo.ai/research/seo-tools/ahrefs-ai-visibility) |
+
+All 34 brand reports across 9 categories: **[niubigeo.ai/research](https://niubigeo.ai/research)** · **[GEO Tools Category](https://niubigeo.ai/research/geo-tools)** · **[JSON / CSV Dataset (`awesome-geo-benchmarks`)](https://github.com/Albert-Weasker/awesome-geo-benchmarks)**
 
 ---
 
@@ -225,15 +238,6 @@ Point **Claude Code**, **Cursor**, **Codex**, or **Gemini CLI** to [`SKILL.md`](
 | **Gap-to-Execution Delivery** | Global real-device AI testing plus turnkey community and authority-media citation placement | Monitoring and recommendations only | Backlink tools with no real-device AI verification |
 
 Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_compare) · [vs Profound](https://niubigeo.ai/compare/niubigeo-vs-profound?utm_source=github&utm_medium=readme_compare) · [vs Peec AI & Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=readme_compare) · [vs Semrush & Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=readme_compare)
-
----
-
-## Open AI Visibility Benchmarks (34 Brands, 6,600+ Citations)
-
-Explore live ChatGPT and Perplexity recommendation leaderboards and URL-level third-party citation breakdowns across **34 SaaS and AI brands**, **9 categories**, and **6,694 audited external URLs** (including Profound, Peec AI, Otterly.AI, Scrunch AI, AthenaHQ, Figma, Framer, Stripe, Shopify, Supabase, and Linear):
-
-- **Interactive Research Hub:** [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_research) · [GEO Tools Head-to-Head](https://niubigeo.ai/research/geo-tools?utm_source=github&utm_medium=readme_research)
-- **Open Dataset & 10-Platform Matrix (JSON / CSV):** [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks)
 
 ---
 

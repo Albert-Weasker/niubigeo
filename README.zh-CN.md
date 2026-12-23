@@ -18,9 +18,9 @@
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud 官网</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_nav">公开基准 (34 品牌)</a> ·
   <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API 文档</a> ·
   <a href="https://albert-weasker.github.io/niubigeo/">在线静态工作台</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_nav">AI 可见性实测库</a> ·
   <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">方案对比</a> ·
   <a href="https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_nav">GEO 原理</a> ·
   <a href="README.md">English</a>
@@ -31,6 +31,19 @@
   <a href="https://trendshift.io/repositories/212064?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-212064" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/212064/daily?language=TypeScript" alt="Albert-Weasker/niubigeo | Trendshift Daily" width="250" height="55" /></a>
   <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-niubigeo" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1256676&amp;theme=light&amp;t=1789989066112" alt="NiubiGEO - Open-source AI visibility. Human-powered growth. | Product Hunt" width="250" height="54" /></a>
 </p>
+
+---
+
+### 公开实测基准 · 34 个品牌 · 6,694 条外部引用
+
+| 品牌 | 品类 | ChatGPT / Perplexity 提及 | 首推次数 | 支持品牌 : 竞品引用 | 实测档案 |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| **Shopify** | 电商与支付 | 26/26 (100.0%) | 14/26 (53.8%) | 44 : 152 | [查看报告](https://niubigeo.ai/zh-CN/research/ecommerce-payments/shopify-ai-visibility) |
+| **Profound** | GEO 工具 | 25/30 (83.3%) | 15/30 (50.0%) | 27 : 156 | [查看报告](https://niubigeo.ai/zh-CN/research/geo-tools/profound-ai-visibility) |
+| **Supabase** | 开发者工具 | 24/30 (80.0%) | 9/30 (30.0%) | 50 : 106 | [查看报告](https://niubigeo.ai/zh-CN/research/developer-tools/supabase-ai-visibility) |
+| **Ahrefs** | SEO 工具 | 23/26 (88.5%) | 2/26 (7.7%) | 21 : 140 | [查看报告](https://niubigeo.ai/zh-CN/research/seo-tools/ahrefs-ai-visibility) |
+
+全部 9 大品类 34 份完整报告：**[niubigeo.ai/zh-CN/research](https://niubigeo.ai/zh-CN/research)** · **[GEO 工具实测](https://niubigeo.ai/zh-CN/research/geo-tools)** · **[JSON / CSV 原始数据 (`awesome-geo-benchmarks`)](https://github.com/Albert-Weasker/awesome-geo-benchmarks)**
 
 ---
 
@@ -225,15 +238,6 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 | **查出缺口直接交付站外信源** | 全球真机 AI 实测校准 + 技术社区与权威媒体信源一站式交付 | 仅监测与建议报表 | 偏 SEO 外链工具，无真机 AI 实测验收 |
 
 完整对比：[niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_compare) · [对比 Profound](https://niubigeo.ai/compare/niubigeo-vs-profound?utm_source=github&utm_medium=readme_compare) · [对比 Peec AI / Otterly.AI](https://niubigeo.ai/compare/niubigeo-vs-peec-otterly?utm_source=github&utm_medium=readme_compare) · [对比 Semrush / Ahrefs](https://niubigeo.ai/compare/niubigeo-vs-semrush-ahrefs?utm_source=github&utm_medium=readme_compare)
-
----
-
-## 公开 AI 可见性实测库（34 个品牌，6,600+ 外部引用）
-
-免费查阅 **34 个主流 SaaS 与 AI 品牌**、**9 大品类**、**6,694 条外部引用 URL** 的 ChatGPT 与 Perplexity 实测推荐排位与竞品引源拆解（涵盖 Profound、Peec AI、Otterly.AI、Scrunch AI、AthenaHQ、Figma、Framer、Stripe、Shopify、Supabase、Linear 等）：
-
-- **在线实测库：** [niubigeo.ai/research](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_research) · [GEO 工具横评专区](https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=readme_research)
-- **开源数据集与 10 大平台对比总表（JSON / CSV）：** [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks)
 
 ---
 
