@@ -32,18 +32,27 @@
   <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-niubigeo" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1256676&amp;theme=light&amp;t=1789989066112" alt="NiubiGEO - Open-source AI visibility. Human-powered growth. | Product Hunt" width="250" height="54" /></a>
 </p>
 
----
+<p align="center">
+  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_benchmarks">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/benchmark-telemetry-zh-dark.svg">
+      <img src="assets/readme/benchmark-telemetry-zh-light.svg" width="880" alt="NiubiGEO 实时实测遥测矩阵：34 品牌、9 品类、6,694 外部引用。Shopify 100.0% 提及 / 53.8% 首推 (44:152)；Profound 83.3% / 50.0% (27:156)；Figma 100.0% / 50.0% (50:159)；Supabase 80.0% / 30.0% (50:106)；Cursor 50.0% / 17.9% (46:147)；Ahrefs 88.5% / 7.7% (21:140)。">
+    </picture>
+  </a>
+</p>
 
-### 公开实测基准 · 34 个品牌 · 6,694 条外部引用
-
-| 品牌 | 品类 | ChatGPT / Perplexity 提及 | 首推次数 | 支持品牌 : 竞品引用 | 实测档案 |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **Shopify** | 电商与支付 | 26/26 (100.0%) | 14/26 (53.8%) | 44 : 152 | [查看报告](https://niubigeo.ai/zh-CN/research/ecommerce-payments/shopify-ai-visibility) |
-| **Profound** | GEO 工具 | 25/30 (83.3%) | 15/30 (50.0%) | 27 : 156 | [查看报告](https://niubigeo.ai/zh-CN/research/geo-tools/profound-ai-visibility) |
-| **Supabase** | 开发者工具 | 24/30 (80.0%) | 9/30 (30.0%) | 50 : 106 | [查看报告](https://niubigeo.ai/zh-CN/research/developer-tools/supabase-ai-visibility) |
-| **Ahrefs** | SEO 工具 | 23/26 (88.5%) | 2/26 (7.7%) | 21 : 140 | [查看报告](https://niubigeo.ai/zh-CN/research/seo-tools/ahrefs-ai-visibility) |
-
-全部 9 大品类 34 份完整报告：**[niubigeo.ai/zh-CN/research](https://niubigeo.ai/zh-CN/research)** · **[GEO 工具实测](https://niubigeo.ai/zh-CN/research/geo-tools)** · **[JSON / CSV 原始数据 (`awesome-geo-benchmarks`)](https://github.com/Albert-Weasker/awesome-geo-benchmarks)**
+<p align="center">
+  <a href="https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=readme_benchmarks">GEO 工具 (5)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/ai-models?utm_source=github&utm_medium=readme_benchmarks">AI 大模型 (4)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/crm?utm_source=github&utm_medium=readme_benchmarks">CRM 客服 (5)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/seo-tools?utm_source=github&utm_medium=readme_benchmarks">SEO 工具 (4)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/developer-tools?utm_source=github&utm_medium=readme_benchmarks">开发者工具 (4)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/project-management?utm_source=github&utm_medium=readme_benchmarks">项目管理 (4)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">营销工具 (4)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">电商支付 (2)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">产品设计 (2)</a> ·
+  <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV 原始数据</a>
+</p>
 
 ---
 
@@ -63,7 +72,7 @@
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_cloud_demo">
-    <img src="./docs/assets/niubigeo-cloud-demo.gif" alt="NiubiGEO Cloud — 4 模型原始回答证据、190 条信源溯源与全球真机 AI 实测执行" width="100%" />
+    <img src="./docs/assets/niubigeo-cloud-demo.gif" alt="NiubiGEO Cloud · 4 模型原始回答证据、190 条信源溯源与全球真机 AI 实测执行" width="100%" />
   </a>
 </p>
 
@@ -102,7 +111,7 @@ niubigeo ui
 
 打开 `http://127.0.0.1:8787` 查看 `PostHog`、`Vercel`、`Supabase`、`Sentry`、`Linear`、`Notion`、`Figma`、`Cloudflare` 等 19 组真实归档报告，支持中/英/葡三语与报告导出，或直接访问 [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/)。
 
-| 浅色模式 — 诊断与原始证据 | 深色模式 — 竞品矩阵与信源缺口 |
+| 浅色模式：诊断与原始证据 | 深色模式：竞品矩阵与信源缺口 |
 | :---: | :---: |
 | ![NiubiGEO 静态工作台浅色模式](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO 静态工作台深色模式](./docs/assets/screenshots/workbench-dark-competitors.png) |
 

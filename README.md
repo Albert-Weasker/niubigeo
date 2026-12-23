@@ -32,18 +32,27 @@
   <a href="https://www.producthunt.com/products/niubigeo?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-niubigeo" target="_blank" rel="noopener noreferrer"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1256676&amp;theme=light&amp;t=1789989066112" alt="NiubiGEO - Open-source AI visibility. Human-powered growth. | Product Hunt" width="250" height="54" /></a>
 </p>
 
----
+<p align="center">
+  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_benchmarks">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/readme/benchmark-telemetry-en-dark.svg">
+      <img src="assets/readme/benchmark-telemetry-en-light.svg" width="880" alt="NiubiGEO Live Benchmark Telemetry: 34 brands, 9 sectors, 6,694 cited URLs. Shopify 100.0% mention / 53.8% #1 (44:152), Profound 83.3% / 50.0% (27:156), Figma 100.0% / 50.0% (50:159), Supabase 80.0% / 30.0% (50:106), Cursor 50.0% / 17.9% (46:147), Ahrefs 88.5% / 7.7% (21:140).">
+    </picture>
+  </a>
+</p>
 
-### Public Benchmarks · 34 Brands · 6,694 Cited URLs
-
-| Brand | Category | ChatGPT / Perplexity Mentions | #1 Picks | Brand : Rival Citations | Report |
-| :--- | :--- | :---: | :---: | :---: | :--- |
-| **Shopify** | Commerce & Payments | 26/26 (100.0%) | 14/26 (53.8%) | 44 : 152 | [shopify](https://niubigeo.ai/research/ecommerce-payments/shopify-ai-visibility) |
-| **Profound** | GEO Tools | 25/30 (83.3%) | 15/30 (50.0%) | 27 : 156 | [profound](https://niubigeo.ai/research/geo-tools/profound-ai-visibility) |
-| **Supabase** | Developer Tools | 24/30 (80.0%) | 9/30 (30.0%) | 50 : 106 | [supabase](https://niubigeo.ai/research/developer-tools/supabase-ai-visibility) |
-| **Ahrefs** | SEO Tools | 23/26 (88.5%) | 2/26 (7.7%) | 21 : 140 | [ahrefs](https://niubigeo.ai/research/seo-tools/ahrefs-ai-visibility) |
-
-All 34 brand reports across 9 categories: **[niubigeo.ai/research](https://niubigeo.ai/research)** · **[GEO Tools Category](https://niubigeo.ai/research/geo-tools)** · **[JSON / CSV Dataset (`awesome-geo-benchmarks`)](https://github.com/Albert-Weasker/awesome-geo-benchmarks)**
+<p align="center">
+  <a href="https://niubigeo.ai/research/geo-tools?utm_source=github&utm_medium=readme_benchmarks">GEO Tools (5)</a> ·
+  <a href="https://niubigeo.ai/research/ai-models?utm_source=github&utm_medium=readme_benchmarks">AI Models (4)</a> ·
+  <a href="https://niubigeo.ai/research/crm?utm_source=github&utm_medium=readme_benchmarks">CRM (5)</a> ·
+  <a href="https://niubigeo.ai/research/seo-tools?utm_source=github&utm_medium=readme_benchmarks">SEO Tools (4)</a> ·
+  <a href="https://niubigeo.ai/research/developer-tools?utm_source=github&utm_medium=readme_benchmarks">DevTools (4)</a> ·
+  <a href="https://niubigeo.ai/research/project-management?utm_source=github&utm_medium=readme_benchmarks">PM (4)</a> ·
+  <a href="https://niubigeo.ai/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">Marketing (4)</a> ·
+  <a href="https://niubigeo.ai/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">Commerce (2)</a> ·
+  <a href="https://niubigeo.ai/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">Design (2)</a> ·
+  <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV Dataset</a>
+</p>
 
 ---
 
@@ -63,7 +72,7 @@ Inspect full 4-model raw answers for `posthog.com`, trace 190 third-party citati
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_cloud_demo">
-    <img src="./docs/assets/niubigeo-cloud-demo.gif" alt="NiubiGEO Cloud — Multi-Model Raw Evidence, 190 Citations, and Global Real-Device AI Testing" width="100%" />
+    <img src="./docs/assets/niubigeo-cloud-demo.gif" alt="NiubiGEO Cloud · Multi-Model Raw Evidence, 190 Citations, and Global Real-Device AI Testing" width="100%" />
   </a>
 </p>
 
@@ -102,7 +111,7 @@ niubigeo ui
 
 Opens `http://127.0.0.1:8787` with 19 archived real-world audits including `PostHog`, `Vercel`, `Supabase`, `Sentry`, `Linear`, `Notion`, `Figma`, and `Cloudflare`, with `en` / `zh-CN` / `pt-BR` and report exports, or open [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/).
 
-| Light Mode — Diagnosis & Raw Evidence | Dark Mode — Competitors & Source Gaps |
+| Light Mode: Diagnosis & Raw Evidence | Dark Mode: Competitors & Source Gaps |
 | :---: | :---: |
 | ![NiubiGEO Static Workbench Light Mode](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO Static Workbench Dark Mode](./docs/assets/screenshots/workbench-dark-competitors.png) |
 
