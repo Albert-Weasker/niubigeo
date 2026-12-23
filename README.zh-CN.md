@@ -20,6 +20,7 @@
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud 官网</a> ·
   <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API 文档</a> ·
   <a href="https://albert-weasker.github.io/niubigeo/">在线静态工作台</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_nav">AI 可见性实测库</a> ·
   <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">方案对比</a> ·
   <a href="https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_nav">GEO 原理</a> ·
   <a href="README.md">English</a>
@@ -227,10 +228,19 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 
 ---
 
+## 公开 AI 可见性实测库（34 个品牌，6,600+ 外部引用）
+
+免费查阅 **34 个主流 SaaS 与 AI 品牌**、**9 大品类**、**6,694 条外部引用 URL** 的 ChatGPT 与 Perplexity 实测推荐排位与竞品引源拆解（涵盖 Profound、Peec AI、Otterly.AI、Scrunch AI、AthenaHQ、Figma、Framer、Stripe、Shopify、Supabase、Linear 等）：
+
+- **在线实测库：** [niubigeo.ai/research](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_research) · [GEO 工具横评专区](https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=readme_research)
+- **开源数据集与 10 大平台对比总表（JSON / CSV）：** [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks)
+
+---
+
 ## 资源与归档
 
 - **平台与文档：** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [开发者控制台](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API 文档](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [定价与全球执行](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO 知识库：** [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **GEO 知识库：** [AI 可见性实测库 (34 品牌)](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **版本发布：** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 凭证存储于 `~/.config/niubigeo/config.json`，报告导出由 [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts) 执行字段过滤。

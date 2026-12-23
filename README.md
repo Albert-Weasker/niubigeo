@@ -20,6 +20,7 @@
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud</a> ·
   <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API Docs</a> ·
   <a href="https://albert-weasker.github.io/niubigeo/">Live Workbench</a> ·
+  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_nav">AI Visibility Research</a> ·
   <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">Compare</a> ·
   <a href="https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_nav">GEO Principles</a> ·
   <a href="README.zh-CN.md">简体中文</a>
@@ -227,10 +228,19 @@ Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=g
 
 ---
 
+## Open AI Visibility Benchmarks (34 Brands, 6,600+ Citations)
+
+Explore live ChatGPT and Perplexity recommendation leaderboards and URL-level third-party citation breakdowns across **34 SaaS and AI brands**, **9 categories**, and **6,694 audited external URLs** (including Profound, Peec AI, Otterly.AI, Scrunch AI, AthenaHQ, Figma, Framer, Stripe, Shopify, Supabase, and Linear):
+
+- **Interactive Research Hub:** [niubigeo.ai/research](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_research) · [GEO Tools Head-to-Head](https://niubigeo.ai/research/geo-tools?utm_source=github&utm_medium=readme_research)
+- **Open Dataset & 10-Platform Matrix (JSON / CSV):** [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks)
+
+---
+
 ## Resources & Archive
 
 - **Platform:** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [Console](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API Docs](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [Pricing & Execution](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO Library:** [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **GEO Library:** [AI Visibility Research (34 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **Releases:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 Credentials are stored in `~/.config/niubigeo/config.json`; exported reports pass through field filtering in [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts).
