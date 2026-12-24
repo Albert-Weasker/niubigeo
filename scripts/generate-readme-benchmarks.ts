@@ -6,10 +6,9 @@
  * Design invariants:
  *   - Strictly monochrome zinc/obsidian palette (#09090B, #FAFAFA, #E4E4E7, #222226)
  *   - 4px industrial outer corner radius, zero shadows, full-bleed 1px crosshairs
- *   - Zero fake brand icons (clean monospace 01-06 index + bold name + mono domain)
+ *   - Authentic official monochrome SVG brand logos + bold name + mono domain
  *   - 32-segment vertical micro-tick meter (2px x 10px, 2px gap, 0px radius)
  *   - Native SVG <tspan> + tabular-nums for zero font overlap across OSes
- *   - Official latest NiubiGEO n/b/o/e/g vector emblem on the awesome-geo-benchmarks banner
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -44,10 +43,8 @@ const SCRATCH_ROOT =
   '/Users/herchejane/.gemini/antigravity/brain/0b9f92f5-eb7e-4578-aa17-407ccad7c9e3/scratch/github_ops';
 const DATA_PATH = process.argv[2] || path.join(SCRATCH_ROOT, 'benchmarks_export.json');
 const NIUBIGEO_OUT = process.argv[3] || path.join(SCRATCH_ROOT, 'niubigeo', 'assets', 'readme');
-const AWESOME_OUT = process.argv[4] || path.join(SCRATCH_ROOT, 'awesome-geo-benchmarks', 'assets');
 
 fs.mkdirSync(NIUBIGEO_OUT, { recursive: true });
-fs.mkdirSync(AWESOME_OUT, { recursive: true });
 
 const data: ExportPayload = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
 
@@ -126,6 +123,10 @@ function parseFrac(raw: string): [number, number] {
 }
 
 const BRAND_ICONS: Record<string, { vb: number; d: string; inset?: number }> = {
+  "cloudflare": {
+    "vb": 24,
+    "d": "M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727"
+  },
   "shopify": {
     "vb": 24,
     "d": "M15.337 23.979l7.216-1.561s-2.604-17.613-2.625-17.73c-.018-.116-.114-.192-.211-.192s-1.929-.136-1.929-.136-1.275-1.274-1.439-1.411c-.045-.037-.075-.057-.121-.074l-.914 21.104h.023zM11.71 11.305s-.81-.424-1.774-.424c-1.447 0-1.504.906-1.504 1.141 0 1.232 3.24 1.715 3.24 4.629 0 2.295-1.44 3.76-3.406 3.76-2.354 0-3.54-1.465-3.54-1.465l.646-2.086s1.245 1.066 2.28 1.066c.675 0 .975-.545.975-.932 0-1.619-2.654-1.694-2.654-4.359-.034-2.237 1.571-4.416 4.827-4.416 1.257 0 1.875.361 1.875.361l-.945 2.715-.02.01zM11.17.83c.136 0 .271.038.405.135-.984.465-2.064 1.639-2.508 3.992-.656.213-1.293.405-1.889.578C7.697 3.75 8.951.84 11.17.84V.83zm1.235 2.949v.135c-.754.232-1.583.484-2.394.736.466-1.777 1.333-2.645 2.085-2.971.193.501.309 1.176.309 2.1zm.539-2.234c.694.074 1.141.867 1.429 1.755-.349.114-.735.231-1.158.366v-.252c0-.752-.096-1.371-.271-1.871v.002zm2.992 1.289c-.02 0-.06.021-.078.021s-.289.075-.714.21c-.423-1.233-1.176-2.37-2.508-2.37h-.115C12.135.209 11.669 0 11.265 0 8.159 0 6.675 3.877 6.21 5.846c-1.194.365-2.063.636-2.16.674-.675.213-.694.232-.772.87-.075.462-1.83 14.063-1.83 14.063L15.009 24l.927-21.166z"
@@ -178,11 +179,11 @@ interface RowSpec {
 }
 
 const ROWS: RowSpec[] = [
-  { idx: '01', key: 'shopify', slug: 'shopify-ai-visibility', sectorEn: 'Commerce', sectorZh: '电商与支付' },
-  { idx: '02', key: 'profound', slug: 'profound-ai-visibility', sectorEn: 'GEO Tools', sectorZh: 'GEO 工具' },
-  { idx: '03', key: 'figma', slug: 'figma-ai-visibility', sectorEn: 'Design', sectorZh: '产品与设计' },
-  { idx: '04', key: 'supabase', slug: 'supabase-ai-visibility', sectorEn: 'DevTools', sectorZh: '开发者工具' },
-  { idx: '05', key: 'cursor', slug: 'cursor-ai-visibility', sectorEn: 'DevTools', sectorZh: '开发者工具' },
+  { idx: '01', key: 'cloudflare', slug: 'cloudflare-ai-visibility', sectorEn: 'DevTools', sectorZh: '开发者工具' },
+  { idx: '02', key: 'shopify', slug: 'shopify-ai-visibility', sectorEn: 'Commerce', sectorZh: '电商与支付' },
+  { idx: '03', key: 'profound', slug: 'profound-ai-visibility', sectorEn: 'GEO Tools', sectorZh: 'GEO 工具' },
+  { idx: '04', key: 'figma', slug: 'figma-ai-visibility', sectorEn: 'Design', sectorZh: '产品与设计' },
+  { idx: '05', key: 'supabase', slug: 'supabase-ai-visibility', sectorEn: 'DevTools', sectorZh: '开发者工具' },
   { idx: '06', key: 'ahrefs', slug: 'ahrefs-ai-visibility', sectorEn: 'SEO Tools', sectorZh: 'SEO 工具' },
 ];
 
@@ -255,8 +256,8 @@ function renderTelemetryGrid(theme: Theme, locale: Locale): string {
     ? `实时实测遥测矩阵  /  ${data.total_brands} 品牌 · ${data.total_categories} 品类 · ${data.total_cited_urls.toLocaleString('en-US')} 外部引用`
     : `LIVE BENCHMARK TELEMETRY  /  ${data.total_brands} BRANDS · ${data.total_categories} SECTORS · ${data.total_cited_urls.toLocaleString('en-US')} CITED URLS`;
   const topRight = isZh
-    ? 'CHATGPT + PERPLEXITY    [查看全部 34 品牌 ↗]'
-    : 'CHATGPT + PERPLEXITY    [EXPLORE ALL 34 ↗]';
+    ? `CHATGPT + PERPLEXITY    [查看全部 ${data.total_brands} 品牌 ↗]`
+    : `CHATGPT + PERPLEXITY    [EXPLORE ALL ${data.total_brands} ↗]`;
 
   const hBrand = isZh ? '品牌 / 域名' : 'BRAND / DOMAIN';
   const hSector = isZh ? '赛道' : 'SECTOR';
@@ -271,6 +272,7 @@ function renderTelemetryGrid(theme: Theme, locale: Locale): string {
     ? '15 组无品牌买方问法 / 品牌 · 2026-12 · NIUBIGEO.AI/RESEARCH'
     : '15 UNBRANDED PROMPTS / BRAND · DEC 2026 · NIUBIGEO.AI/RESEARCH';
 
+  const ariaRows: string[] = [];
   const rowSvgs: string[] = [];
   ROWS.forEach((spec, i) => {
     const rec = data.benchmarks.find((b) => b.slug === spec.slug);
@@ -295,6 +297,7 @@ function renderTelemetryGrid(theme: Theme, locale: Locale): string {
     const bUrls = rec.brand_supporting_urls;
     const rUrls = rec.competitor_supporting_urls;
     const tUrls = rec.total_cited_urls;
+    ariaRows.push(`${rec.brand_name} ${mentionPct}% / ${top1Pct}% #1 (${bUrls}:${rUrls})`);
 
     // Monochrome high-contrast inversion ONLY for severe top-pick deficit (<12%, i.e. Ahrefs 7.7%)
     const isDeficit = top1Num < 12;
@@ -328,9 +331,9 @@ function renderTelemetryGrid(theme: Theme, locale: Locale): string {
   const yBodyTop = TOP_H + HEAD_H;
   const yFoot = H - FOOT_H;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(
-    'NiubiGEO Live Benchmark Telemetry: 34 brands, 9 sectors, 6,694 cited URLs. Shopify 100.0% mention / 53.8% #1 (44:152), Profound 83.3% / 50.0% (27:156), Figma 100.0% / 50.0% (50:159), Supabase 80.0% / 30.0% (50:106), Cursor 50.0% / 17.9% (46:147), Ahrefs 88.5% / 7.7% (21:140).',
-  )}">
+  const ariaLabel = `NiubiGEO Live Benchmark Telemetry: ${data.total_brands} brands, ${data.total_categories} sectors, ${data.total_cited_urls.toLocaleString('en-US')} cited URLs. ${ariaRows.join(', ')}.`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(ariaLabel)}">
   <defs>
     <clipPath id="outerClip_${theme}">
       <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="4"/>
@@ -393,67 +396,13 @@ function renderTelemetryGrid(theme: Theme, locale: Locale): string {
 </svg>`;
 }
 
-/** Monochrome Precision Telemetry Header for Albert-Weasker/awesome-geo-benchmarks (official n/b/o/e/g mark) */
-function renderAwesomeTelemetryBanner(theme: Theme): string {
-  const p = PALETTE[theme];
-  const W = 880;
-  const H = 104;
-  const tileSize = 48;
-  const pad = tileSize * 0.16;
-  const scale = (tileSize - pad * 2) / 642;
-
-  // 48-tick monochrome category density strip along the bottom
-  const N = 64;
-  const ticks: string[] = [];
-  for (let i = 0; i < N; i++) {
-    const x = 20 + i * 13.2;
-    const h = i % 8 === 0 ? 7 : i % 4 === 0 ? 5 : 3;
-    const fill = i % 8 === 0 ? p.text1 : i % 4 === 0 ? p.text3 : p.border;
-    ticks.push(`<rect x="${x.toFixed(1)}" y="${92 - h}" width="2" height="${h}" fill="${fill}"/>`);
-  }
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Awesome GEO &amp; AI Visibility Benchmarks: 34 brands, 9 sectors, 6,694 cited external URLs">
-  <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="4" fill="${p.bg}" stroke="${p.border}" stroke-width="1"/>
-
-  <!-- Official NiubiGEO n/b/o/e/g Monochrome Emblem -->
-  <g transform="translate(20, 18)">
-    <rect width="${tileSize}" height="${tileSize}" rx="4" fill="${p.emblemTile}" stroke="${p.emblemBorder}" stroke-width="1"/>
-    <g transform="translate(${pad.toFixed(2)}, ${pad.toFixed(2)}) scale(${scale.toFixed(6)})" fill="${p.emblemFill}">
-      <path d="M 170.50 63.95 C 247.29 60.67 310.23 123.86 307.10 200.50 L 307.10 229.30 C 283.22 228.76 264.48 233.11 241.60 241.60 L 241.60 206.50 C 241.88 167.32 210.25 133.45 170.50 134.30 C 130.70 134.03 98.58 167.27 97.55 206.50 L 97.55 290.75 L 31.95 290.75 L 31.95 202.50 C 30.42 125.88 95.35 65.09 170.50 63.95 Z"/>
-      <path d="M 349.95 16.95 L 415.10 16.95 L 415.20 192.50 C 415.69 233.25 445.15 272.91 488.50 272.20 C 520.58 272.48 547.94 246.93 547.95 214.50 C 547.44 182.62 521.24 157.34 489.50 157.20 C 468.91 157.13 450.69 164.44 434.30 177.80 L 434.30 108.40 C 453.60 99.37 471.82 94.04 492.50 93.10 C 562.85 90.26 614.69 145.49 614.90 214.50 C 615.38 282.22 563.08 337.97 494.50 337.00 C 420.75 337.23 354.35 263.70 349.95 192.50 L 349.95 16.95 Z"/>
-      <path fill-rule="evenodd" d="M 297.95 256.02 C 354.29 256.02 399.97 302.00 399.97 358.72 C 399.97 415.44 354.29 461.42 297.95 461.42 C 241.61 461.42 195.93 415.44 195.93 358.72 C 195.93 302.00 241.61 256.02 297.95 256.02 Z M 297.92 310.26 C 324.53 310.26 346.10 331.74 346.10 358.24 C 346.10 384.74 324.53 406.22 297.92 406.22 C 271.31 406.22 249.74 384.74 249.74 358.24 C 249.74 331.74 271.31 310.26 297.92 310.26 Z"/>
-      <path d="M 168.90 342.45 L 168.90 403.20 C 137.09 403.63 98.03 420.70 92.30 458.35 L 192.40 458.90 L 192.40 510.15 L 106.25 510.15 C 129.50 538.50 161.00 549.50 193.50 549.10 C 216.55 548.46 238.91 544.06 260.90 534.35 L 260.90 593.20 C 234.74 606.42 206.69 613.14 177.50 613.05 C 97.31 614.54 28.14 553.00 27.25 471.50 C 26.09 394.47 94.06 338.00 168.90 342.45 Z"/>
-      <path d="M 396.95 463.70 C 403.49 409.42 449.01 370.43 501.50 369.90 C 566.42 368.82 616.28 421.77 612.60 486.50 C 606.82 564.54 544.69 623.27 466.50 625.10 C 386.18 628.62 317.36 571.52 319.50 487.85 L 385.10 487.85 C 384.12 531.50 421.68 562.85 463.50 561.90 C 504.27 561.98 545.77 532.13 548.40 489.50 C 550.11 461.89 529.20 436.65 501.50 434.10 C 480.17 432.34 460.01 442.95 450.30 463.70 L 396.95 463.70 Z"/>
-    </g>
-  </g>
-
-  <text x="82" y="39" fill="${p.text1}" font-family="${SANS}" font-size="18" font-weight="700" letter-spacing="-0.02em">Awesome GEO &amp; AI Visibility Benchmarks</text>
-  <text x="82" y="59" fill="${p.text3}" font-family="${MONO}" font-size="11" font-weight="500" letter-spacing="0.02em">CHATGPT + PERPLEXITY · 15 UNBRANDED PROMPTS / BRAND · DEC 2026</text>
-
-  <line x1="560" y1="16" x2="560" y2="68" stroke="${p.border}" stroke-width="1"/>
-  <text x="576" y="34" fill="${p.text3}" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="0.06em">BRANDS</text>
-  <text x="576" y="61" fill="${p.text1}" font-family="${MONO}" font-size="22" font-weight="700" font-variant-numeric="tabular-nums">${data.total_brands}</text>
-
-  <line x1="654" y1="16" x2="654" y2="68" stroke="${p.border}" stroke-width="1"/>
-  <text x="670" y="34" fill="${p.text3}" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="0.06em">SECTORS</text>
-  <text x="670" y="61" fill="${p.text1}" font-family="${MONO}" font-size="22" font-weight="700" font-variant-numeric="tabular-nums">${data.total_categories}</text>
-
-  <line x1="754" y1="16" x2="754" y2="68" stroke="${p.border}" stroke-width="1"/>
-  <text x="770" y="34" fill="${p.text3}" font-family="${MONO}" font-size="10" font-weight="600" letter-spacing="0.06em">CITED URLS</text>
-  <text x="770" y="61" fill="${p.text1}" font-family="${MONO}" font-size="22" font-weight="700" font-variant-numeric="tabular-nums">${data.total_cited_urls.toLocaleString('en-US')}</text>
-
-  <!-- Precision Monochrome Ruler Ticks -->
-  ${ticks.join('')}
-</svg>`;
-}
-
 for (const theme of ['light', 'dark'] as const) {
   for (const locale of ['en', 'zh'] as const) {
     const svg = renderTelemetryGrid(theme, locale);
     fs.writeFileSync(path.join(NIUBIGEO_OUT, `benchmark-telemetry-${locale}-${theme}.svg`), svg, 'utf8');
   }
-  const banner = renderAwesomeTelemetryBanner(theme);
-  fs.writeFileSync(path.join(AWESOME_OUT, `banner-telemetry-${theme}.svg`), banner, 'utf8');
 }
 
-console.log('Generated 6 monochrome precision telemetry SVGs cleanly!');
+console.log(
+  `Generated 4 monochrome precision telemetry SVGs (${data.total_brands} brands, ${data.total_cited_urls.toLocaleString('en-US')} cited URLs) cleanly!`,
+);
