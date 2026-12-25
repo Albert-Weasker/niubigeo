@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud 官网</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_nav">公开基准 (45 品牌)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_nav">公开基准 (55 品牌)</a> ·
   <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API 文档</a> ·
   <a href="https://albert-weasker.github.io/niubigeo/">在线静态工作台</a> ·
   <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">方案对比</a> ·
@@ -36,21 +36,21 @@
   <a href="https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_benchmarks">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/benchmark-telemetry-zh-dark.svg">
-      <img src="assets/readme/benchmark-telemetry-zh-light.svg" width="880" alt="NiubiGEO 实时实测遥测矩阵：45 品牌、9 品类、8,835 外部引用。Cloudflare 100.0% 提及 / 75.0% 首推 (29:181)；Shopify 100.0% / 53.8% (44:152)；Profound 83.3% / 50.0% (27:156)；Figma 100.0% / 50.0% (50:159)；Supabase 80.0% / 30.0% (50:106)；Ahrefs 88.5% / 7.7% (21:140)。">
+      <img src="assets/readme/benchmark-telemetry-zh-light.svg" width="880" alt="NiubiGEO 实时实测遥测矩阵：55 品牌、9 品类、10,867 外部引用。Cloudflare 100.0% 提及 / 75.0% 首推 (29:181)；Shopify 100.0% / 53.8% (44:152)；Profound 83.3% / 50.0% (27:156)；Figma 100.0% / 50.0% (50:159)；Supabase 80.0% / 30.0% (50:106)；Ahrefs 88.5% / 7.7% (21:140)。">
     </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://niubigeo.ai/zh-CN/research/geo-tools?utm_source=github&utm_medium=readme_benchmarks">GEO 工具 (7)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/ai-models?utm_source=github&utm_medium=readme_benchmarks">AI 大模型 (5)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/crm?utm_source=github&utm_medium=readme_benchmarks">CRM 客服 (6)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/seo-tools?utm_source=github&utm_medium=readme_benchmarks">SEO 工具 (4)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/developer-tools?utm_source=github&utm_medium=readme_benchmarks">开发者工具 (6)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/project-management?utm_source=github&utm_medium=readme_benchmarks">项目管理 (5)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">营销工具 (5)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">电商支付 (3)</a> ·
-  <a href="https://niubigeo.ai/zh-CN/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">产品设计 (4)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/ai-models?utm_source=github&utm_medium=readme_benchmarks">AI 大模型 (6)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/crm?utm_source=github&utm_medium=readme_benchmarks">CRM 客服 (7)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/seo-tools?utm_source=github&utm_medium=readme_benchmarks">SEO 工具 (5)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/developer-tools?utm_source=github&utm_medium=readme_benchmarks">开发者工具 (8)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/project-management?utm_source=github&utm_medium=readme_benchmarks">项目管理 (6)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">营销工具 (6)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">电商支付 (5)</a> ·
+  <a href="https://niubigeo.ai/zh-CN/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">产品设计 (5)</a> ·
   <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV 原始数据</a>
 </p>
 
@@ -253,7 +253,7 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 ## 资源与归档
 
 - **平台与文档：** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [开发者控制台](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API 文档](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [定价与全球执行](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO 知识库：** [AI 可见性实测库 (45 品牌)](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **GEO 知识库：** [AI 可见性实测库 (55 品牌)](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **版本发布：** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 凭证存储于 `~/.config/niubigeo/config.json`，报告导出由 [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts) 执行字段过滤。
