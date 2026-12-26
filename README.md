@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://niubigeo.ai?utm_source=github&utm_medium=readme_nav">NiubiGEO Cloud</a> ·
-  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_nav">Benchmarks (55 Brands)</a> ·
+  <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_nav">Benchmarks (65 Brands)</a> ·
   <a href="https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_nav">Platform API Docs</a> ·
   <a href="https://albert-weasker.github.io/niubigeo/">Live Workbench</a> ·
   <a href="https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_nav">Compare</a> ·
@@ -36,7 +36,7 @@
   <a href="https://niubigeo.ai/research?utm_source=github&utm_medium=readme_benchmarks">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/readme/benchmark-telemetry-en-dark.svg">
-      <img src="assets/readme/benchmark-telemetry-en-light.svg" width="880" alt="NiubiGEO Live Benchmark Telemetry: 55 brands, 9 sectors, 10,867 cited URLs. Cloudflare 100.0% mention / 75.0% #1 (29:181), Shopify 100.0% / 53.8% (44:152), Profound 83.3% / 50.0% (27:156), Figma 100.0% / 50.0% (50:159), Supabase 80.0% / 30.0% (50:106), Ahrefs 88.5% / 7.7% (21:140).">
+      <img src="assets/readme/benchmark-telemetry-en-light.svg" width="880" alt="NiubiGEO Live Benchmark Telemetry: 65 brands, 9 sectors, 12,595 cited URLs. Cloudflare 100.0% mention / 75.0% #1 (29:181), Shopify 100.0% / 53.8% (44:152), Profound 83.3% / 50.0% (27:156), Figma 100.0% / 50.0% (50:159), Supabase 80.0% / 30.0% (50:106), Ahrefs 88.5% / 7.7% (21:140).">
     </picture>
   </a>
 </p>
@@ -46,8 +46,8 @@
   <a href="https://niubigeo.ai/research/ai-models?utm_source=github&utm_medium=readme_benchmarks">AI Models (6)</a> ·
   <a href="https://niubigeo.ai/research/crm?utm_source=github&utm_medium=readme_benchmarks">CRM (7)</a> ·
   <a href="https://niubigeo.ai/research/seo-tools?utm_source=github&utm_medium=readme_benchmarks">SEO Tools (5)</a> ·
-  <a href="https://niubigeo.ai/research/developer-tools?utm_source=github&utm_medium=readme_benchmarks">DevTools (8)</a> ·
-  <a href="https://niubigeo.ai/research/project-management?utm_source=github&utm_medium=readme_benchmarks">PM (6)</a> ·
+  <a href="https://niubigeo.ai/research/developer-tools?utm_source=github&utm_medium=readme_benchmarks">DevTools (17)</a> ·
+  <a href="https://niubigeo.ai/research/project-management?utm_source=github&utm_medium=readme_benchmarks">PM (7)</a> ·
   <a href="https://niubigeo.ai/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">Marketing (6)</a> ·
   <a href="https://niubigeo.ai/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">Commerce (5)</a> ·
   <a href="https://niubigeo.ai/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">Design (5)</a> ·
@@ -295,7 +295,7 @@ Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=g
 ## Resources & Archive
 
 - **Platform:** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [Console](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API Docs](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [Pricing & Execution](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO Library:** [AI Visibility Research (55 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **GEO Library:** [AI Visibility Research (65 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **Releases:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 Credentials are stored in `~/.config/niubigeo/config.json`; exported reports pass through field filtering in [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts).
