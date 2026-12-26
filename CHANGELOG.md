@@ -1,5 +1,11 @@
 # Changelog
 
+## NiubiGEO v1.1.0 - 2026-12-26
+
+- Added **Find Your Customers (Lead Finder & 1v1 Outreach)** across the TypeScript SDK (`20` `/v1/leads/*` endpoints + isomorphic binary `.xlsx` / `.csv` download via `HttpTransport.requestBytes`), native CLI (`niubigeo leads` / `niubigeo customers` with `find`, `order`, `unlock`, `export`, `pool`, `drafts`, `campaigns`, `channels`), and `SKILL.md`.
+- Added the 1:1 **Find Customers** view (`#/leads`) in the zero-backend static web workbench with trilingual locales (`en` / `zh-CN` / `pt-BR`), zero-key interactive showcase preview, hard-redacted preview card with tier & inventory-bounded unlock, authenticated `.xlsx` / `.csv` export, unlocked Lead Pool with 1v1 draft generation & outreach commissioning, Outreach Campaigns Review Studio, and Sender Channels (Managed Reply-To OTP & Custom Subdomain DNS verification).
+- Updated `README.md` and `README.zh-CN.md` with prominent Find Your Customers workflows, SDK snippets, comparison matrix updates, and high-res workbench screenshot.
+
 ## NiubiGEO v1.0.0 - 2026-12-21
 
 - Rebuilt NiubiGEO as a standalone single-file native CLI (`darwin-arm64`, `darwin-x64`, `linux-x64`, `linux-arm64`, `windows-x64.exe` with `SHA256SUMS` verification and zero Node.js runtime dependency), zero-backend static web workbench embedded directly inside the binary (`niubigeo ui`) and deployed via GitHub Pages, and zero-dependency isomorphic TypeScript SDK (`src/sdk`) talking directly to `https://api.niubigeo.ai/v1` via Bearer authentication.

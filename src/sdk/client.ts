@@ -7,29 +7,44 @@ import {
   type AgentRun,
   type AnalyticsPeriod,
   type AuditOpenSourceRepoRequest,
+  type BindLeadDomainRequest,
   type BrandProfile,
   type CleanCitationsRequest,
   type CompareRunsRequest,
   type CompetitorAttributionRequest,
+  type ConfirmReplyOtpRequest,
   type ContextProfileRequest,
   type ContextPromptsRequest,
   type CreateAgentRunRequest,
   type CreateAnalysisRequest,
   type CreateBaselineRequest,
   type CreateBrandRequest,
+  type CreateLeadCampaignRequest,
   type CreateProbeRequest,
   type CreateRunRequest,
   type CreateWebhookRequest,
+  type DiscoverLeadsRequest,
   type ForkBaselineRequest,
+  type GenerateLeadDraftsRequest,
+  type GenerateLeadDraftsResponse,
+  type LeadCampaignsResponse,
+  type LeadChannelsResponse,
+  type LeadFinderCardPayload,
+  type LeadOverviewResponse,
+  type LeadPoolResponse,
   type MatchAudienceRequest,
   type MatchMediaRequest,
   type MatchPlanRequest,
   type PlatformsResponse,
   type RateLimitInfo,
+  type RequestReplyOtpRequest,
   type RunSummary,
   type SseEvent,
+  type SubmitLeadOutreachOrderRequest,
+  type UnlockLeadOrderRequest,
   type UpdateBaselineRequest,
   type UpdateBrandRequest,
+  type UpdateLeadJobRequest,
   type UpdateWebhookRequest,
   type UsageAnalyticsResponse,
   type UsageLedgerResponse,
@@ -952,6 +967,273 @@ export class NiubiGEOClient {
     return this.http.requestJson({
       method: "GET",
       path: `/v1/tasks/${encodeURIComponent(taskId)}/deliverables`,
+      signal,
+    });
+  }
+
+  // ---- Find Your Customers (Lead Finder & 1v1 Outreach) ----
+
+  discoverLeads(
+    body: DiscoverLeadsRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<LeadFinderCardPayload> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/discover",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  getLeadOrder(
+    orderId: string,
+    params?: { locale?: string },
+    signal?: AbortSignal
+  ): Promise<LeadFinderCardPayload> {
+    return this.http.requestJson({
+      method: "GET",
+      path: `/v1/leads/orders/${encodeURIComponent(orderId)}`,
+      query: { locale: params?.locale },
+      signal,
+    });
+  }
+
+  unlockLeadOrder(
+    orderId: string,
+    body: UnlockLeadOrderRequest = {},
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<LeadFinderCardPayload> {
+    return this.http.requestJson({
+      method: "POST",
+      path: `/v1/leads/orders/${encodeURIComponent(orderId)}/unlock`,
+      body: {
+        tier: body.tier ?? "standard",
+        requested_count: body.requested_count ?? 25,
+        locale: body.locale,
+      },
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  exportLeadOrder(
+    orderId: string,
+    format: "xlsx" | "csv" = "xlsx",
+    signal?: AbortSignal
+  ): Promise<{ bytes: Uint8Array; filename?: string; contentType: string }> {
+    return this.http.requestBytes({
+      method: "GET",
+      path: `/v1/leads/orders/${encodeURIComponent(orderId)}/export`,
+      query: { format },
+      accept:
+        format === "csv"
+          ? "text/csv, application/octet-stream"
+          : "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, application/octet-stream",
+      signal,
+    });
+  }
+
+  getLeadsOverview(params?: { limit?: number }, signal?: AbortSignal): Promise<LeadOverviewResponse> {
+    return this.http.requestJson({
+      method: "GET",
+      path: "/v1/leads/overview",
+      query: { limit: params?.limit },
+      signal,
+    });
+  }
+
+  listLeadPool(
+    params?: {
+      search?: string;
+      country?: string;
+      industry?: string;
+      status?: string;
+      limit?: number;
+    },
+    signal?: AbortSignal
+  ): Promise<LeadPoolResponse> {
+    return this.http.requestJson({
+      method: "GET",
+      path: "/v1/leads/pool",
+      query: {
+        search: params?.search,
+        country: params?.country,
+        industry: params?.industry,
+        status: params?.status,
+        limit: params?.limit,
+      },
+      signal,
+    });
+  }
+
+  generateLeadDrafts(
+    body: GenerateLeadDraftsRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<GenerateLeadDraftsResponse> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/drafts/generate",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  listLeadCampaigns(params?: { limit?: number }, signal?: AbortSignal): Promise<LeadCampaignsResponse> {
+    return this.http.requestJson({
+      method: "GET",
+      path: "/v1/leads/campaigns",
+      query: { limit: params?.limit },
+      signal,
+    });
+  }
+
+  createLeadCampaign(
+    body: CreateLeadCampaignRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/campaigns",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  submitLeadOutreachOrder(
+    body: SubmitLeadOutreachOrderRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/orders",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  updateLeadCampaignJob(
+    campaignId: string,
+    jobId: string,
+    body: UpdateLeadJobRequest,
+    signal?: AbortSignal
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "PATCH",
+      path: `/v1/leads/campaigns/${encodeURIComponent(campaignId)}/jobs/${encodeURIComponent(jobId)}`,
+      body,
+      signal,
+    });
+  }
+
+  excludeLeadCampaignJob(
+    campaignId: string,
+    jobId: string,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: `/v1/leads/campaigns/${encodeURIComponent(campaignId)}/jobs/${encodeURIComponent(jobId)}/exclude`,
+      body: {},
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  launchLeadCampaign(
+    campaignId: string,
+    body: { fast_dispatch?: boolean } = {},
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: `/v1/leads/campaigns/${encodeURIComponent(campaignId)}/launch`,
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  cancelLeadCampaign(
+    campaignId: string,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: `/v1/leads/campaigns/${encodeURIComponent(campaignId)}/cancel`,
+      body: {},
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  listLeadChannels(signal?: AbortSignal): Promise<LeadChannelsResponse> {
+    return this.http.requestJson({
+      method: "GET",
+      path: "/v1/leads/channels",
+      signal,
+    });
+  }
+
+  requestReplyIdentityOtp(
+    body: RequestReplyOtpRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/reply-identities/request-otp",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  confirmReplyIdentityOtp(
+    body: ConfirmReplyOtpRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/reply-identities/confirm-otp",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  bindLeadSenderDomain(
+    body: BindLeadDomainRequest,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: "/v1/leads/domains",
+      body,
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  verifyLeadSenderDomain(
+    domainId: string,
+    opts?: { idempotencyKey?: string; signal?: AbortSignal }
+  ): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "POST",
+      path: `/v1/leads/domains/${encodeURIComponent(domainId)}/verify`,
+      body: {},
+      idempotencyKey: opts?.idempotencyKey,
+      signal: opts?.signal,
+    });
+  }
+
+  deleteLeadSenderDomain(domainId: string, signal?: AbortSignal): Promise<Record<string, unknown>> {
+    return this.http.requestJson({
+      method: "DELETE",
+      path: `/v1/leads/domains/${encodeURIComponent(domainId)}`,
       signal,
     });
   }
