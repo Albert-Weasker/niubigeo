@@ -122,6 +122,45 @@ describe("sanitizePublicPayload & report exporters", () => {
     const json = exportReportJson(sample);
     expect(json).not.toContain("ngk_live_SUPERSECRETKEY12345");
   });
+
+  it("neutralizes spreadsheet formulas in CSV evidence cells", () => {
+    const sample: SanitizedReportPayload = {
+      schemaVersion: "niubigeo-report/v1",
+      exportedAt: "2026-12-21T00:00:00Z",
+      target: "posthog.com",
+      brandName: "PostHog",
+      sourceMode: "live",
+      summary: {
+        mentionRate: 0,
+        recommendationRate: 0,
+        topPickRate: 0,
+        modelsTested: 1,
+        answersAnalyzed: 1,
+        competitorsFound: 1,
+        thirdPartyCitations: 0,
+      },
+      platforms: [],
+      competitors: [],
+      citations: [],
+      evidence: [
+        {
+          question: "=2+2",
+          platform: "-2+3",
+          brandStatus: "mentioned",
+          competitorsMentioned: ["+cmd"],
+          answer: "  @SUM(1+1)",
+          citations: [],
+        },
+      ],
+    };
+
+    const csv = exportReportCsv(sample);
+    expect(csv).toContain("'=2+2");
+    expect(csv).toContain("'-2+3");
+    expect(csv).toContain("'+cmd");
+    expect(csv).toContain("' @SUM(1+1)");
+    expect(csv).not.toContain(",=2+2");
+  });
 });
 
 describe("parseSseStream", () => {
