@@ -4,8 +4,9 @@ import { useI18n } from "../locales/index.js";
 import { useConnection, type KeyStorageMode } from "../store/connection.js";
 import type { ViewId } from "./Sidebar.js";
 
-const VIEW_TITLE_KEY: Record<ViewId, "nav.diagnose" | "nav.competitors" | "nav.monitoring" | "nav.agent" | "nav.activity"> = {
+const VIEW_TITLE_KEY: Record<ViewId, "nav.diagnose" | "nav.leads" | "nav.competitors" | "nav.monitoring" | "nav.agent" | "nav.activity"> = {
   diagnose: "nav.diagnose",
+  leads: "nav.leads",
   competitors: "nav.competitors",
   monitoring: "nav.monitoring",
   agent: "nav.agent",

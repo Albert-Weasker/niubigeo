@@ -1,4 +1,4 @@
-import { mkdtempSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { createServer } from "node:http";
@@ -192,6 +192,191 @@ describe("CLI ci check & usage against mock gateway", () => {
         "--json",
       ]);
       expect(failCode).toBe(2);
+    } finally {
+      await new Promise<void>((r) => server.close(() => r()));
+    }
+  });
+
+  it("executes niubigeo leads find, unlock --out, pool, drafts, campaigns & channels against mock gateway", async () => {
+    const dir = makeTempDir();
+    const outXlsx = join(dir, "leads-out.xlsx");
+    const server = createServer((req, res) => {
+      const url = new URL(req.url || "/", "http://127.0.0.1");
+      if (req.method === "POST" && url.pathname === "/v1/leads/discover") {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            order_id: "lf_cli_1",
+            status: "PREVIEW",
+            brand_domain: "posthog.com",
+            tier: "standard",
+            unit_credits: 5,
+            requested_count: 25,
+            matched_pool_estimate: 12,
+            valid_delivered_count: 0,
+            credits_charged: 0,
+            credits_refunded: 0,
+            tiers: [{ id: "standard", credits_per_lead: 5, name: "Standard Leads", summary: "Verified" }],
+            items: [
+              {
+                slot: 1,
+                locked: true,
+                company_profile: "DevTools SaaS",
+                masked_domain: "n•••••.io",
+                masked_contact: "g••••@n•••••.io",
+                country_code: "US",
+                country_label: "United States",
+                industry: "Developer Tools",
+                potential_demand: "Analytics",
+                source_platform: "company_site",
+                verification_label: "Live MX",
+                match_reason: "PLG funnel",
+              },
+            ],
+          })
+        );
+        return;
+      }
+      if (req.method === "POST" && url.pathname === "/v1/leads/orders/lf_cli_1/unlock") {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            order_id: "lf_cli_1",
+            status: "SETTLED",
+            tier: "standard",
+            unit_credits: 5,
+            requested_count: 10,
+            matched_pool_estimate: 12,
+            valid_delivered_count: 10,
+            credits_charged: 50,
+            credits_refunded: 0,
+            tiers: [],
+            items: [
+              {
+                slot: 1,
+                locked: false,
+                company_name: "Northstar Telemetry",
+                website_host: "northstar.example",
+                website_url: "https://northstar.example",
+                country_code: "US",
+                country_label: "United States",
+                industry: "Developer Tools",
+                potential_demand: "Analytics",
+                public_contact: "growth@northstar.example",
+                source_platform: "company_site",
+                verification_label: "Verified",
+                match_reason: "PLG funnel",
+              },
+            ],
+          })
+        );
+        return;
+      }
+      if (req.method === "GET" && url.pathname === "/v1/leads/orders/lf_cli_1/export") {
+        res.writeHead(200, {
+          "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "Content-Disposition": 'attachment; filename="leads-lf_cli_1.xlsx"',
+        });
+        res.end(Buffer.from("PK\x03\x04MOCKXLSX"));
+        return;
+      }
+      if (req.method === "GET" && url.pathname === "/v1/leads/pool") {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            plan_tier: "pro",
+            outreach_eligible: true,
+            credits_balance: 500,
+            pricing: { managed_credits: 5, custom_domain_credits: 2, daily_cap: 100, used_today: 0 },
+            filters: { countries: ["US"], industries: ["Developer Tools"] },
+            total_unlocked: 1,
+            leads: [
+              {
+                id: 101,
+                order_id: "lf_cli_1",
+                company_name: "Northstar Telemetry",
+                website_url: "https://northstar.example",
+                website_host: "northstar.example",
+                country_code: "US",
+                industry: "Developer Tools",
+                match_reason: "PLG funnel",
+                public_contact: "growth@northstar.example",
+                has_valid_email: true,
+                outreach_status: "not_contacted",
+                unlocked_at: "2026-12-26T00:00:00Z",
+              },
+            ],
+          })
+        );
+        return;
+      }
+      if (req.method === "POST" && url.pathname === "/v1/leads/drafts/generate") {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            drafts: [
+              {
+                lead_item_id: 101,
+                recipient_email: "growth@northstar.example",
+                company_name: "Northstar Telemetry",
+                subject: "Feature flags + analytics",
+                body_text: "Hi team, sharing a quick benchmark.",
+              },
+            ],
+          })
+        );
+        return;
+      }
+      if (req.method === "GET" && url.pathname === "/v1/leads/campaigns") {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            summary: { drafting: 0, ready_for_review: 1, queued: 0, sent: 0, delivered: 0, opened_or_replied: 0, bounced_refunded: 0, credits_refunded: 0 },
+            campaigns: [],
+          })
+        );
+        return;
+      }
+      if (req.method === "GET" && url.pathname === "/v1/leads/channels") {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            plan_tier: "pro",
+            outreach_eligible: true,
+            managed_channel: { unit_credits: 5, daily_cap: 40, used_today: 0, paused: false, reply_identities: [] },
+            custom_channel: { unit_credits: 2, domains: [] },
+          })
+        );
+        return;
+      }
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(JSON.stringify({ ok: true }));
+    });
+
+    await new Promise<void>((r) => server.listen(0, "127.0.0.1", () => r()));
+    const addr = server.address();
+    const port = typeof addr === "object" && addr ? addr.port : 0;
+    const baseFlags = ["--key", "ngk_live_mock", "--api-url", `http://127.0.0.1:${port}`, "--json"];
+
+    try {
+      expect(await runCli(["customers", "find", "posthog.com", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "unlock", "lf_cli_1", "--tier", "standard", "--count", "10", "--out", outXlsx, ...baseFlags])).toBe(0);
+      expect(readFileSync(outXlsx, "utf8")).toContain("MOCKXLSX");
+
+      expect(await runCli(["leads", "pool", "--country", "US", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "drafts", "--ids", "101", "--pitch", "Analytics", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "campaigns", "list", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "campaigns", "order", "--ids", "101", "--pitch", "Analytics", "--mode", "review_first", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "campaigns", "edit-job", "cmp_1", "job_1", "--subject", "Subj", "--body", "Body text content", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "campaigns", "exclude-job", "cmp_1", "job_1", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "campaigns", "launch", "cmp_1", "--fast", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "campaigns", "cancel", "cmp_1", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "channels", "list", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "channels", "request-otp", "sales@acme.com", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "channels", "confirm-otp", "sales@acme.com", "123456", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "channels", "bind-domain", "outreach.acme.com", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "channels", "verify-domain", "dom_1", ...baseFlags])).toBe(0);
+      expect(await runCli(["leads", "channels", "delete-domain", "dom_1", ...baseFlags])).toBe(0);
     } finally {
       await new Promise<void>((r) => server.close(() => r()));
     }

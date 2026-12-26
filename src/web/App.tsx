@@ -9,9 +9,10 @@ import { ActivityView } from "./views/ActivityView.js";
 import { AgentView } from "./views/AgentView.js";
 import { CompetitorsView } from "./views/CompetitorsView.js";
 import { DiagnoseView } from "./views/DiagnoseView.js";
+import { LeadsView } from "./views/LeadsView.js";
 import { MonitoringView } from "./views/MonitoringView.js";
 
-const VALID_VIEWS: ViewId[] = ["diagnose", "competitors", "monitoring", "agent", "activity"];
+const VALID_VIEWS: ViewId[] = ["diagnose", "leads", "competitors", "monitoring", "agent", "activity"];
 
 function readViewFromHash(): ViewId {
   if (typeof window === "undefined") return "diagnose";
@@ -60,6 +61,7 @@ function WorkbenchShell() {
               }}
             />
           )}
+          {activeView === "leads" && <LeadsView />}
           {activeView === "competitors" && <CompetitorsView currentReport={currentReport} />}
           {activeView === "monitoring" && <MonitoringView />}
           {activeView === "agent" && <AgentView />}

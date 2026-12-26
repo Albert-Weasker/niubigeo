@@ -9,7 +9,7 @@
 <h2 align="center">拒绝黑盒 GEO，把证据还给用户。</h2>
 
 <p align="center">
-  看清 ChatGPT、Perplexity 与 DeepSeek 究竟把你的客户推给了谁，精准锁定压制你的每一条第三方引用 URL，并用全球真机实测与母语信源交付直接赢回首推席位。
+  看清 ChatGPT、Perplexity 与 DeepSeek 究竟把你的客户推给了谁，精准锁定压制你的每一条第三方引用 URL，同时直接挖掘高匹配 B2B 潜在客户并完成 1v1 触达，配合全球真机实测与母语信源交付赢回首推席位。
 </p>
 
 <p align="center">
@@ -82,8 +82,8 @@
 
 | 形态 | 交付内容 | 接入方式 | 计费 / 协议 |
 | :--- | :--- | :--- | :--- |
-| **Open-Source CLI & Workbench** | 单文件 `niubigeo` CLI、TypeScript SDK、19 组大厂真实案例静态工作台、CI Action 与 Coding Agent `SKILL.md` | 单文件即开即用 | `Apache-2.0` |
-| **NiubiGEO Platform API** | 多模型实时联网取证 REST 接口与流式 GEO Agent，`api.niubigeo.ai/v1` | `Bearer ngk_live_...` | [按量算力积分](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) |
+| **Open-Source CLI & Workbench** | 单文件 `niubigeo` CLI、TypeScript SDK、19 组大厂真实案例静态工作台、**找到你的客户**（潜客挖掘、有效条数解锁、Excel/CSV 导出与 1v1 外联）、CI Action 与 Coding Agent `SKILL.md` | 单文件即开即用 | `Apache-2.0` |
+| **NiubiGEO Platform API** | 多模型实时联网取证 REST 接口、**潜客发现与 1v1 外联**（`/v1/leads/*`）与流式 GEO Agent，`api.niubigeo.ai/v1` | `Bearer ngk_live_...` | [按量算力积分](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) |
 | **NiubiGEO Cloud** | 多品牌团队工作空间、自动基线监测与原始回答证据画布，`niubigeo.ai` | 浏览器即开即用 | `Free` · `Plus` · `Pro` · `Enterprise` |
 | **Global Execution** | 多国真机终端校准、买家触达、海外技术社区与权威媒体信源落地 | [工作空间内按缺口直达验收](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_matrix) | 积分直购 / `Enterprise` 托管 |
 
@@ -111,9 +111,47 @@ niubigeo ui
 
 打开 `http://127.0.0.1:8787` 查看 `PostHog`、`Vercel`、`Supabase`、`Sentry`、`Linear`、`Notion`、`Figma`、`Cloudflare` 等 19 组真实归档报告，支持中/英/葡三语与报告导出，或直接访问 [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/)。
 
-| 浅色模式：诊断与原始证据 | 深色模式：竞品矩阵与信源缺口 |
-| :---: | :---: |
-| ![NiubiGEO 静态工作台浅色模式](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO 静态工作台深色模式](./docs/assets/screenshots/workbench-dark-competitors.png) |
+| 浅色模式：诊断与原始证据 | 浅色模式：找到你的客户与 1v1 外联 | 深色模式：竞品矩阵与信源缺口 |
+| :---: | :---: | :---: |
+| ![NiubiGEO 静态工作台浅色模式](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO 静态工作台找到你的客户视图](./docs/assets/screenshots/workbench-light-leads.png) | ![NiubiGEO 静态工作台深色模式](./docs/assets/screenshots/workbench-dark-competitors.png) |
+
+### 找到你的客户（CLI 与工作台全流程）
+
+输入官网或目标客群描述即可筛选高匹配 B2B 潜在客户，按有效核验条数积分解锁（无效自动退分）、导出 `.xlsx` / `.csv`，并在终端或工作台（`#/leads`）直接管理线索池、生成 1v1 破冰开发信、配置发件域名 DNS / 回复邮箱 OTP 并发起外联任务。
+
+```bash
+# 1. 输入官网或客群描述，获取 ICP 定位与硬脱敏潜客预览
+niubigeo leads find "posthog.com"
+
+# 2. 按有效条数解锁（standard 5 积分/条 · high 决策人深度线索 15 积分/条）并导出 Excel
+niubigeo leads unlock lf_8f3a2c --tier standard --count 25 --out leads.xlsx
+
+# 3. 筛选已解锁线索池、生成 1v1 破冰信草稿并直接管道创建外联队列
+niubigeo leads pool --country US --industry "Developer Tools"
+niubigeo leads drafts --ids 101,102 --pitch "一站式产品分析与灰度实验平台" --json \
+  | niubigeo leads campaigns create --channel managed --reply-to sales@acme.com
+
+# 4. 发起 1v1 外联托管单（支持先审稿再发）与管理发件渠道（OTP / 自有域名 DNS）
+niubigeo leads campaigns order --ids 101,102 --pitch "..." --mode review_first --reply-to sales@acme.com
+niubigeo leads channels request-otp sales@acme.com
+niubigeo leads channels bind-domain outreach.acme.com --local-part hello
+```
+
+```text
+NiubiGEO Lead Finder (lf_8f3a2c) · PREVIEW
+Anchor: posthog.com  ·  Region: United States / United Kingdom / Germany  ·  Sector: B2B SaaS / Developer Tools
+Matched Pool: 48  ·  Preview Rows: 4
+
+#  Company / Domain                              Region & Sector                  Public Contact     Status
+─  ────────────────────────────────────────────  ───────────────────────────────  ─────────────────  ────────────────
+1  Series A API observability SaaS (m•••••.io)   United States · Developer Tools  g••••@m•••••.io    Live MX + HTTP 200
+2  B2B billing & metering platform (o•••••.com)  United Kingdom · FinTech SaaS    h••••@o•••••.com   Live MX + HTTP 200
+3  AI workflow automation studio (k•••••.dev)    Germany · AI Infrastructure      t••••@k•••••.dev   Live MX + HTTP 200
+
+Available Tiers (valid-only billing):
+  - standard (5 cr/lead): Standard Leads — Verified website + public business email + match evidence
+  - high (15 cr/lead): Decision-Maker Leads — Standard + founder/team contact + growth signals
+```
 
 ### 运行实时诊断
 
@@ -160,6 +198,8 @@ hackceleration.com  other_independent   https://hackceleration.com/labs/best/pro
 | `niubigeo auth set\|status\|clear` | 管理 `ngk_live_...` 凭证 |
 | `niubigeo ui [--port 8787]` | 启动本地静态工作台 |
 | `niubigeo diagnose <domain\|owner/repo>` | 多 AI 实测诊断并导出 `.html` / `.md` / `.csv` / `.json` |
+| `niubigeo leads find\|unlock\|export\|pool` | 挖掘 B2B 潜在客户、按有效条数解锁、导出 `.xlsx`/`.csv` 与查询线索池 |
+| `niubigeo leads drafts\|campaigns\|channels` | 生成 1v1 破冰信、审稿发起外联任务、管理回复邮箱 OTP 与自有发件域名 DNS |
 | `niubigeo gaps [target]` | 输出压制竞品与缺失的第三方引用 URL 清单 |
 | `niubigeo competitors list\|analysis\|diagnose` | 查询已跟踪竞品或发起对手诊断 |
 | `niubigeo agent "<goal>" --max-credits 30` | SSE 流式运行托管 GEO Agent |
@@ -216,8 +256,9 @@ const client = new NiubiGEOClient({
 const me = await client.getMe();
 console.log("可用积分:", me.credits.available);
 
-const analytics = await client.getUsageAnalytics({ period: "weekly" });
-console.log(analytics.overview.api_spend.credits, analytics.overview.agent_spend.credits);
+const preview = await client.discoverLeads({ query: "posthog.com" });
+const settled = await client.unlockLeadOrder(preview.order_id, { tier: "standard", requested_count: 25 });
+console.log("有效交付线索:", settled.valid_delivered_count);
 
 const run = await client.createAgentRun({
   goal: "分析 posthog.com 的竞品引用缺口",
@@ -242,6 +283,7 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 | :--- | :--- | :--- | :--- |
 | **原始证据透明可核验** | 完整模型原文、具体第三方引用 URL、开源 CLI/SDK 与可审计导出 | 闭源看板与聚合打分 | 以传统 SERP 排名为主，AI 概览仅作附带模块 |
 | **官网 + GitHub 双资产覆盖** | 同时覆盖商业官网与 GitHub 开源仓库 | 仅商业官网与品牌词 | 仅商业域名与关键词 |
+| **找到你的客户与 1v1 外联** | 真实 B2B 潜客挖掘、有效条数解锁、`.xlsx`/`.csv` 导出、1v1 破冰信与自有域名外联 | 无 | 无 |
 | **全球 + 中文双生态引擎** | ChatGPT、Perplexity、Claude、Gemini、DeepSeek、豆包、Kimi、通义千问、腾讯元宝 | 以欧美英文引擎为主 | 以传统搜索引擎为主 |
 | **自助接入与按量计费** | 内置 19 组实测案例、按量 API 积分、`Free` / `Plus` / `Pro` 订阅 | 高月费门槛或企业询价合约 | 高席位订阅叠加 AI 附加费 |
 | **查出缺口直接交付站外信源** | 全球真机 AI 实测校准 + 技术社区与权威媒体信源一站式交付 | 仅监测与建议报表 | 偏 SEO 外链工具，无真机 AI 实测验收 |

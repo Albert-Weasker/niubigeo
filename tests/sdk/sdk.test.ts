@@ -255,4 +255,126 @@ describe("NiubiGEOClient HTTP & CORS hygiene", () => {
     expect(empty.timeseries).toHaveLength(24);
     expect(empty.overview.requests.total).toBe(0);
   });
+
+  it("covers full /v1/leads/* Find Your Customers & 1v1 Outreach SDK endpoints", async () => {
+    const calls: Array<{ method: string; path: string; body?: unknown }> = [];
+    const mockFetch: typeof fetch = async (input, init) => {
+      const u = new URL(String(input));
+      const method = (init?.method ?? "GET").toUpperCase();
+      const body = init?.body ? JSON.parse(String(init.body)) : undefined;
+      calls.push({ method, path: `${u.pathname}${u.search}`, body });
+
+      if (u.pathname.endsWith("/export")) {
+        return new Response(new Uint8Array([80, 75, 3, 4, 1, 2, 3]), {
+          status: 200,
+          headers: {
+            "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "Content-Disposition": 'attachment; filename="niubigeo-leads-lf_1.xlsx"',
+          },
+        });
+      }
+      if (u.pathname === "/v1/leads/discover") {
+        return new Response(
+          JSON.stringify({
+            order_id: "lf_1",
+            status: "PREVIEW",
+            tier: "standard",
+            unit_credits: 5,
+            requested_count: 25,
+            matched_pool_estimate: 40,
+            valid_delivered_count: 0,
+            credits_charged: 0,
+            credits_refunded: 0,
+            tiers: [],
+            items: [],
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } }
+        );
+      }
+      if (u.pathname === "/v1/leads/orders/lf_1/unlock") {
+        return new Response(
+          JSON.stringify({
+            order_id: "lf_1",
+            status: "SETTLED",
+            tier: "high",
+            unit_credits: 15,
+            requested_count: 10,
+            matched_pool_estimate: 40,
+            valid_delivered_count: 9,
+            credits_charged: 135,
+            credits_refunded: 15,
+            tiers: [],
+            items: [],
+          }),
+          { status: 200, headers: { "Content-Type": "application/json" } }
+        );
+      }
+      return new Response(JSON.stringify({ ok: true, drafts: [], leads: [], campaigns: [] }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      });
+    };
+
+    const client = new NiubiGEOClient({ apiKey: "ngk_live_leads_test", fetchImpl: mockFetch });
+
+    const preview = await client.discoverLeads({ query: "posthog.com", locale: "en" });
+    expect(preview.order_id).toBe("lf_1");
+
+    await client.getLeadOrder("lf_1", { locale: "en" });
+    const settled = await client.unlockLeadOrder("lf_1", { tier: "high", requested_count: 10 });
+    expect(settled.valid_delivered_count).toBe(9);
+    expect(settled.credits_refunded).toBe(15);
+
+    const exported = await client.exportLeadOrder("lf_1", "xlsx");
+    expect(exported.filename).toBe("niubigeo-leads-lf_1.xlsx");
+    expect(Array.from(exported.bytes.slice(0, 4))).toEqual([80, 75, 3, 4]);
+
+    await client.getLeadsOverview({ limit: 100 });
+    await client.listLeadPool({ country: "US", industry: "SaaS", search: "north" });
+    await client.generateLeadDrafts({ lead_item_ids: [101, 102], seller_pitch: "Pitch" });
+    await client.listLeadCampaigns({ limit: 10 });
+    await client.createLeadCampaign({
+      channel_type: "managed",
+      reply_to_email: "sales@acme.com",
+      drafts: [{ recipient_email: "a@b.com", subject: "Hi", body_text: "Hello from Acme team." }],
+    });
+    await client.submitLeadOutreachOrder({
+      lead_item_ids: [101],
+      brief_pitch: "All-in-one product analytics",
+      delivery_mode: "review_first",
+    });
+    await client.updateLeadCampaignJob("cmp_1", "job_1", { subject: "New", body_text: "Updated body text here." });
+    await client.excludeLeadCampaignJob("cmp_1", "job_1");
+    await client.launchLeadCampaign("cmp_1", { fast_dispatch: true });
+    await client.cancelLeadCampaign("cmp_1");
+    await client.listLeadChannels();
+    await client.requestReplyIdentityOtp({ email: "sales@acme.com", sender_name: "Alex" });
+    await client.confirmReplyIdentityOtp({ email: "sales@acme.com", code: "123456" });
+    await client.bindLeadSenderDomain({ domain: "outreach.acme.com", from_local_part: "hello" });
+    await client.verifyLeadSenderDomain("dom_1");
+    await client.deleteLeadSenderDomain("dom_1");
+
+    expect(calls.map((c) => `${c.method} ${c.path.split("?")[0]}`)).toEqual([
+      "POST /v1/leads/discover",
+      "GET /v1/leads/orders/lf_1",
+      "POST /v1/leads/orders/lf_1/unlock",
+      "GET /v1/leads/orders/lf_1/export",
+      "GET /v1/leads/overview",
+      "GET /v1/leads/pool",
+      "POST /v1/leads/drafts/generate",
+      "GET /v1/leads/campaigns",
+      "POST /v1/leads/campaigns",
+      "POST /v1/leads/orders",
+      "PATCH /v1/leads/campaigns/cmp_1/jobs/job_1",
+      "POST /v1/leads/campaigns/cmp_1/jobs/job_1/exclude",
+      "POST /v1/leads/campaigns/cmp_1/launch",
+      "POST /v1/leads/campaigns/cmp_1/cancel",
+      "GET /v1/leads/channels",
+      "POST /v1/leads/reply-identities/request-otp",
+      "POST /v1/leads/reply-identities/confirm-otp",
+      "POST /v1/leads/domains",
+      "POST /v1/leads/domains/dom_1/verify",
+      "DELETE /v1/leads/domains/dom_1",
+    ]);
+  });
 });

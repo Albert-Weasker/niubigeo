@@ -17,6 +17,7 @@ import {
   handleGrowthAtomicCommand,
   handleProbeCommand,
 } from "./commands/stages.js";
+import { handleLeadsCommand } from "./commands/leads.js";
 import { handleUiCommand } from "./commands/ui.js";
 import { handleUpgradeCommand } from "./commands/upgrade.js";
 import {
@@ -27,7 +28,7 @@ import {
   handleWebhooksCommand,
 } from "./commands/usage.js";
 
-export const CLI_VERSION = "1.0.0";
+export const CLI_VERSION = "1.1.0";
 
 const HELP_TEXT = `NiubiGEO v${CLI_VERSION} — Zero-backend AI visibility CLI & static workbench
 
@@ -39,6 +40,8 @@ Core Commands:
   auth status | clear         Inspect or remove saved credentials
   ui [--port 8787]            Launch local zero-backend static web workbench
   diagnose <domain|owner/repo> Run multi-AI diagnosis (--models, --atomic, --out report.md|.html, --json)
+  leads <subcommand>          Find verified B2B customers, unlock contacts, export XLSX/CSV & run 1v1 outreach
+                              (find | order | unlock | export | pool | drafts | campaigns | channels)
   gaps [target]               Inspect competitor suppression & missing third-party URL sources
   competitors <subcommand>    list | analysis <brand_id> <competitor_id> | diagnose <competitor_id>
   agent "<goal>"              Stream hosted GEO Agent via SSE (or: agent run|list|inspect|cancel)
@@ -124,6 +127,9 @@ export async function runCli(argv: string[]): Promise<number> {
     switch (cmd) {
       case "diagnose":
         return await handleDiagnoseCommand(client, subArgs);
+      case "leads":
+      case "customers":
+        return await handleLeadsCommand(client, subArgs);
       case "gaps":
         return await handleGapsCommand(client, subArgs);
       case "competitors":

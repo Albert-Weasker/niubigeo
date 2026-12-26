@@ -184,6 +184,18 @@ export class HttpTransport {
     };
   }
 
+  async requestBytes(opts: HttpRequestOptions): Promise<{ bytes: Uint8Array; filename?: string; contentType: string }> {
+    const res = await this.rawFetch(opts);
+    const buf = new Uint8Array(await res.arrayBuffer());
+    const disp = res.headers.get("Content-Disposition") ?? "";
+    const match = disp.match(/filename="?([^"]+)"?/i);
+    return {
+      bytes: buf,
+      filename: match?.[1],
+      contentType: res.headers.get("Content-Type") ?? "application/octet-stream",
+    };
+  }
+
   private async throwApiError(response: Response, rateLimit: RateLimitInfo): Promise<never> {
     let code = `http_${response.status}`;
     let message = response.statusText || `HTTP ${response.status}`;

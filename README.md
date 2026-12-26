@@ -9,7 +9,7 @@
 <h2 align="center">No Black-Box GEO. Own the Raw Citation Evidence.</h2>
 
 <p align="center">
-  See exactly who AI search recommends over you, trace every third-party URL driving competitor rankings, and close citation gaps with global real-device testing and turnkey execution.
+  See exactly who AI search recommends over you, trace every third-party URL driving competitor rankings, discover verified B2B customers with 1v1 outreach, and close citation gaps with global real-device testing.
 </p>
 
 <p align="center">
@@ -82,8 +82,8 @@ Inspect full 4-model raw answers for `posthog.com`, trace 190 third-party citati
 
 | Surface | Deliverables | Access | Pricing / License |
 | :--- | :--- | :--- | :--- |
-| **Open-Source CLI & Workbench** | Single-file `niubigeo` CLI, TypeScript SDK, 19-case static workbench, CI Action, Coding Agent `SKILL.md` | Single-binary install | `Apache-2.0` |
-| **NiubiGEO Platform API** | Live multi-AI web-search REST endpoints & streaming GEO Agent, `api.niubigeo.ai/v1` | `Bearer ngk_live_...` | [Pay-as-you-go credits](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) |
+| **Open-Source CLI & Workbench** | Single-file `niubigeo` CLI, TypeScript SDK, 19-case static workbench, **Find Your Customers** (lead discovery, valid-only unlock, Excel/CSV export & 1v1 outreach), CI Action, Coding Agent `SKILL.md` | Single-binary install | `Apache-2.0` |
+| **NiubiGEO Platform API** | Live multi-AI web-search REST endpoints, **Lead Finder & 1v1 Outreach** (`/v1/leads/*`), and streaming GEO Agent, `api.niubigeo.ai/v1` | `Bearer ngk_live_...` | [Pay-as-you-go credits](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_matrix) |
 | **NiubiGEO Cloud** | Multi-brand team workspace, automated baseline monitoring & raw answer evidence canvas, `niubigeo.ai` | Instant browser access | `Free` · `Plus` · `Pro` · `Enterprise` |
 | **Global Execution** | Multi-region real-device AI calibration, buyer outreach, technical community & authority-media placement | [Launch from citation gaps](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_matrix) | Credits / `Enterprise` |
 
@@ -111,9 +111,47 @@ niubigeo ui
 
 Opens `http://127.0.0.1:8787` with 19 archived real-world audits including `PostHog`, `Vercel`, `Supabase`, `Sentry`, `Linear`, `Notion`, `Figma`, and `Cloudflare`, with `en` / `zh-CN` / `pt-BR` and report exports, or open [albert-weasker.github.io/niubigeo](https://albert-weasker.github.io/niubigeo/).
 
-| Light Mode: Diagnosis & Raw Evidence | Dark Mode: Competitors & Source Gaps |
-| :---: | :---: |
-| ![NiubiGEO Static Workbench Light Mode](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO Static Workbench Dark Mode](./docs/assets/screenshots/workbench-dark-competitors.png) |
+| Light Mode: Diagnosis & Raw Evidence | Light Mode: Find Your Customers & 1v1 Outreach | Dark Mode: Competitors & Source Gaps |
+| :---: | :---: | :---: |
+| ![NiubiGEO Static Workbench Light Mode](./docs/assets/screenshots/workbench-light-diagnose.png) | ![NiubiGEO Static Workbench Find Your Customers](./docs/assets/screenshots/workbench-light-leads.png) | ![NiubiGEO Static Workbench Dark Mode](./docs/assets/screenshots/workbench-dark-competitors.png) |
+
+### Find Your Customers (CLI & Workbench)
+
+Discover verified B2B buyers from your domain or target criteria, unlock valid contacts with automatic refunds for invalid entries, export `.xlsx` / `.csv`, and run 1v1 outreach campaigns from the terminal or workbench (`#/leads`).
+
+```bash
+# 1. Discover ICP-matched customers & inspect hard-redacted preview
+niubigeo leads find "posthog.com"
+
+# 2. Unlock valid-only contacts (standard: 5 cr/lead, high decision-maker: 15 cr/lead) & export Excel
+niubigeo leads unlock lf_8f3a2c --tier standard --count 25 --out leads.xlsx
+
+# 3. Filter unlocked lead pool, generate 1v1 icebreaker drafts & queue outreach
+niubigeo leads pool --country US --industry "Developer Tools"
+niubigeo leads drafts --ids 101,102 --pitch "Consolidate product analytics & feature flags" --json \
+  | niubigeo leads campaigns create --channel managed --reply-to sales@acme.com
+
+# 4. Or commission 1v1 outreach with review-before-send & manage sender channels (OTP / custom DNS)
+niubigeo leads campaigns order --ids 101,102 --pitch "..." --mode review_first --reply-to sales@acme.com
+niubigeo leads channels request-otp sales@acme.com
+niubigeo leads channels bind-domain outreach.acme.com --local-part hello
+```
+
+```text
+NiubiGEO Lead Finder (lf_8f3a2c) · PREVIEW
+Anchor: posthog.com  ·  Region: United States / United Kingdom / Germany  ·  Sector: B2B SaaS / Developer Tools
+Matched Pool: 48  ·  Preview Rows: 4
+
+#  Company / Domain                              Region & Sector                  Public Contact     Status
+─  ────────────────────────────────────────────  ───────────────────────────────  ─────────────────  ────────────────
+1  Series A API observability SaaS (m•••••.io)   United States · Developer Tools  g••••@m•••••.io    Live MX + HTTP 200
+2  B2B billing & metering platform (o•••••.com)  United Kingdom · FinTech SaaS    h••••@o•••••.com   Live MX + HTTP 200
+3  AI workflow automation studio (k•••••.dev)    Germany · AI Infrastructure      t••••@k•••••.dev   Live MX + HTTP 200
+
+Available Tiers (valid-only billing):
+  - standard (5 cr/lead): Standard Leads — Verified website + public business email + match evidence
+  - high (15 cr/lead): Decision-Maker Leads — Standard + founder/team contact + growth signals
+```
 
 ### Run Live Diagnostics
 
@@ -160,6 +198,8 @@ hackceleration.com  other_independent   https://hackceleration.com/labs/best/pro
 | `niubigeo auth set\|status\|clear` | Manage `ngk_live_...` credentials |
 | `niubigeo ui [--port 8787]` | Launch local static workbench |
 | `niubigeo diagnose <domain\|owner/repo>` | Multi-AI diagnosis with `.html`, `.md`, `.csv`, `.json` export |
+| `niubigeo leads find\|unlock\|export\|pool` | Discover B2B customers, unlock valid contacts, export `.xlsx`/`.csv` & query pool |
+| `niubigeo leads drafts\|campaigns\|channels` | Generate 1v1 icebreakers, launch/review outreach campaigns, verify OTP & custom DNS |
 | `niubigeo gaps [target]` | List competing brands and missing third-party citation URLs |
 | `niubigeo competitors list\|analysis\|diagnose` | Inspect tracked competitors or run competitor diagnostics |
 | `niubigeo agent "<goal>" --max-credits 30` | Stream hosted GEO Agent via SSE |
@@ -216,8 +256,9 @@ const client = new NiubiGEOClient({
 const me = await client.getMe();
 console.log("Available credits:", me.credits.available);
 
-const analytics = await client.getUsageAnalytics({ period: "weekly" });
-console.log(analytics.overview.api_spend.credits, analytics.overview.agent_spend.credits);
+const preview = await client.discoverLeads({ query: "posthog.com" });
+const settled = await client.unlockLeadOrder(preview.order_id, { tier: "standard", requested_count: 25 });
+console.log("Verified leads delivered:", settled.valid_delivered_count);
 
 const run = await client.createAgentRun({
   goal: "Analyze competitor citation gaps for posthog.com",
@@ -242,6 +283,7 @@ Point **Claude Code**, **Cursor**, **Codex**, or **Gemini CLI** to [`SKILL.md`](
 | :--- | :--- | :--- | :--- |
 | **Verifiable Raw Evidence** | Full model answers, exact third-party URLs, open-source CLI/SDK & auditable exports | Closed dashboards and aggregated scores | SERP rankings with thin AI overview widgets |
 | **Dual-Asset Coverage** | Commercial websites **and** GitHub open-source repositories | Domains and brand names only | Domains and search keywords |
+| **Customer Discovery & 1v1 Outreach** | Verified B2B lead discovery, valid-only unlock, `.xlsx`/`.csv` export, 1v1 drafts, OTP & custom DNS outreach | None | None |
 | **Global + China AI Engines** | ChatGPT, Perplexity, Claude, Gemini, DeepSeek, Doubao, Kimi, Qwen, Tencent Yuanbao | Primarily Western English engines | Traditional search engines first |
 | **Self-Serve & Pay-As-You-Go** | 19 built-in brand audits, credit-based API, `Free` / `Plus` / `Pro` Cloud | High monthly minimums or sales-gated enterprise contracts | Seat-based subscriptions plus paid AI add-ons |
 | **Gap-to-Execution Delivery** | Global real-device AI testing plus turnkey community and authority-media citation placement | Monitoring and recommendations only | Backlink tools with no real-device AI verification |

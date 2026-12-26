@@ -1,11 +1,16 @@
-import { Activity, Bot, Compass, Radar, Swords, Monitor, Moon, Sun } from "lucide-react";
+import { Activity, Bot, Compass, Radar, Swords, Target, Monitor, Moon, Sun } from "lucide-react";
 import { useI18n, type Locale } from "../locales/index.js";
 import { useConnection, type ThemePreference } from "../store/connection.js";
 
-export type ViewId = "diagnose" | "competitors" | "monitoring" | "agent" | "activity";
+export type ViewId = "diagnose" | "leads" | "competitors" | "monitoring" | "agent" | "activity";
 
-const NAV_ITEMS: Array<{ id: ViewId; labelKey: "nav.diagnose" | "nav.competitors" | "nav.monitoring" | "nav.agent" | "nav.activity"; Icon: typeof Compass }> = [
+const NAV_ITEMS: Array<{
+  id: ViewId;
+  labelKey: "nav.diagnose" | "nav.leads" | "nav.competitors" | "nav.monitoring" | "nav.agent" | "nav.activity";
+  Icon: typeof Compass;
+}> = [
   { id: "diagnose", labelKey: "nav.diagnose", Icon: Compass },
+  { id: "leads", labelKey: "nav.leads", Icon: Target },
   { id: "competitors", labelKey: "nav.competitors", Icon: Swords },
   { id: "monitoring", labelKey: "nav.monitoring", Icon: Radar },
   { id: "agent", labelKey: "nav.agent", Icon: Bot },
@@ -33,7 +38,7 @@ export function Sidebar({ activeView, onSelect }: { activeView: ViewId; onSelect
       <div className="wb-brand">
         <img src="./niubigeo-mark.svg" alt="NiubiGEO" className="wb-brand-logo" />
         <span className="wb-brand-title">NiubiGEO</span>
-        <span className="wb-brand-ver">v1.0</span>
+        <span className="wb-brand-ver">v1.1</span>
       </div>
 
       <nav className="wb-nav">

@@ -94,6 +94,8 @@ export function parseArgs(argv: string[]): ParsedArgs {
     "atomic",
     "force-refresh",
     "csv",
+    "fast",
+    "fast-dispatch",
   ]);
 
   for (let i = 0; i < argv.length; i += 1) {

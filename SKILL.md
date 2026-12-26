@@ -1,11 +1,11 @@
 ---
 name: niubigeo
-description: Check AI visibility, competitor pressure, third-party source gaps, and run hosted GEO Agents via the standalone native niubigeo CLI against https://api.niubigeo.ai/v1.
+description: Check AI visibility, discover verified B2B customers and run 1v1 outreach, inspect competitor citation gaps, and stream hosted GEO Agents via the standalone native niubigeo CLI against https://api.niubigeo.ai/v1.
 ---
 
 # NiubiGEO CLI Skill
 
-Use this skill when the user asks to measure AI visibility, inspect how ChatGPT / Perplexity / Claude / Gemini / DeepSeek / Doubao / Kimi / Qwen / Tencent Yuanbao cite or recommend a product or GitHub repo, find third-party source gaps vs competitors, or run a GEO Agent workflow.
+Use this skill when the user asks to measure AI visibility, inspect how ChatGPT / Perplexity / Claude / Gemini / DeepSeek / Doubao / Kimi / Qwen / Tencent Yuanbao cite or recommend a product or GitHub repo, find verified B2B customer leads and run 1v1 outreach, find third-party source gaps vs competitors, or run a GEO Agent workflow.
 
 ## Installation & Prerequisites
 
@@ -31,7 +31,18 @@ Use this skill when the user asks to measure AI visibility, inspect how ChatGPT 
    niubigeo diagnose posthog.com --out report.md
    ```
 
-3. **Find competitor suppression & missing third-party citation URLs**:
+3. **Find verified B2B customers, unlock valid contacts, export Excel/CSV, and run 1v1 outreach**:
+   ```bash
+   niubigeo leads find "posthog.com" --json
+   niubigeo leads unlock <order_id> --tier standard --count 25 --out leads.xlsx --json
+   niubigeo leads pool --country US --json
+   niubigeo leads drafts --ids 101,102 --pitch "Short value prop" --json
+   niubigeo leads campaigns list --json
+   niubigeo leads campaigns order --ids 101,102 --pitch "..." --reply-to sales@acme.com --mode review_first --json
+   niubigeo leads channels list --json
+   ```
+
+4. **Find competitor suppression & missing third-party citation URLs**:
    ```bash
    niubigeo gaps posthog.com --json
    niubigeo competitors list --json

@@ -652,3 +652,355 @@ export interface SanitizedReportPayload {
   citations: Array<{ url: string; domain: string; title?: string; kind?: string; mentions?: number }>;
   evidence: SanitizedEvidenceItem[];
 }
+
+// ---- Find Your Customers (Lead Finder & 1v1 Outreach) ----
+
+export type LeadChannelType = "managed" | "custom_domain";
+export type LeadDeliveryMode = "review_first" | "auto_send";
+export type LeadTierId = "standard" | "high" | string;
+
+export interface LeadFinderTierOption {
+  id: LeadTierId;
+  credits_per_lead: number;
+  name: string;
+  summary: string;
+}
+
+export interface LeadFinderBoundBrand {
+  brand_name: string;
+  domain: string;
+  official_url: string;
+}
+
+export interface LeadFinderItem {
+  slot: number;
+  locked: boolean;
+  company_profile?: string;
+  masked_domain?: string;
+  masked_contact?: string;
+  company_hint?: string;
+  company_name?: string | null;
+  website_url?: string | null;
+  website_host?: string | null;
+  country_code: string;
+  country_label: string;
+  industry: string;
+  potential_demand: string;
+  public_contact?: string | null;
+  has_verified_contact?: boolean;
+  decision_maker?: string | null;
+  intent_signal?: string | null;
+  source_platform: string;
+  source_url?: string | null;
+  verified_at?: string;
+  verification_label: string;
+  match_reason: string;
+}
+
+export interface LeadFinderIcp {
+  summary?: string;
+  target_industry?: string;
+  buyer_audience?: string;
+  target_countries?: string[];
+  target_country_labels?: string[];
+  country_source?: string;
+  excluded_competitors?: string[];
+}
+
+export interface LeadFinderCardPayload {
+  order_id: string;
+  status: "NEEDS_ANCHOR" | "PREVIEW" | "UNLOCKING" | "SETTLED" | "FAILED" | string;
+  redaction_policy?: string;
+  bound_brands?: LeadFinderBoundBrand[];
+  example_prompts?: string[];
+  brand_name?: string;
+  brand_domain?: string;
+  query_text?: string;
+  icp?: LeadFinderIcp;
+  tier: string;
+  unit_credits: number;
+  requested_count: number;
+  matched_pool_estimate: number;
+  valid_delivered_count: number;
+  credits_charged: number;
+  credits_refunded: number;
+  tiers: LeadFinderTierOption[];
+  items: LeadFinderItem[];
+  export_xlsx_url?: string | null;
+  export_csv_url?: string | null;
+}
+
+export interface DiscoverLeadsRequest {
+  query: string;
+  locale?: string;
+  brand_domain?: string;
+  target_countries?: string[];
+  max_credits?: number;
+}
+
+export interface UnlockLeadOrderRequest {
+  tier?: LeadTierId;
+  requested_count?: number;
+  locale?: string;
+}
+
+export interface LeadPoolRow {
+  id: number;
+  order_id: string;
+  company_name: string;
+  website_url: string;
+  website_host: string;
+  country_code: string;
+  country_label_zh?: string;
+  country_label_en?: string;
+  location_raw?: string;
+  industry: string;
+  match_reason: string;
+  intent_signal?: string;
+  public_contact: string;
+  has_valid_email: boolean;
+  decision_maker?: string;
+  outreach_status: string;
+  last_outreach_at?: string | null;
+  unlocked_at: string;
+}
+
+export interface LeadPoolResponse {
+  plan_tier: string;
+  outreach_eligible: boolean;
+  credits_balance: number;
+  account_email?: string;
+  account_name?: string;
+  seller_brand?: {
+    brand_name?: string;
+    brand_domain?: string;
+    category?: string;
+    one_liner?: string;
+  };
+  pricing: {
+    managed_credits: number;
+    custom_domain_credits: number;
+    managed_daily_cap?: number;
+    managed_used_today?: number;
+    custom_daily_cap?: number;
+    custom_used_today?: number;
+    daily_cap: number;
+    used_today: number;
+    plus_daily_cap?: number;
+    pro_daily_cap?: number;
+  };
+  channel_summary?: {
+    verified_custom_domains: number;
+    verified_reply_identities: number;
+    managed_paused: boolean;
+    managed_pause_reason?: string;
+  };
+  filters: {
+    countries: string[];
+    industries: string[];
+  };
+  total_unlocked: number;
+  leads: LeadPoolRow[];
+}
+
+export interface LeadDnsRecord {
+  purpose: string;
+  type: string;
+  host: string;
+  value: string;
+  priority?: number | null;
+  ttl?: string;
+  status: string;
+}
+
+export interface LeadCustomDomainRow {
+  id: string;
+  domain: string;
+  from_name: string;
+  from_local_part: string;
+  status: string;
+  dns_records: LeadDnsRecord[];
+  daily_limit: number;
+  sent_today: number;
+  last_verified_at?: string | null;
+  created_at: string;
+}
+
+export interface LeadReplyIdentityRow {
+  id: string;
+  email: string;
+  sender_name: string;
+  company_name: string;
+  verified: boolean;
+  verified_at?: string | null;
+}
+
+export interface LeadChannelsResponse {
+  plan_tier: string;
+  outreach_eligible: boolean;
+  account_email?: string;
+  account_name?: string;
+  daily_quota?: {
+    managed_daily_cap?: number;
+    managed_used_today?: number;
+    managed_remaining?: number;
+    custom_daily_cap?: number;
+    custom_used_today?: number;
+    custom_remaining?: number;
+    daily_cap: number;
+    used_today: number;
+    remaining: number;
+  };
+  managed_channel: {
+    unit_credits: number;
+    daily_cap: number;
+    used_today: number;
+    paused: boolean;
+    pause_reason?: string;
+    pool_active_count?: number;
+    reply_identities: LeadReplyIdentityRow[];
+  };
+  custom_channel: {
+    unit_credits: number;
+    daily_cap?: number;
+    used_today?: number;
+    domains: LeadCustomDomainRow[];
+  };
+}
+
+export interface LeadOutreachDraftItem {
+  lead_item_id?: number | null;
+  recipient_email: string;
+  company_name?: string;
+  website_host?: string;
+  country_code?: string;
+  subject: string;
+  body_text: string;
+}
+
+export interface GenerateLeadDraftsRequest {
+  lead_item_ids: number[];
+  sender_name?: string;
+  seller_pitch?: string;
+  locale?: string;
+}
+
+export interface GenerateLeadDraftsResponse {
+  drafts: LeadOutreachDraftItem[];
+  count?: number;
+  [key: string]: unknown;
+}
+
+export interface LeadOutreachJobRow {
+  id: string;
+  recipient_email: string;
+  recipient_company: string;
+  recipient_domain: string;
+  recipient_industry?: string;
+  recipient_evidence?: string;
+  subject: string;
+  body_text?: string;
+  channel_type: string;
+  from_address: string;
+  reply_to_email: string;
+  unit_credits: number;
+  credit_refunded: boolean;
+  refund_reason?: string;
+  status: string;
+  scheduled_for?: string | null;
+  sent_at?: string | null;
+  delivered_at?: string | null;
+  bounced_at?: string | null;
+}
+
+export interface LeadCampaignRow {
+  id: string;
+  name: string;
+  channel_type: string;
+  delivery_mode?: LeadDeliveryMode;
+  brief_pitch?: string;
+  goal_action?: string;
+  reply_to_email: string;
+  sender_name: string;
+  unit_credits: number;
+  total_recipients: number;
+  drafting_count?: number;
+  ready_count?: number;
+  queued_count: number;
+  delivered_count: number;
+  opened_count: number;
+  bounced_count: number;
+  credits_charged: number;
+  credits_refunded: number;
+  status: string;
+  published_at?: string | null;
+  created_at: string;
+  jobs: LeadOutreachJobRow[];
+}
+
+export interface LeadCampaignsResponse {
+  summary: {
+    drafting?: number;
+    ready_for_review?: number;
+    queued: number;
+    sent: number;
+    delivered: number;
+    opened_or_replied: number;
+    bounced_refunded: number;
+    credits_refunded: number;
+  };
+  campaigns: LeadCampaignRow[];
+}
+
+export interface LeadOverviewResponse {
+  pool: LeadPoolResponse;
+  channels: LeadChannelsResponse;
+  campaigns: LeadCampaignsResponse;
+}
+
+export interface CreateLeadCampaignRequest {
+  name?: string;
+  channel_type?: LeadChannelType;
+  sender_domain_id?: string | null;
+  reply_to_email?: string;
+  sender_name?: string;
+  drafts: LeadOutreachDraftItem[];
+  locale?: string;
+  fast_dispatch?: boolean;
+}
+
+export interface SubmitLeadOutreachOrderRequest {
+  lead_item_ids: number[];
+  channel_type?: LeadChannelType;
+  sender_domain_id?: string | null;
+  reply_to_email?: string;
+  sender_name?: string;
+  brief_pitch: string;
+  goal_action?: string;
+  delivery_mode?: LeadDeliveryMode;
+  name?: string;
+  locale?: string;
+}
+
+export interface UpdateLeadJobRequest {
+  subject: string;
+  body_text: string;
+}
+
+export interface RequestReplyOtpRequest {
+  email: string;
+  sender_name?: string;
+  company_name?: string;
+  locale?: string;
+}
+
+export interface ConfirmReplyOtpRequest {
+  email: string;
+  code: string;
+}
+
+export interface BindLeadDomainRequest {
+  domain: string;
+  from_name?: string;
+  from_local_part?: string;
+}
