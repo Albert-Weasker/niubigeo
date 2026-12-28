@@ -1,0 +1,48 @@
+{
+  "serverInfo": {
+    "name": "niubigeo",
+    "title": "NiubiGEO — AI Search Visibility (GEO) & B2B Customer Outreach MCP Server",
+    "version": "1.1.1",
+    "description": "Audit brand & GitHub repository AI search visibility across 9 engines (ChatGPT, Perplexity, Claude, Gemini, DeepSeek, Doubao, Kimi, Qwen, Tencent Yuanbao), trace third-party citation gaps, discover verified B2B customers with 1v1 outreach, and stream the hosted GEO Agent.",
+    "websiteUrl": "https://niubigeo.ai?utm_source=pulsemcp&utm_medium=ai_catalog",
+    "documentationUrl": "https://github.com/Albert-Weasker/niubigeo/blob/main/docs/mcp.md",
+    "repositoryUrl": "https://github.com/Albert-Weasker/niubigeo",
+    "license": "Apache-2.0"
+  },
+  "transport": {
+    "type": "stdio",
+    "command": "niubigeo",
+    "args": ["mcp"]
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/albert-weasker/niubigeo-cli:latest",
+      "transport": { "type": "stdio" },
+      "packageArguments": [{ "type": "positional", "value": "mcp" }]
+    }
+  ],
+  "capabilities": {
+    "tools": [
+      "niubigeo_get_benchmark_case",
+      "niubigeo_get_account",
+      "niubigeo_profile_brand",
+      "niubigeo_diagnose_visibility",
+      "niubigeo_get_citation_gaps",
+      "niubigeo_audit_github_repo",
+      "niubigeo_discover_customers",
+      "niubigeo_unlock_customers",
+      "niubigeo_list_customer_pool",
+      "niubigeo_generate_outreach_drafts",
+      "niubigeo_run_geo_agent"
+    ],
+    "resources": [
+      "niubigeo://docs/quickstart",
+      "niubigeo://benchmarks/index"
+    ],
+    "prompts": [
+      "audit-brand-geo",
+      "find-b2b-customers"
+    ]
+  }
+}

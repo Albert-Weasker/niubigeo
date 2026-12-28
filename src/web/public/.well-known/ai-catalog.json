@@ -1,0 +1,22 @@
+{
+  "$schema": "https://ard-spec.org/schemas/ai-catalog.schema.json",
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "NiubiGEO",
+    "identifier": "did:web:niubigeo.ai"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:niubigeo.ai:mcp:niubigeo",
+      "displayName": "NiubiGEO Official MCP Server",
+      "type": "application/mcp-server-card+json",
+      "url": "https://albert-weasker.github.io/niubigeo/mcp-server-card.json",
+      "representativeQueries": [
+        "Audit brand and GitHub repository visibility across ChatGPT, Perplexity, Claude, Gemini, and DeepSeek",
+        "Find third-party citation gaps explaining why AI search recommends competitors first",
+        "Discover verified B2B customers matching my ICP and draft 1v1 outreach emails",
+        "Run a multi-step GEO Agent visibility analysis with a credit budget cap"
+      ]
+    }
+  ]
+}
