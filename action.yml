@@ -1,5 +1,5 @@
 name: "NiubiGEO AI Visibility Gate"
-description: "Check brand or GitHub repository AI visibility via api.niubigeo.ai using the zero-dependency standalone niubigeo binary and fail CI when below threshold."
+description: "Audit brand & GitHub repo AI search visibility (ChatGPT, Perplexity, Claude, Gemini, DeepSeek) and gate CI pipelines."
 branding:
   icon: "eye"
   color: "gray-dark"
@@ -62,6 +62,14 @@ runs:
         NIUBIGEO_API_KEY: ${{ inputs.api-key }}
         NIUBIGEO_API_URL: ${{ inputs.api-url }}
         NIUBIGEO_VERSION: ${{ inputs.version }}
+        INPUT_RUN_FRESH: ${{ inputs.run-fresh }}
+        INPUT_TARGET: ${{ inputs.target }}
+        INPUT_MODELS: ${{ inputs.models }}
+        INPUT_REPORT_PATH: ${{ inputs.report-path }}
+        INPUT_FAIL_UNDER: ${{ inputs.fail-under }}
+        INPUT_METRIC: ${{ inputs.metric }}
+        INPUT_RUN_ID: ${{ inputs.run-id }}
+        INPUT_BRAND_ID: ${{ inputs.brand-id }}
       run: |
         set -euo pipefail
 
@@ -108,24 +116,24 @@ runs:
         chmod +x "${TMP_BIN_DIR}/niubigeo"
         BIN="${TMP_BIN_DIR}/niubigeo"
 
-        if [ "${{ inputs.run-fresh }}" = "true" ] && [ -n "${{ inputs.target }}" ]; then
-          DIAG_ARGS=("diagnose" "${{ inputs.target }}")
-          if [ -n "${{ inputs.models }}" ]; then
-            DIAG_ARGS+=("--models" "${{ inputs.models }}")
+        if [ "$INPUT_RUN_FRESH" = "true" ] && [ -n "$INPUT_TARGET" ]; then
+          DIAG_ARGS=("diagnose" "$INPUT_TARGET")
+          if [ -n "$INPUT_MODELS" ]; then
+            DIAG_ARGS+=("--models" "$INPUT_MODELS")
           fi
-          if [ -n "${{ inputs.report-path }}" ]; then
-            DIAG_ARGS+=("--out" "${{ inputs.report-path }}")
+          if [ -n "$INPUT_REPORT_PATH" ]; then
+            DIAG_ARGS+=("--out" "$INPUT_REPORT_PATH")
           fi
           "$BIN" "${DIAG_ARGS[@]}"
         fi
 
-        CHECK_ARGS=("ci" "check" "--fail-under" "${{ inputs.fail-under }}" "--metric" "${{ inputs.metric }}" "--json")
-        if [ -n "${{ inputs.run-id }}" ]; then
-          CHECK_ARGS+=("--run" "${{ inputs.run-id }}")
-        elif [ -n "${{ inputs.brand-id }}" ]; then
-          CHECK_ARGS+=("--brand" "${{ inputs.brand-id }}")
-        elif [ -n "${{ inputs.target }}" ]; then
-          CHECK_ARGS+=("--target" "${{ inputs.target }}")
+        CHECK_ARGS=("ci" "check" "--fail-under" "$INPUT_FAIL_UNDER" "--metric" "$INPUT_METRIC" "--json")
+        if [ -n "$INPUT_RUN_ID" ]; then
+          CHECK_ARGS+=("--run" "$INPUT_RUN_ID")
+        elif [ -n "$INPUT_BRAND_ID" ]; then
+          CHECK_ARGS+=("--brand" "$INPUT_BRAND_ID")
+        elif [ -n "$INPUT_TARGET" ]; then
+          CHECK_ARGS+=("--target" "$INPUT_TARGET")
         fi
 
         set +e
