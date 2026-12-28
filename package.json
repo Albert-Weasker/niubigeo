@@ -22,6 +22,8 @@
     "chatgpt-seo",
     "perplexity",
     "brand-monitoring",
+    "lead-finder",
+    "b2b-outreach",
     "cli",
     "sdk",
     "competitor-analysis"
@@ -31,19 +33,19 @@
   },
   "exports": {
     ".": {
-      "bun": "./src/sdk/index.ts",
       "types": "./dist/sdk/index.d.ts",
       "import": "./dist/sdk/index.js"
     },
     "./sdk": {
-      "bun": "./src/sdk/index.ts",
       "types": "./dist/sdk/index.d.ts",
       "import": "./dist/sdk/index.js"
     }
   },
   "files": [
     "bin/",
-    "dist/",
+    "dist/cli/",
+    "dist/sdk/",
+    "dist/web/",
     "README.md",
     "README.zh-CN.md",
     "SKILL.md",

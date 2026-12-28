@@ -1,0 +1,68 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "niubigeo"
+version = "1.1.1"
+description = "Open-source Python SDK and CLI for NiubiGEO: AI search visibility audits, competitor citation gaps, Find Your Customers B2B lead outreach, and streaming GEO Agent."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [
+  { name = "NiubiGEO", email = "support@niubigeo.ai" },
+]
+keywords = [
+  "geo",
+  "generative-engine-optimization",
+  "ai-search-visibility",
+  "ai-visibility",
+  "aeo",
+  "llm-seo",
+  "chatgpt-seo",
+  "perplexity",
+  "brand-monitoring",
+  "lead-finder",
+  "b2b-outreach",
+  "cli",
+  "sdk",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://niubigeo.ai?utm_source=pypi&utm_medium=project_urls"
+Documentation = "https://niubigeo.ai/platform/docs?utm_source=pypi&utm_medium=project_urls"
+Console = "https://niubigeo.ai/platform?utm_source=pypi&utm_medium=project_urls"
+Benchmarks = "https://niubigeo.ai/research?utm_source=pypi&utm_medium=project_urls"
+Compare = "https://niubigeo.ai/compare?utm_source=pypi&utm_medium=project_urls"
+Repository = "https://github.com/Albert-Weasker/niubigeo"
+Issues = "https://github.com/Albert-Weasker/niubigeo/issues"
+
+[project.scripts]
+niubigeo = "niubigeo.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/niubigeo"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/src",
+  "/tests",
+  "/README.md",
+  "/LICENSE",
+  "/pyproject.toml",
+]
