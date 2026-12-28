@@ -52,6 +52,7 @@
   <a href="https://niubigeo.ai/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">Commerce (5)</a> ·
   <a href="https://niubigeo.ai/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">Design (5)</a> ·
   <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV Dataset</a> ·
+  <a href="https://huggingface.co/datasets/niubigeo/ai-visibility-benchmark-2026">Hugging Face Dataset</a> ·
   <a href="https://doi.org/10.5281/zenodo.25710420">Zenodo DOI</a>
 </p>
 
@@ -323,7 +324,7 @@ Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=g
 ## Resources & Archive
 
 - **Platform:** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [Console](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API Docs](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [Pricing & Execution](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO Library:** [AI Visibility Research (75 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [CERN Zenodo DOI `10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **GEO Library:** [AI Visibility Research (75 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [Hugging Face Dataset (`niubigeo/ai-visibility-benchmark-2026`)](https://huggingface.co/datasets/niubigeo/ai-visibility-benchmark-2026) · [CERN Zenodo DOI `10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
 - **Distribution:** [GitHub Marketplace Action](https://github.com/marketplace/actions/niubigeo-ai-visibility-gate) · [Docker Hub (`herche/niubigeo-cli`)](https://hub.docker.com/r/herche/niubigeo-cli) · [GHCR Package](https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo-cli) · [MCP AI Catalog](https://albert-weasker.github.io/niubigeo/.well-known/ai-catalog.json) · [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 Credentials are stored in `~/.config/niubigeo/config.json`; exported reports pass through field filtering in [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts).
