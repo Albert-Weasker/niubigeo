@@ -3,7 +3,7 @@ FROM node:22-alpine AS builder
 WORKDIR /build
 
 COPY package.json package-lock.json tsconfig.json tsconfig.node.json vite.config.ts ./
-RUN npm ci
+RUN npm ci --ignore-scripts
 
 COPY src/sdk ./src/sdk
 COPY src/web ./src/web
