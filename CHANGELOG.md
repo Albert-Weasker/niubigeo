@@ -1,5 +1,10 @@
 # Changelog
 
+## NiubiGEO v1.1.1 - 2026-12-28
+
+- **Security (CSV Formula Injection):** Neutralized spreadsheet formula prefixes (`=`, `+`, `-`, `@`, leading whitespace/tab/CR) via shared `escapeCsvCell` in `exportReportCsv` and `niubigeo leads pool --csv` (#273).
+- **GitHub Marketplace Action (`Albert-Weasker/niubigeo@v1`):** Shortened `action.yml` description to meet GitHub Marketplace's 125-character metadata limit and passed all composite action inputs through environment variables instead of raw bash interpolation.
+
 ## NiubiGEO v1.1.0 - 2026-12-26
 
 - Added **Find Your Customers (Lead Finder & 1v1 Outreach)** across the TypeScript SDK (`20` `/v1/leads/*` endpoints + isomorphic binary `.xlsx` / `.csv` download via `HttpTransport.requestBytes`), native CLI (`niubigeo leads` / `niubigeo customers` with `find`, `order`, `unlock`, `export`, `pool`, `drafts`, `campaigns`, `channels`), and `SKILL.md`.

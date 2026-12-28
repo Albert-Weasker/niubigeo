@@ -28,7 +28,7 @@ import {
   handleWebhooksCommand,
 } from "./commands/usage.js";
 
-export const CLI_VERSION = "1.1.0";
+export const CLI_VERSION = "1.1.1";
 
 const HELP_TEXT = `NiubiGEO v${CLI_VERSION} — Zero-backend AI visibility CLI & static workbench
 
