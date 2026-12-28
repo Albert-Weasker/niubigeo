@@ -271,9 +271,30 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 }
 ```
 
-### AI Coding Agents
+### Official MCP Server & AI Coding Agents
 
-Point **Claude Code**, **Cursor**, **Codex**, or **Gemini CLI** to [`SKILL.md`](SKILL.md) to run structured `niubigeo --json` visibility audits directly inside your repo.
+Run `niubigeo mcp` to connect **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **VS Code Copilot**, or **ChatGPT** directly to 11 NiubiGEO tools (visibility diagnosis, competitor citation gaps, GitHub repo audit, Find Your Customers B2B lead outreach, streaming GEO Agent, and 19 built-in benchmark cases). Full guide: [`docs/mcp.md`](docs/mcp.md).
+
+```json
+{
+  "mcpServers": {
+    "niubigeo": {
+      "command": "niubigeo",
+      "args": ["mcp"],
+      "env": {
+        "NIUBIGEO_API_KEY": "ngk_live_..."
+      }
+    }
+  }
+}
+```
+
+```bash
+# Claude Code one-liner
+claude mcp add niubigeo -e NIUBIGEO_API_KEY=ngk_live_... -- niubigeo mcp
+```
+
+For CLI-first agents (**Claude Code**, **Cursor**, **Codex**, **Gemini CLI**), point to [`SKILL.md`](SKILL.md) to run structured `niubigeo --json` visibility audits directly inside your repo.
 
 ---
 

@@ -1,0 +1,32 @@
+# Smithery.ai official MCP configuration for NiubiGEO
+# https://smithery.ai/docs/config
+runtime: container
+build:
+  dockerfile: Dockerfile.mcp
+  dockerBuildPath: .
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      niubigeoApiKey:
+        type: string
+        title: NiubiGEO API Key
+        description: Optional Developer API key (ngk_live_...) from https://niubigeo.ai/platform. Leave blank to inspect 19 built-in benchmark cases.
+      apiBaseUrl:
+        type: string
+        title: API Base URL
+        default: https://api.niubigeo.ai
+        description: NiubiGEO Platform API gateway URL.
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["/app/bin/niubigeo-mcp.js"],
+      env: {
+        ...(config.niubigeoApiKey ? { NIUBIGEO_API_KEY: config.niubigeoApiKey } : {}),
+        ...(config.apiBaseUrl ? { NIUBIGEO_API_URL: config.apiBaseUrl } : {}),
+      },
+    })
+  exampleConfig:
+    niubigeoApiKey: ""
+    apiBaseUrl: https://api.niubigeo.ai

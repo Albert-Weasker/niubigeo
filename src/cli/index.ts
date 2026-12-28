@@ -18,6 +18,7 @@ import {
   handleProbeCommand,
 } from "./commands/stages.js";
 import { handleLeadsCommand } from "./commands/leads.js";
+import { handleMcpCommand } from "./commands/mcp.js";
 import { handleUiCommand } from "./commands/ui.js";
 import { handleUpgradeCommand } from "./commands/upgrade.js";
 import {
@@ -39,6 +40,7 @@ Core Commands:
   login | auth set <key>      Save API key (ngk_live_...) to ~/.config/niubigeo/config.json (0600)
   auth status | clear         Inspect or remove saved credentials
   ui [--port 8787]            Launch local zero-backend static web workbench
+  mcp                         Start official stdio MCP server (Claude / Cursor / ChatGPT)
   diagnose <domain|owner/repo> Run multi-AI diagnosis (--models, --atomic, --out report.md|.html, --json)
   leads <subcommand>          Find verified B2B customers, unlock contacts, export XLSX/CSV & run 1v1 outreach
                               (find | order | unlock | export | pool | drafts | campaigns | channels)
@@ -107,6 +109,9 @@ export async function runCli(argv: string[]): Promise<number> {
   try {
     if (cmd === "ui") {
       return await handleUiCommand(subArgs);
+    }
+    if (cmd === "mcp") {
+      return await handleMcpCommand(subArgs);
     }
     if (cmd === "upgrade") {
       return await handleUpgradeCommand(subArgs, CLI_VERSION);

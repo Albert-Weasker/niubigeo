@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.Albert-Weasker/niubigeo",
+  "title": "NiubiGEO — AI Search Visibility (GEO) & B2B Lead Outreach MCP Server",
+  "description": "Audit brand & GitHub repo visibility across 9 AI search engines (ChatGPT, Perplexity, Claude, Gemini, DeepSeek, Doubao, Kimi, Qwen, Tencent Yuanbao), trace citation gaps, discover verified B2B customers, and run the hosted GEO Agent.",
+  "version": "1.1.1",
+  "websiteUrl": "https://niubigeo.ai?utm_source=mcp_registry&utm_medium=server_json",
+  "repository": {
+    "url": "https://github.com/Albert-Weasker/niubigeo",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/albert-weasker/niubigeo-cli:1.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "NIUBIGEO_API_KEY",
+          "description": "Optional NiubiGEO Developer API key (ngk_live_...) from https://niubigeo.ai/platform. Omit to query 19 built-in benchmark cases.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "NIUBIGEO_API_URL",
+          "description": "API base URL (defaults to https://api.niubigeo.ai).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
