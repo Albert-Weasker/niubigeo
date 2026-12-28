@@ -95,12 +95,24 @@ jobs:
       contents: read
       id-token: write
     steps:
+      - name: Check npm credentials
+        id: creds
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_OIDC: ${{ vars.NPM_TRUSTED_PUBLISHER }}
+        run: |
+          if [ -n "$NPM_TOKEN" ] || [ "$NPM_OIDC" = "true" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Checkout
-        if: ${{ secrets.NPM_TOKEN != '' || vars.NPM_TRUSTED_PUBLISHER == 'true' }}
+        if: ${{ steps.creds.outputs.enabled == 'true' }}
         uses: actions/checkout@v4
 
       - name: Setup Node.js for npmjs.com
-        if: ${{ secrets.NPM_TOKEN != '' || vars.NPM_TRUSTED_PUBLISHER == 'true' }}
+        if: ${{ steps.creds.outputs.enabled == 'true' }}
         uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -108,7 +120,7 @@ jobs:
           cache: "npm"
 
       - name: Build & publish to npmjs.com
-        if: ${{ secrets.NPM_TOKEN != '' || vars.NPM_TRUSTED_PUBLISHER == 'true' }}
+        if: ${{ steps.creds.outputs.enabled == 'true' }}
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
@@ -117,9 +129,9 @@ jobs:
           npm publish --provenance --access public
 
       - name: Skip notice when npm credentials not configured yet
-        if: ${{ secrets.NPM_TOKEN == '' && vars.NPM_TRUSTED_PUBLISHER != 'true' }}
+        if: ${{ steps.creds.outputs.enabled != 'true' }}
         run: |
-          echo "Skipping npm publish: configure NPM_TOKEN secret or set repo variable NPM_TRUSTED_PUBLISHER=true."
+          echo "Skipping npm publish: add NPM_TOKEN secret or set repo variable NPM_TRUSTED_PUBLISHER=true."
 
   publish-pypi:
     needs: verify-packages
@@ -128,28 +140,42 @@ jobs:
     permissions:
       id-token: write
     steps:
+      - name: Check PyPI credentials
+        id: creds
+        env:
+          PYPI_API_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
+          PYPI_OIDC: ${{ vars.PYPI_TRUSTED_PUBLISHER }}
+        run: |
+          if [ "$PYPI_OIDC" = "true" ]; then
+            echo "mode=oidc" >> "$GITHUB_OUTPUT"
+          elif [ -n "$PYPI_API_TOKEN" ]; then
+            echo "mode=token" >> "$GITHUB_OUTPUT"
+          else
+            echo "mode=none" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Download Python dist artifacts
-        if: ${{ secrets.PYPI_API_TOKEN != '' || vars.PYPI_TRUSTED_PUBLISHER == 'true' }}
+        if: ${{ steps.creds.outputs.mode != 'none' }}
         uses: actions/download-artifact@v4
         with:
           name: pypi-dist
           path: dist/
 
       - name: Publish to PyPI (OIDC Trusted Publisher)
-        if: ${{ vars.PYPI_TRUSTED_PUBLISHER == 'true' }}
+        if: ${{ steps.creds.outputs.mode == 'oidc' }}
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist/
 
       - name: Publish to PyPI (API Token)
-        if: ${{ vars.PYPI_TRUSTED_PUBLISHER != 'true' && secrets.PYPI_API_TOKEN != '' }}
+        if: ${{ steps.creds.outputs.mode == 'token' }}
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           password: ${{ secrets.PYPI_API_TOKEN }}
           packages-dir: dist/
 
       - name: Skip notice when PyPI credentials not configured yet
-        if: ${{ secrets.PYPI_API_TOKEN == '' && vars.PYPI_TRUSTED_PUBLISHER != 'true' }}
+        if: ${{ steps.creds.outputs.mode == 'none' }}
         run: |
           echo "Skipping PyPI publish: add PYPI_API_TOKEN secret or configure PyPI Trusted Publisher + repo variable PYPI_TRUSTED_PUBLISHER=true."
 
@@ -161,6 +187,37 @@ jobs:
       contents: read
       packages: write
     steps:
+      - name: Check registry credentials & compute tags
+        id: creds
+        env:
+          VERSION: ${{ needs.verify-packages.outputs.version }}
+          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+          DOCKERHUB_REPO: ${{ vars.DOCKERHUB_REPO }}
+          WANT_GHCR: ${{ github.event_name == 'release' || inputs.publish_ghcr }}
+          WANT_DOCKERHUB: ${{ github.event_name == 'release' || inputs.publish_dockerhub }}
+        run: |
+          TAGS=()
+          PUSH_GHCR="false"
+          PUSH_DOCKERHUB="false"
+          if [ "$WANT_GHCR" = "true" ]; then
+            PUSH_GHCR="true"
+            TAGS+=("ghcr.io/albert-weasker/niubigeo-cli:${VERSION}")
+            TAGS+=("ghcr.io/albert-weasker/niubigeo-cli:latest")
+          fi
+          if [ "$WANT_DOCKERHUB" = "true" ] && [ -n "$DOCKERHUB_USERNAME" ] && [ -n "$DOCKERHUB_TOKEN" ]; then
+            PUSH_DOCKERHUB="true"
+            REPO="${DOCKERHUB_REPO:-${DOCKERHUB_USERNAME}/cli}"
+            TAGS+=("docker.io/${REPO}:${VERSION}")
+            TAGS+=("docker.io/${REPO}:latest")
+            echo "dockerhub_repo=${REPO}" >> "$GITHUB_OUTPUT"
+          fi
+          echo "push_ghcr=${PUSH_GHCR}" >> "$GITHUB_OUTPUT"
+          echo "push_dockerhub=${PUSH_DOCKERHUB}" >> "$GITHUB_OUTPUT"
+          IFS=,
+          echo "tags=${TAGS[*]}" >> "$GITHUB_OUTPUT"
+          echo "should_push=$([ ${#TAGS[@]} -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
       - name: Checkout
         uses: actions/checkout@v4
 
@@ -168,7 +225,7 @@ jobs:
         uses: docker/setup-buildx-action@v3
 
       - name: Log in to GitHub Container Registry (GHCR)
-        if: ${{ github.event_name == 'release' || inputs.publish_ghcr }}
+        if: ${{ steps.creds.outputs.push_ghcr == 'true' }}
         uses: docker/login-action@v3
         with:
           registry: ghcr.io
@@ -176,35 +233,11 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Log in to Docker Hub
-        if: ${{ (github.event_name == 'release' || inputs.publish_dockerhub) && secrets.DOCKERHUB_USERNAME != '' && secrets.DOCKERHUB_TOKEN != '' }}
+        if: ${{ steps.creds.outputs.push_dockerhub == 'true' }}
         uses: docker/login-action@v3
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-
-      - name: Compute image tags
-        id: tags
-        env:
-          VERSION: ${{ needs.verify-packages.outputs.version }}
-          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
-          DOCKERHUB_REPO: ${{ vars.DOCKERHUB_REPO }}
-          PUSH_GHCR: ${{ github.event_name == 'release' || inputs.publish_ghcr }}
-          PUSH_DOCKERHUB: ${{ (github.event_name == 'release' || inputs.publish_dockerhub) && secrets.DOCKERHUB_USERNAME != '' && secrets.DOCKERHUB_TOKEN != '' }}
-        run: |
-          TAGS=()
-          if [ "$PUSH_GHCR" = "true" ]; then
-            TAGS+=("ghcr.io/albert-weasker/niubigeo-cli:${VERSION}")
-            TAGS+=("ghcr.io/albert-weasker/niubigeo-cli:latest")
-          fi
-          if [ "$PUSH_DOCKERHUB" = "true" ]; then
-            REPO="${DOCKERHUB_REPO:-${DOCKERHUB_USERNAME}/cli}"
-            TAGS+=("docker.io/${REPO}:${VERSION}")
-            TAGS+=("docker.io/${REPO}:latest")
-            echo "dockerhub_repo=${REPO}" >> "$GITHUB_OUTPUT"
-          fi
-          IFS=,
-          echo "tags=${TAGS[*]}" >> "$GITHUB_OUTPUT"
-          echo "should_push=$([ ${#TAGS[@]} -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
 
       - name: Build and push multi-arch CLI image
         uses: docker/build-push-action@v6
@@ -212,17 +245,17 @@ jobs:
           context: .
           file: ./Dockerfile.cli
           platforms: linux/amd64,linux/arm64
-          push: ${{ steps.tags.outputs.should_push == 'true' }}
-          tags: ${{ steps.tags.outputs.tags }}
+          push: ${{ steps.creds.outputs.should_push == 'true' }}
+          tags: ${{ steps.creds.outputs.tags }}
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
       - name: Sync Docker Hub Overview README
-        if: ${{ steps.tags.outputs.dockerhub_repo != '' }}
+        if: ${{ steps.creds.outputs.push_dockerhub == 'true' }}
         uses: peter-evans/dockerhub-description@v4
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-          repository: ${{ steps.tags.outputs.dockerhub_repo }}
+          repository: ${{ steps.creds.outputs.dockerhub_repo }}
           short-description: "Open-source GEO CLI for AI search visibility, citation gaps & Find Your Customers B2B outreach (niubigeo.ai)"
           readme-filepath: ./docs/dockerhub-README.md
