@@ -51,7 +51,8 @@
   <a href="https://niubigeo.ai/zh-CN/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">营销工具 (6)</a> ·
   <a href="https://niubigeo.ai/zh-CN/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">电商支付 (5)</a> ·
   <a href="https://niubigeo.ai/zh-CN/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">产品设计 (5)</a> ·
-  <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV 原始数据</a>
+  <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV 原始数据</a> ·
+  <a href="https://doi.org/10.5281/zenodo.25710420">Zenodo 学术 DOI</a>
 </p>
 
 ---
@@ -101,6 +102,12 @@ curl -fsSL https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/instal
 ```powershell
 # Windows PowerShell
 irm https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.ps1 | iex
+```
+
+多架构容器镜像（[Docker Hub `herche/niubigeo-cli`](https://hub.docker.com/r/herche/niubigeo-cli) / [GHCR `ghcr.io/albert-weasker/niubigeo-cli`](https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo-cli)）：
+
+```bash
+docker run --rm -p 8787:8787 herche/niubigeo-cli ui --host 0.0.0.0 --port 8787 --no-open
 ```
 
 ### 内置 19 组大厂实测案例
@@ -224,7 +231,7 @@ niubigeo context profile https://posthog.com --json \
 
 ### GitHub Action
 
-在仓库工作流中接入 [`Albert-Weasker/niubigeo@v1`](.github/workflows/geo-check-example.yml)，按周或按 PR 把关 AI 推荐率：
+在仓库工作流中接入 [`Albert-Weasker/niubigeo@v1`](.github/workflows/geo-check-example.yml)（[GitHub Marketplace：NiubiGEO AI Visibility Gate](https://github.com/marketplace/actions/niubigeo-ai-visibility-gate)），按周或按 PR 把关 AI 推荐率：
 
 ```yaml
 - name: Check AI visibility with NiubiGEO
@@ -273,7 +280,7 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 
 ### 官方 MCP Server 与 AI 编程助手
 
-运行 `niubigeo mcp` 即可将 **Claude Desktop**、**Claude Code**、**Cursor**、**Windsurf**、**VS Code Copilot** 与 **ChatGPT** 直连 11 个 NiubiGEO 官方工具（9 引擎可见度诊断、竞品信源缺口、GitHub 仓审计、找到你的客户潜客挖掘与 1v1 外联、流式 GEO Agent 及 19 组内置基准案例）。完整配置见 [`docs/mcp.md`](docs/mcp.md)。
+运行 `niubigeo mcp` 即可将 **Claude Desktop**、**Claude Code**、**Cursor**、**Windsurf**、**VS Code Copilot** 与 **ChatGPT** 直连 11 个 NiubiGEO 官方工具（9 引擎可见度诊断、竞品信源缺口、GitHub 仓审计、找到你的客户潜客挖掘与 1v1 外联、流式 GEO Agent 及 19 组内置基准案例）。配置指南：[`docs/mcp.md`](docs/mcp.md) · [MCP Server Card](https://albert-weasker.github.io/niubigeo/mcp-server-card.json) · [ARD AI Catalog](https://albert-weasker.github.io/niubigeo/.well-known/ai-catalog.json)。
 
 ```json
 {
@@ -316,8 +323,8 @@ claude mcp add niubigeo -e NIUBIGEO_API_KEY=ngk_live_... -- niubigeo mcp
 ## 资源与归档
 
 - **平台与文档：** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [开发者控制台](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API 文档](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [定价与全球执行](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO 知识库：** [AI 可见性实测库 (75 品牌)](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
-- **版本发布：** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
+- **GEO 知识库：** [AI 可见性实测库 (75 品牌)](https://niubigeo.ai/zh-CN/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [CERN Zenodo DOI `10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · [GEO 原理](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [实操方法](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [术语表](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [方案对比](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **官方分发与版本：** [GitHub Marketplace Action](https://github.com/marketplace/actions/niubigeo-ai-visibility-gate) · [Docker Hub (`herche/niubigeo-cli`)](https://hub.docker.com/r/herche/niubigeo-cli) · [GHCR 容器页](https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo-cli) · [MCP AI Catalog](https://albert-weasker.github.io/niubigeo/.well-known/ai-catalog.json) · [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 凭证存储于 `~/.config/niubigeo/config.json`，报告导出由 [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts) 执行字段过滤。
 

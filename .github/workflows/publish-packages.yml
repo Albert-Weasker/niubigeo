@@ -247,6 +247,13 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: ${{ steps.creds.outputs.should_push == 'true' }}
           tags: ${{ steps.creds.outputs.tags }}
+          annotations: |
+            index:org.opencontainers.image.title=NiubiGEO CLI & MCP Server
+            index:org.opencontainers.image.description=Open-source GEO CLI & MCP Server for AI visibility, citation gaps & B2B outreach (niubigeo.ai)
+            index:org.opencontainers.image.url=https://niubigeo.ai
+            index:org.opencontainers.image.documentation=https://niubigeo.ai/platform/docs
+            index:org.opencontainers.image.source=https://github.com/Albert-Weasker/niubigeo
+            index:org.opencontainers.image.licenses=Apache-2.0
           cache-from: type=gha
           cache-to: type=gha,mode=max
 

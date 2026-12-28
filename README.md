@@ -51,7 +51,8 @@
   <a href="https://niubigeo.ai/research/marketing-tools?utm_source=github&utm_medium=readme_benchmarks">Marketing (6)</a> ·
   <a href="https://niubigeo.ai/research/ecommerce-payments?utm_source=github&utm_medium=readme_benchmarks">Commerce (5)</a> ·
   <a href="https://niubigeo.ai/research/design-tools?utm_source=github&utm_medium=readme_benchmarks">Design (5)</a> ·
-  <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV Dataset</a>
+  <a href="https://github.com/Albert-Weasker/awesome-geo-benchmarks">JSON/CSV Dataset</a> ·
+  <a href="https://doi.org/10.5281/zenodo.25710420">Zenodo DOI</a>
 </p>
 
 ---
@@ -101,6 +102,12 @@ curl -fsSL https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/instal
 ```powershell
 # Windows PowerShell
 irm https://raw.githubusercontent.com/Albert-Weasker/niubigeo/main/install.ps1 | iex
+```
+
+Multi-arch container image via [Docker Hub (`herche/niubigeo-cli`)](https://hub.docker.com/r/herche/niubigeo-cli) or [GHCR (`ghcr.io/albert-weasker/niubigeo-cli`)](https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo-cli):
+
+```bash
+docker run --rm -p 8787:8787 herche/niubigeo-cli ui --host 0.0.0.0 --port 8787 --no-open
 ```
 
 ### 19 Built-In Brand Audits
@@ -224,7 +231,7 @@ niubigeo context profile https://posthog.com --json \
 
 ### GitHub Action
 
-Drop [`Albert-Weasker/niubigeo@v1`](.github/workflows/geo-check-example.yml) into any workflow to gate releases on AI recommendation rates:
+Drop [`Albert-Weasker/niubigeo@v1`](.github/workflows/geo-check-example.yml) ([GitHub Marketplace: NiubiGEO AI Visibility Gate](https://github.com/marketplace/actions/niubigeo-ai-visibility-gate)) into any workflow to gate releases on AI recommendation rates:
 
 ```yaml
 - name: Check AI visibility with NiubiGEO
@@ -273,7 +280,7 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 
 ### Official MCP Server & AI Coding Agents
 
-Run `niubigeo mcp` to connect **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **VS Code Copilot**, or **ChatGPT** directly to 11 NiubiGEO tools (visibility diagnosis, competitor citation gaps, GitHub repo audit, Find Your Customers B2B lead outreach, streaming GEO Agent, and 19 built-in benchmark cases). Full guide: [`docs/mcp.md`](docs/mcp.md).
+Run `niubigeo mcp` to connect **Claude Desktop**, **Claude Code**, **Cursor**, **Windsurf**, **VS Code Copilot**, or **ChatGPT** directly to 11 NiubiGEO tools (visibility diagnosis, competitor citation gaps, GitHub repo audit, Find Your Customers B2B lead outreach, streaming GEO Agent, and 19 built-in benchmark cases). Guide: [`docs/mcp.md`](docs/mcp.md) · [MCP Server Card](https://albert-weasker.github.io/niubigeo/mcp-server-card.json) · [ARD AI Catalog](https://albert-weasker.github.io/niubigeo/.well-known/ai-catalog.json).
 
 ```json
 {
@@ -316,8 +323,8 @@ Full comparisons: [niubigeo.ai/compare](https://niubigeo.ai/compare?utm_source=g
 ## Resources & Archive
 
 - **Platform:** [niubigeo.ai](https://niubigeo.ai?utm_source=github&utm_medium=readme_footer) · [Console](https://niubigeo.ai/platform?utm_source=github&utm_medium=readme_footer) · [API Docs](https://niubigeo.ai/platform/docs?utm_source=github&utm_medium=readme_footer) · [Pricing & Execution](https://niubigeo.ai/pricing?utm_source=github&utm_medium=readme_footer)
-- **GEO Library:** [AI Visibility Research (75 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
-- **Releases:** [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
+- **GEO Library:** [AI Visibility Research (75 Brands)](https://niubigeo.ai/research?utm_source=github&utm_medium=readme_footer) · [Awesome GEO Benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) · [CERN Zenodo DOI `10.5281/zenodo.25710420`](https://doi.org/10.5281/zenodo.25710420) · [Principles](https://niubigeo.ai/learn/principles?utm_source=github&utm_medium=readme_footer) · [Methods](https://niubigeo.ai/learn/methods?utm_source=github&utm_medium=readme_footer) · [Glossary](https://niubigeo.ai/learn/glossary?utm_source=github&utm_medium=readme_footer) · [Compare](https://niubigeo.ai/compare?utm_source=github&utm_medium=readme_footer)
+- **Distribution:** [GitHub Marketplace Action](https://github.com/marketplace/actions/niubigeo-ai-visibility-gate) · [Docker Hub (`herche/niubigeo-cli`)](https://hub.docker.com/r/herche/niubigeo-cli) · [GHCR Package](https://github.com/Albert-Weasker/niubigeo/pkgs/container/niubigeo-cli) · [MCP AI Catalog](https://albert-weasker.github.io/niubigeo/.well-known/ai-catalog.json) · [CHANGELOG.md](CHANGELOG.md) · [GitHub Releases](https://github.com/Albert-Weasker/niubigeo/releases)
 
 Credentials are stored in `~/.config/niubigeo/config.json`; exported reports pass through field filtering in [`src/sdk/sanitize.ts`](src/sdk/sanitize.ts).
 
