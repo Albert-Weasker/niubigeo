@@ -14,6 +14,7 @@ export { parseTarget } from "./target.js";
 export { maskApiKey, maskSecretString, sanitizePublicPayload } from "./sanitize.js";
 export {
   buildSanitizedReport,
+  escapeCsvCell,
   exportReportCsv,
   exportReportHtml,
   exportReportJson,

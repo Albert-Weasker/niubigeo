@@ -3,6 +3,7 @@ import {
   NiubiGEOClient,
   NiubiGEOError,
   aggregateAnalyticsFallback,
+  escapeCsvCell,
   exportReportCsv,
   exportReportHtml,
   exportReportJson,
@@ -121,6 +122,61 @@ describe("sanitizePublicPayload & report exporters", () => {
 
     const json = exportReportJson(sample);
     expect(json).not.toContain("ngk_live_SUPERSECRETKEY12345");
+  });
+
+  it("neutralizes CSV formula injection prefixes in escapeCsvCell and exportReportCsv", () => {
+    expect(escapeCsvCell("=CMD|' /C calc'!A0")).toBe("'=CMD|' /C calc'!A0");
+    expect(escapeCsvCell("+SUM(A1:A2)")).toBe("'+SUM(A1:A2)");
+    expect(escapeCsvCell("-2+3")).toBe("'-2+3");
+    expect(escapeCsvCell("@SUM(1+1)")).toBe("'@SUM(1+1)");
+    expect(escapeCsvCell("  =1+1")).toBe("'  =1+1");
+    expect(escapeCsvCell("\t=1+1")).toBe("'\t=1+1");
+    expect(escapeCsvCell("\r=1+1")).toBe("\"\'\r=1+1\"");
+    expect(escapeCsvCell('=HYPERLINK("https://evil.example","Click, here")')).toBe(
+      '"\'=HYPERLINK(""https://evil.example"",""Click, here"")"'
+    );
+    expect(escapeCsvCell("posthog.com")).toBe("posthog.com");
+    expect(escapeCsvCell("https://example.com?a=1&b=2")).toBe("https://example.com?a=1&b=2");
+    expect(escapeCsvCell('hello, "world"')).toBe('"hello, ""world"""');
+
+    const report: SanitizedReportPayload = {
+      schemaVersion: "niubigeo-report/v1",
+      exportedAt: "2026-12-28T00:00:00Z",
+      target: "posthog.com",
+      brandName: "+PostHog",
+      sourceMode: "live",
+      summary: {
+        mentionRate: 50,
+        recommendationRate: 40,
+        topPickRate: 20,
+        modelsTested: 1,
+        answersAnalyzed: 1,
+        competitorsFound: 2,
+        thirdPartyCitations: 0,
+      },
+      platforms: [],
+      competitors: [],
+      citations: [],
+      evidence: [
+        {
+          question: "-Best analytics tool?",
+          platform: "chatgpt",
+          brandStatus: "@recommended",
+          competitorsMentioned: ["=IMPORTXML(\"https://evil.example\",\"//a\")", "Amplitude"],
+          answer: '  =HYPERLINK("https://evil.example","Open, now")',
+          citations: [],
+        },
+      ],
+    };
+
+    const csv = exportReportCsv(report);
+    const lines = csv.split("\n");
+    expect(lines).toHaveLength(2);
+    expect(lines[1]).toContain("'+PostHog");
+    expect(lines[1]).toContain("'-Best analytics tool?");
+    expect(lines[1]).toContain("'@recommended");
+    expect(lines[1]).toContain('"\'=IMPORTXML(""https://evil.example"",""//a""); Amplitude"');
+    expect(lines[1]).toContain('"\' =HYPERLINK(""https://evil.example"",""Open, now"")"');
   });
 });
 
