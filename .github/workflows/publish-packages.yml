@@ -252,10 +252,11 @@ jobs:
 
       - name: Sync Docker Hub Overview README
         if: ${{ steps.creds.outputs.push_dockerhub == 'true' }}
+        continue-on-error: true
         uses: peter-evans/dockerhub-description@v4
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
           repository: ${{ steps.creds.outputs.dockerhub_repo }}
-          short-description: "Open-source GEO CLI for AI search visibility, citation gaps & Find Your Customers B2B outreach (niubigeo.ai)"
+          short-description: "Open-source GEO CLI & MCP Server for AI visibility, citation gaps & B2B outreach (niubigeo.ai)"
           readme-filepath: ./docs/dockerhub-README.md
