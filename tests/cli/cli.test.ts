@@ -381,4 +381,71 @@ describe("CLI ci check & usage against mock gateway", () => {
       await new Promise<void>((r) => server.close(() => r()));
     }
   });
+
+  it("neutralizes formula prefixes in niubigeo leads pool --csv output", async () => {
+    const server = createServer((_req, res) => {
+      res.writeHead(200, { "Content-Type": "application/json" });
+      res.end(
+        JSON.stringify({
+          plan_tier: "pro",
+          outreach_eligible: true,
+          credits_balance: 500,
+          pricing: { managed_credits: 5, custom_domain_credits: 2, daily_cap: 100, used_today: 0 },
+          filters: { countries: ["US"], industries: ["SaaS"] },
+          total_unlocked: 1,
+          leads: [
+            {
+              id: 202,
+              order_id: "lf_csv_1",
+              company_name: '=CMD|" /C calc"!A0',
+              website_url: "https://acme.example",
+              website_host: "acme.example",
+              country_code: "US",
+              industry: "+DevTools, AI",
+              match_reason: "-high fit",
+              public_contact: "@sales@acme.example",
+              decision_maker: "  =1+1",
+              has_valid_email: true,
+              outreach_status: "not_contacted",
+              unlocked_at: "2026-12-28T00:00:00Z",
+            },
+          ],
+        })
+      );
+    });
+
+    await new Promise<void>((r) => server.listen(0, "127.0.0.1", () => r()));
+    const addr = server.address();
+    const port = typeof addr === "object" && addr ? addr.port : 0;
+
+    let stdout = "";
+    const origWrite = process.stdout.write.bind(process.stdout);
+    process.stdout.write = ((chunk: unknown) => {
+      stdout += String(chunk);
+      return true;
+    }) as typeof process.stdout.write;
+
+    try {
+      const code = await runCli([
+        "leads",
+        "pool",
+        "--csv",
+        "--key",
+        "ngk_live_mock",
+        "--api-url",
+        `http://127.0.0.1:${port}`,
+      ]);
+      expect(code).toBe(0);
+    } finally {
+      process.stdout.write = origWrite;
+      await new Promise<void>((r) => server.close(() => r()));
+    }
+
+    const lines = stdout.trim().split("\n");
+    expect(lines).toHaveLength(2);
+    expect(lines[1]).toContain('"\'=CMD|"" /C calc""!A0"');
+    expect(lines[1]).toContain('"\'+DevTools, AI"');
+    expect(lines[1]).toContain("'@sales@acme.example");
+    expect(lines[1]).toContain("'  =1+1");
+  });
 });

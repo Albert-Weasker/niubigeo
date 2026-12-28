@@ -10,12 +10,15 @@ function escapeHtml(text: string): string {
     .replace(/'/g, "&#39;");
 }
 
-function escapeCsvCell(value: unknown): string {
-  const s = value === null || value === undefined ? "" : String(value);
-  if (/[",\r\n]/.test(s)) {
-    return `"${s.replace(/"/g, '""')}"`;
+const CSV_FORMULA_PREFIX_RE = /^[\t\r]|^\s*[=+\-@]/;
+
+export function escapeCsvCell(value: unknown): string {
+  const raw = value === null || value === undefined ? "" : String(value);
+  const neutralized = CSV_FORMULA_PREFIX_RE.test(raw) ? `'${raw}` : raw;
+  if (/[",\r\n]/.test(neutralized)) {
+    return `"${neutralized.replace(/"/g, '""')}"`;
   }
-  return s;
+  return neutralized;
 }
 
 function fmtPct(v: number | null | undefined): string {

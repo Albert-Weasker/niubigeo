@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { extname } from "node:path";
 import {
   NiubiGEOClient,
+  escapeCsvCell,
   type LeadChannelType,
   type LeadDeliveryMode,
   type LeadFinderCardPayload,
@@ -31,11 +32,6 @@ function parseIdList(raw: string[]): number[] {
     .map((s) => Number(s.trim()))
     .filter((n) => Number.isInteger(n) && n > 0);
   return [...new Set(nums)];
-}
-
-function csvCell(v: unknown): string {
-  const s = String(v ?? "");
-  return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
 function printLeadCard(card: LeadFinderCardPayload): void {
@@ -230,10 +226,10 @@ export async function handleLeadsCommand(client: NiubiGEOClient, args: ParsedArg
     if (flagBool(args.flags, "csv")) {
       const headers = ["id", "company_name", "website_host", "country_code", "industry", "public_contact", "decision_maker", "outreach_status"];
       const lines = [
-        headers.join(","),
+        headers.map(escapeCsvCell).join(","),
         ...res.leads.map((l) =>
           [l.id, l.company_name, l.website_host, l.country_code, l.industry, l.public_contact, l.decision_maker ?? "", l.outreach_status]
-            .map(csvCell)
+            .map(escapeCsvCell)
             .join(",")
         ),
       ];
