@@ -1,0 +1,31 @@
+# syntax=docker/dockerfile:1
+
+# Stage 1: compile TypeScript CLI/SDK and static web workbench (build-platform native, zero QEMU)
+FROM --platform=$BUILDPLATFORM node:22-alpine AS builder
+WORKDIR /build
+
+COPY package.json package-lock.json tsconfig.json tsconfig.node.json vite.config.ts ./
+RUN npm ci
+
+COPY bin ./bin
+COPY src ./src
+RUN npm run build
+
+# Stage 2: minimal multi-arch CLI runtime (zero runtime dependencies, non-root)
+FROM node:22-alpine
+LABEL org.opencontainers.image.title="NiubiGEO CLI" \
+      org.opencontainers.image.description="Open-source GEO CLI for AI search visibility audits, competitor citation gaps, Find Your Customers B2B lead outreach, and streaming GEO Agent." \
+      org.opencontainers.image.url="https://niubigeo.ai" \
+      org.opencontainers.image.documentation="https://niubigeo.ai/platform/docs" \
+      org.opencontainers.image.source="https://github.com/Albert-Weasker/niubigeo" \
+      org.opencontainers.image.licenses="Apache-2.0"
+
+WORKDIR /app
+COPY --from=builder /build/package.json ./package.json
+COPY --from=builder /build/bin ./bin
+COPY --from=builder /build/dist ./dist
+
+USER node
+EXPOSE 8787
+ENTRYPOINT ["node", "/app/bin/niubigeo.js"]
+CMD ["--help"]
