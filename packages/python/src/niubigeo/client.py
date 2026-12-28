@@ -359,21 +359,23 @@ class NiubiGEOClient:
 
     def generate_lead_drafts(
         self,
-        lead_ids: List[int],
+        lead_item_ids: List[int],
         *,
-        product_pitch: str,
-        tone: str = "consultative",
-        language: str = "en",
+        seller_pitch: str,
+        sender_name: Optional[str] = None,
+        locale: str = "en",
     ) -> Dict[str, Any]:
+        body: Dict[str, Any] = {
+            "lead_item_ids": lead_item_ids,
+            "seller_pitch": seller_pitch,
+            "locale": locale,
+        }
+        if sender_name:
+            body["sender_name"] = sender_name
         return self.request_json(
             "POST",
-            "/v1/leads/drafts",
-            body={
-                "lead_ids": lead_ids,
-                "product_pitch": product_pitch,
-                "tone": tone,
-                "language": language,
-            },
+            "/v1/leads/drafts/generate",
+            body=body,
         )
 
     def list_lead_campaigns(self) -> Dict[str, Any]:

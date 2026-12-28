@@ -16,5 +16,5 @@
     "skipLibCheck": true,
     "resolveJsonModule": true
   },
-  "include": ["src/sdk/**/*.ts", "src/cli/**/*.ts"]
+  "include": ["src/sdk/**/*.ts", "src/cli/**/*.ts", "src/mcp/**/*.ts"]
 }

@@ -271,9 +271,30 @@ for await (const event of client.streamAgentEvents(run.agent_run_id)) {
 }
 ```
 
-### AI 编程助手
+### 官方 MCP Server 与 AI 编程助手
 
-将 **Claude Code**、**Cursor**、**Codex** 或 **Gemini CLI** 指向 [`SKILL.md`](SKILL.md)，编码时即可直接运行结构化 `niubigeo --json` 诊断。
+运行 `niubigeo mcp` 即可将 **Claude Desktop**、**Claude Code**、**Cursor**、**Windsurf**、**VS Code Copilot** 与 **ChatGPT** 直连 11 个 NiubiGEO 官方工具（9 引擎可见度诊断、竞品信源缺口、GitHub 仓审计、找到你的客户潜客挖掘与 1v1 外联、流式 GEO Agent 及 19 组内置基准案例）。完整配置见 [`docs/mcp.md`](docs/mcp.md)。
+
+```json
+{
+  "mcpServers": {
+    "niubigeo": {
+      "command": "niubigeo",
+      "args": ["mcp"],
+      "env": {
+        "NIUBIGEO_API_KEY": "ngk_live_..."
+      }
+    }
+  }
+}
+```
+
+```bash
+# Claude Code 一行接入
+claude mcp add niubigeo -e NIUBIGEO_API_KEY=ngk_live_... -- niubigeo mcp
+```
+
+命令行工作流也可将 **Claude Code**、**Cursor**、**Codex** 或 **Gemini CLI** 指向 [`SKILL.md`](SKILL.md)，编码时直接运行结构化 `niubigeo --json` 诊断。
 
 ---
 

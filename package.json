@@ -24,12 +24,16 @@
     "brand-monitoring",
     "lead-finder",
     "b2b-outreach",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
     "cli",
     "sdk",
     "competitor-analysis"
   ],
   "bin": {
-    "niubigeo": "./bin/niubigeo.js"
+    "niubigeo": "./bin/niubigeo.js",
+    "niubigeo-mcp": "./bin/niubigeo-mcp.js"
   },
   "exports": {
     ".": {
@@ -39,11 +43,16 @@
     "./sdk": {
       "types": "./dist/sdk/index.d.ts",
       "import": "./dist/sdk/index.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp/server.d.ts",
+      "import": "./dist/mcp/server.js"
     }
   },
   "files": [
     "bin/",
     "dist/cli/",
+    "dist/mcp/",
     "dist/sdk/",
     "dist/web/",
     "README.md",
