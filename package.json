@@ -1,7 +1,7 @@
 {
   "name": "niubigeo",
   "version": "1.1.1",
-  "description": "Open-source CLI, TypeScript SDK, and zero-backend AI visibility workbench for niubigeo.ai (Platform API + Cloud + Global Real-Device AI Testing)",
+  "description": "Open-source GEO monitoring tool & AI visibility platform (CLI, TypeScript SDK, MCP Server & static workbench) for niubigeo.ai",
   "license": "Apache-2.0",
   "type": "module",
   "homepage": "https://niubigeo.ai",
@@ -15,6 +15,8 @@
   "keywords": [
     "generative-engine-optimization",
     "geo",
+    "geo-monitoring",
+    "ai-visibility-monitoring",
     "ai-search-visibility",
     "ai-visibility",
     "aeo",
