@@ -502,7 +502,11 @@ export async function handleCiCommand(client: NiubiGEOClient, args: ParsedArgs):
         ? report.summary.topPickRate
         : report.summary.recommendationRate;
 
-  const passed = actual !== null && actual >= thresholdPct;
+  if (actual === null) {
+    throw new Error(`Run ${runId} has no ${metric} rate, so the gate cannot be evaluated.`);
+  }
+
+  const passed = actual >= thresholdPct;
   const result = {
     passed,
     run_id: runId,
@@ -511,14 +515,16 @@ export async function handleCiCommand(client: NiubiGEOClient, args: ParsedArgs):
     metric,
     actual_pct: actual,
     threshold_pct: thresholdPct,
+    answers_analyzed: report.summary.answersAnalyzed,
   };
 
   if (json) {
     printJson(result);
   } else {
     const badge = passed ? ansi.green("PASS") : ansi.red("FAIL");
+    const sampleSuffix = report.summary.answersAnalyzed > 0 ? ` (n=${report.summary.answersAnalyzed})` : "";
     process.stdout.write(
-      `${badge} · ${report.brandName} (${metric}): ${actual !== null ? `${actual.toFixed(1)}%` : "N/A"} vs threshold ${thresholdPct.toFixed(1)}%\n`
+      `${badge} · ${report.brandName} (${metric}): ${actual.toFixed(1)}% vs threshold ${thresholdPct.toFixed(1)}%${sampleSuffix}\n`
     );
   }
   return passed ? 0 : 2;

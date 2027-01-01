@@ -239,7 +239,7 @@ export function normalizeLiveReport(
     sourceMode: "live",
     summary: {
       mentionRate,
-      recommendationRate: recommendationRate ?? mentionRate,
+      recommendationRate,
       topPickRate,
       modelsTested: platforms.length || new Set(evidence.map((e) => e.platform)).size,
       answersAnalyzed: evidence.length || Number(metrics.judged_samples ?? 0),
