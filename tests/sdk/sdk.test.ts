@@ -372,6 +372,18 @@ describe("NiubiGEOClient HTTP & CORS hygiene", () => {
     expect(normalized.citations[0]?.domain).toBe("news.ycombinator.com");
   });
 
+  it("does not substitute mentionRate when recommendationRate is missing", () => {
+    const normalized = normalizeLiveReport({
+      brand_name: "Acme",
+      brand_domain: "acme.com",
+      intelligence: {
+        executive_summary: { kpis: { mention_rate: 80, recommendation_rate: null } },
+      },
+    });
+    expect(normalized.summary.mentionRate).toBe(80);
+    expect(normalized.summary.recommendationRate).toBeNull();
+  });
+
   it("computes empty fallback analytics cleanly", () => {
     const empty = aggregateAnalyticsFallback({ period: "daily", track: "all", logs: [], agentRuns: [], ledger: [] });
     expect(empty.timeseries).toHaveLength(24);

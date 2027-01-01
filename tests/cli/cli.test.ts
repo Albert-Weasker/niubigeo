@@ -154,6 +154,28 @@ describe("CLI ci check & usage against mock gateway", () => {
         );
         return;
       }
+      if (req.url?.startsWith("/v1/runs/run_no_rec/report")) {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            brand_name: "Acme",
+            brand_domain: "acme.com",
+            intelligence: { executive_summary: { kpis: { mention_rate: 80 } } },
+          })
+        );
+        return;
+      }
+      if (req.url?.startsWith("/v1/runs/run_empty/report")) {
+        res.writeHead(200, { "Content-Type": "application/json" });
+        res.end(
+          JSON.stringify({
+            brand_name: "Acme",
+            brand_domain: "acme.com",
+            intelligence: { executive_summary: { kpis: {} } },
+          })
+        );
+        return;
+      }
       res.writeHead(404);
       res.end();
     });
@@ -192,6 +214,42 @@ describe("CLI ci check & usage against mock gateway", () => {
         "--json",
       ]);
       expect(failCode).toBe(2);
+
+      // Missing recommendation_rate must fail evaluation (exit 1) rather than
+      // silently passing on mention_rate or masquerading as a threshold drop (exit 2).
+      const missingRecCode = await runCli([
+        "ci",
+        "check",
+        "--run",
+        "run_no_rec",
+        "--metric",
+        "recommendation",
+        "--fail-under",
+        "40",
+        "--key",
+        "ngk_live_mock",
+        "--api-url",
+        `http://127.0.0.1:${port}`,
+        "--json",
+      ]);
+      expect(missingRecCode).toBe(1);
+
+      const emptyCode = await runCli([
+        "ci",
+        "check",
+        "--run",
+        "run_empty",
+        "--metric",
+        "recommendation",
+        "--fail-under",
+        "40",
+        "--key",
+        "ngk_live_mock",
+        "--api-url",
+        `http://127.0.0.1:${port}`,
+        "--json",
+      ]);
+      expect(emptyCode).toBe(1);
     } finally {
       await new Promise<void>((r) => server.close(() => r()));
     }
