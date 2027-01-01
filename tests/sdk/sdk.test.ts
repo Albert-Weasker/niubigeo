@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  HttpTransport,
   NiubiGEOClient,
   NiubiGEOError,
   aggregateAnalyticsFallback,
@@ -225,6 +226,71 @@ describe("NiubiGEOClient HTTP & CORS hygiene", () => {
     // Must not send disallowed CORS headers
     expect(hdr["X-Client-Version"]).toBeUndefined();
     expect(hdr["X-NiubiGEO-Client"]).toBeUndefined();
+  });
+
+  it("applies the request timeout even when the caller passes an AbortSignal", async () => {
+    const hangingFetch: typeof fetch = (_input, init) =>
+      new Promise<Response>((_resolve, reject) => {
+        init?.signal?.addEventListener(
+          "abort",
+          () => reject(Object.assign(new Error("aborted"), { name: "AbortError" })),
+          { once: true }
+        );
+      });
+
+    const transport = new HttpTransport({ fetchImpl: hangingFetch, defaultTimeoutMs: 25 });
+    const caller = new AbortController();
+    await expect(
+      transport.requestJson({ method: "GET", path: "/v1/me", signal: caller.signal })
+    ).rejects.toMatchObject({ name: "NiubiGEOError", status: 408, code: "request_aborted" });
+
+    // Caller cancellation still wins when it fires before a long timeout.
+    const slowTransport = new HttpTransport({ fetchImpl: hangingFetch, defaultTimeoutMs: 60_000 });
+    const canceller = new AbortController();
+    const pending = slowTransport.requestJson({ method: "GET", path: "/v1/me", signal: canceller.signal });
+    canceller.abort();
+    await expect(pending).rejects.toMatchObject({ name: "NiubiGEOError", status: 408, code: "request_aborted" });
+  });
+
+  it("keeps caller AbortSignal wired for SSE cancellation after response headers arrive", async () => {
+    let seenSignal: AbortSignal | null | undefined;
+    const sseFetch: typeof fetch = async (_input, init) => {
+      seenSignal = init?.signal;
+      const encoder = new TextEncoder();
+      const body = new ReadableStream<Uint8Array>({
+        start(controller) {
+          controller.enqueue(encoder.encode('event: progress\ndata: {"step":1}\n\n'));
+        },
+      });
+      return new Response(body, { status: 200, headers: { "Content-Type": "text/event-stream" } });
+    };
+
+    const transport = new HttpTransport({ fetchImpl: sseFetch, defaultTimeoutMs: 30 });
+    const caller = new AbortController();
+    const res = await transport.rawFetch({
+      method: "GET",
+      path: "/v1/agent/runs/ar_1/events",
+      accept: "text/event-stream",
+      signal: caller.signal,
+    });
+
+    // Timeout must NOT cut off the SSE stream after headers have arrived.
+    await new Promise((r) => setTimeout(r, 60));
+    expect(seenSignal?.aborted).toBe(false);
+
+    const events: Array<{ event: string; data: Record<string, unknown> }> = [];
+    const readerDone = (async () => {
+      for await (const ev of parseSseStream(res.body!, caller.signal)) {
+        events.push(ev);
+        if (events.length === 1) {
+          caller.abort();
+        }
+      }
+    })();
+
+    await readerDone;
+    expect(events).toEqual([{ event: "progress", data: { step: 1 } }]);
+    expect(seenSignal?.aborted).toBe(true);
   });
 
   it("raises structured NiubiGEOError on API errors", async () => {
