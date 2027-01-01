@@ -116,14 +116,39 @@ export class HttpTransport {
     const maxAttempts = opts.accept === "text/event-stream" ? 1 : 2;
 
     for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
-      const controller = !opts.signal && timeoutMs > 0 ? new AbortController() : undefined;
+      // Combine caller signal and timeout controller so passing a signal never
+      // disables request timeouts, while preserving mid-stream cancellation
+      // after response headers arrive (e.g. SSE streams).
+      const controller = timeoutMs > 0 ? new AbortController() : undefined;
       const timer = controller ? setTimeout(() => controller.abort(), timeoutMs) : undefined;
+      const useAbortAny =
+        Boolean(controller && opts.signal) &&
+        typeof AbortSignal !== "undefined" &&
+        typeof AbortSignal.any === "function";
+      const onCallerAbort = () => controller?.abort(opts.signal?.reason);
+      let listenerAttached = false;
+      if (controller && opts.signal && !useAbortAny) {
+        if (opts.signal.aborted) {
+          onCallerAbort();
+        } else {
+          opts.signal.addEventListener("abort", onCallerAbort, { once: true });
+          listenerAttached = true;
+        }
+      }
+      const effectiveSignal =
+        controller && opts.signal
+          ? useAbortAny
+            ? AbortSignal.any([opts.signal, controller.signal])
+            : controller.signal
+          : controller?.signal ?? opts.signal;
+
+      let returnedStream = false;
       try {
         const response = await this.fetchImpl(url, {
           method: opts.method,
           headers,
           body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined,
-          signal: opts.signal ?? controller?.signal,
+          signal: effectiveSignal,
         });
 
         this.lastRateLimit = parseRateLimitHeaders(response.headers);
@@ -131,12 +156,13 @@ export class HttpTransport {
         if (!response.ok) {
           await this.throwApiError(response, this.lastRateLimit);
         }
+        returnedStream = opts.accept === "text/event-stream";
         return response;
       } catch (err) {
         if (err instanceof NiubiGEOError) {
           throw err;
         }
-        if (err instanceof Error && err.name === "AbortError") {
+        if ((err instanceof Error && err.name === "AbortError") || controller?.signal.aborted || opts.signal?.aborted) {
           throw new NiubiGEOError("Request timed out or canceled.", {
             status: 408,
             code: "request_aborted",
@@ -155,6 +181,9 @@ export class HttpTransport {
         });
       } finally {
         if (timer) clearTimeout(timer);
+        if (listenerAttached && !returnedStream) {
+          opts.signal?.removeEventListener("abort", onCallerAbort);
+        }
       }
     }
     throw new NiubiGEOError("Network request failed.", { status: 0, code: "network_error", retryable: true });

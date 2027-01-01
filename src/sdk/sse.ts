@@ -41,6 +41,17 @@ export async function* parseSseStream<T = Record<string, unknown>>(
     };
   };
 
+  const onAbort = () => {
+    void reader.cancel().catch(() => {});
+  };
+  if (signal) {
+    if (signal.aborted) {
+      onAbort();
+    } else {
+      signal.addEventListener("abort", onAbort, { once: true });
+    }
+  }
+
   try {
     while (true) {
       if (signal?.aborted) {
@@ -91,6 +102,7 @@ export async function* parseSseStream<T = Record<string, unknown>>(
       yield tail;
     }
   } finally {
+    signal?.removeEventListener("abort", onAbort);
     try {
       reader.releaseLock();
     } catch {
